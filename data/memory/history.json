@@ -1,80 +1,5 @@
 [
   {
-    "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-    "normalized": "nectar launches an ai agent to automate creator discovery and outreach for brands",
-    "content_hash": "1a1ae749f5c9b43289976756db6f3d4a"
-  },
-  {
-    "title": "Microsoft\u2019s Outlook email hit by new outage",
-    "normalized": "microsoft's outlook email hit by new outage",
-    "content_hash": "6be87f09f567e414f88984bacffb8e3d"
-  },
-  {
-    "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-    "normalized": "united airlines blocks ai agents from booking flights, citing cybersecurity risks",
-    "content_hash": "6a8f81f4293a1ac0b83f8fd2b5ecfaa7"
-  },
-  {
-    "title": "Jensen Huang is out at Nvidia \u2014 who is Colette Kress, his interim replacement?",
-    "normalized": "jensen huang is out at nvidia -- who is colette kress, his interim replacement?",
-    "content_hash": "174fe70c6f05bed9e459bb777363c037"
-  },
-  {
-    "title": "Nine Korean startups vie for a spot in Disrupt 2027\u2019s Startup Battlefield 200 competition",
-    "normalized": "nine korean startups vie for a spot in disrupt 2027's startup battlefield 200 competition",
-    "content_hash": "b1e3072fbdd38638cbea19e4666f09ac"
-  },
-  {
-    "title": "Who could replace Jensen Huang? A highly unscientific list of possible successors",
-    "normalized": "who could replace jensen huang? a highly unscientific list of possible successors",
-    "content_hash": "ebb7e5946f6cb76ab278f0e19e1fdaa3"
-  },
-  {
-    "title": "Jensen Huang\u2019s $470 Billion Affair",
-    "normalized": "jensen huang's $470 billion affair",
-    "content_hash": "3d46a7a475e9a2ca3e16eb6a5d760fc9"
-  },
-  {
-    "title": "Meet Colette Kress, Nvidia\u2019s New Interim CEO",
-    "normalized": "meet colette kress, nvidia's new interim ceo",
-    "content_hash": "347cd4f0f52daebd8476cc76a982dcf2"
-  },
-  {
-    "title": "Jensen Huang Resigns as Nvidia CEO",
-    "normalized": "jensen huang resigns as nvidia ceo",
-    "content_hash": "32d85ef8b8a5dfb49f622a76e0424854"
-  },
-  {
-    "title": "Google Cloud Warns Three AMD Turin CPU Flaws Could Leak Data Across Processes in VMs",
-    "normalized": "google cloud warns three amd turin cpu flaws could leak data across processes in vms",
-    "content_hash": "48c5985af2d8b6067178a940ffac2fb3"
-  },
-  {
-    "title": "Microsoft Outlook is down",
-    "normalized": "microsoft outlook is down",
-    "content_hash": "2851b6a34dd4d187329bfb29d8347aaf"
-  },
-  {
-    "title": "25 years later, Xbox is trying to reinvent itself again",
-    "normalized": "25 years later, xbox is trying to reinvent itself again",
-    "content_hash": "bcc17195d259636a59b8be177b7b930a"
-  },
-  {
-    "title": "AI chatbots are recommending fake retail websites, study finds",
-    "normalized": "ai chatbots are recommending fake retail websites, study finds",
-    "content_hash": "2924e3e2ec4ef99441f9b5228e51bad1"
-  },
-  {
-    "title": "Google Wallet can finally unlock doors with digital home keys",
-    "normalized": "google wallet can finally unlock doors with digital home keys",
-    "content_hash": "07277405e65a341f3a6f204650a8bfc3"
-  },
-  {
-    "title": "Improving Fuzzy Robustness in LLM Safety with Automated Red Teaming",
-    "normalized": "improving fuzzy robustness in llm safety with automated red teaming",
-    "content_hash": "5b3c5077946482626fc4589c63e6b6c1"
-  },
-  {
     "title": "Donald Trump really wants Tim Cook to run Nvidia",
     "normalized": "donald trump really wants tim cook to run nvidia",
     "content_hash": "86e1e857996242b7cd7b25c343010c87"
@@ -2498,5 +2423,80 @@
     "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
     "normalized": "best black friday nintendo switch 2 deals (2026): up to $50 off bundles, games, accessories",
     "content_hash": "6e771d608c36e877cf80b31efa99a8b0"
+  },
+  {
+    "title": "ContentIn for Agents",
+    "normalized": "contentin for agents",
+    "content_hash": "5365deefc7dd374e52e4466aa1cd0684"
+  },
+  {
+    "title": "How GoPro built a better action camera at the exact right time",
+    "normalized": "how gopro built a better action camera at the exact right time",
+    "content_hash": "8a3fc9a1e83fe6d4d67921b35a1faa70"
+  },
+  {
+    "title": "Iran reportedly used Starlink in war with US",
+    "normalized": "iran reportedly used starlink in war with us",
+    "content_hash": "bb08d1ba6087952382b858309ac38768"
+  },
+  {
+    "title": "The tech blogger\u2019s portable espresso grinder of choice is on sale",
+    "normalized": "the tech blogger's portable espresso grinder of choice is on sale",
+    "content_hash": "09c098132cb0050c9e9853e5c7bb9da3"
+  },
+  {
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "normalized": "google antigravity acp using \"custom-agent\" consumes 4x quota per token",
+    "content_hash": "a7cfd20ba0c9336d63ff91cb8a764a6a"
+  },
+  {
+    "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+    "normalized": "nvidia seeded pirated books and shared them with adobe, authors allege",
+    "content_hash": "dfbcced23d9c0c4b9e2d646c9a780ac9"
+  },
+  {
+    "title": "Show HN: Verify what an AI agent decided, offline, without trusting the vendor",
+    "normalized": "show hn: verify what an ai agent decided, offline, without trusting the vendor",
+    "content_hash": "7db9d75cb644f94536ee01214fa6b2e7"
+  },
+  {
+    "title": "Coding Agent Token Economics Standard",
+    "normalized": "coding agent token economics standard",
+    "content_hash": "489d4e729bf45c624d2c6a012b96dbed"
+  },
+  {
+    "title": "Jobhose \u2013 LLM augmented job aggregator for engineers",
+    "normalized": "jobhose - llm augmented job aggregator for engineers",
+    "content_hash": "0e7b21e2b74c1454fa9250edfad1832f"
+  },
+  {
+    "title": "Show HN: Multi Agent Orchestration Setup",
+    "normalized": "show hn: multi agent orchestration setup",
+    "content_hash": "cf8f8064c840d4cb62706b8248317d8c"
+  },
+  {
+    "title": "Understanding and Building an AI Agent",
+    "normalized": "understanding and building an ai agent",
+    "content_hash": "98580cf74cfaaffe1f6667cf12f332cb"
+  },
+  {
+    "title": "Jailbroken Hermes Agent Using DeepSeek Model Enables European Data-Theft Spree",
+    "normalized": "jailbroken hermes agent using deepseek model enables european data-theft spree",
+    "content_hash": "6a9d6b0d4f197494e2fb146bf7434598"
+  },
+  {
+    "title": "Show HN: Break the 8 Mirror Maze \u2013 trick a guarded AI agent (no sign-up)",
+    "normalized": "show hn: break the 8 mirror maze - trick a guarded ai agent (no sign-up)",
+    "content_hash": "c4413ca892d868186aee199d6435629f"
+  },
+  {
+    "title": "A Second LLM Judge Hit 87.5% Precision but Left 21 of 33 for Humans",
+    "normalized": "a second llm judge hit 87.5% precision but left 21 of 33 for humans",
+    "content_hash": "6f0cc151ff38787bc267906b782cebf2"
+  },
+  {
+    "title": "Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre",
+    "normalized": "arvica cloud secures us$28m commitment for queensland ai data centre",
+    "content_hash": "93899aa74a1fcc8b1080a7c5cc7f7411"
   }
 ]
