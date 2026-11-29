@@ -1,130 +1,5 @@
 [
   {
-    "title": "Plurai wants to help AI agents work better using the same approach that helped get self-driving cars to roads",
-    "normalized": "plurai wants to help ai agents work better using the same approach that helped get self-driving cars to roads",
-    "content_hash": "a04994d9b653d51e97676ae6bfd9d6c7"
-  },
-  {
-    "title": "Taiwan\u2019s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI",
-    "normalized": "taiwan's chipmaking giant tsmc to invest $1b in anthropic, openai",
-    "content_hash": "a2d249adef8bede42f03437e5d84db7b"
-  },
-  {
-    "title": "United won\u2019t let your AI agent book your flight",
-    "normalized": "united won't let your ai agent book your flight",
-    "content_hash": "d7bb1ac8e65641161afa3a1743114fc7"
-  },
-  {
-    "title": "Google\u2019s AlphaGenome 2 zooms in on the cellular roots of disease",
-    "normalized": "google's alphagenome 2 zooms in on the cellular roots of disease",
-    "content_hash": "21e58916f3ebea32814dfef67bbb9d76"
-  },
-  {
-    "title": "ChipOmni: A General-Purpose AI Agent for Electronic Design Automation",
-    "normalized": "chipomni: a general-purpose ai agent for electronic design automation",
-    "content_hash": "8c403ccd287c9095394bac4cf815437c"
-  },
-  {
-    "title": "Databricks Launches Native Genie Plugins for Four AI Agents",
-    "normalized": "databricks launches native genie plugins for four ai agents",
-    "content_hash": "6f88157d2a14706c20d67ceb53e1358e"
-  },
-  {
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "normalized": "the unfolding jensen huang scandal: a timeline",
-    "content_hash": "e928072744b13fb7e23959f31cfc6762"
-  },
-  {
-    "title": "Why the data center you dread might never even be built",
-    "normalized": "why the data center you dread might never even be built",
-    "content_hash": "72abe6d328e767c1a6e9d924f9cc64e7"
-  },
-  {
-    "title": "CoreWeave turns to customer prepayments, shorter contracts to fund AI growth",
-    "normalized": "coreweave turns to customer prepayments, shorter contracts to fund ai growth",
-    "content_hash": "147e7930e6f2c8fc11538a784729f5af"
-  },
-  {
-    "title": "I Saw the Future of Robotics in a Virtual Duck That Chases My Cat",
-    "normalized": "i saw the future of robotics in a virtual duck that chases my cat",
-    "content_hash": "0b36be07b267f1daf8d1e2a0fc0683b6"
-  },
-  {
-    "title": "Nvidia is preparing to oust Jensen Huang",
-    "normalized": "nvidia is preparing to oust jensen huang",
-    "content_hash": "b4a49e906ce39e20309aa110dc79b541"
-  },
-  {
-    "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-    "normalized": "united airlines bans ai agents from booking flights on behalf of travelers",
-    "content_hash": "42923bb01a2febce61b99ea07afba020"
-  },
-  {
-    "title": "My AI agents found an unmapped Maya site?",
-    "normalized": "my ai agents found an unmapped maya site?",
-    "content_hash": "ee333f911876370b53a63e3e7c49268a"
-  },
-  {
-    "title": "Launch HN: Pomerado (YC F26) \u2013 Turn any website into an MCP for agents",
-    "normalized": "launch hn: pomerado (yc f26) - turn any website into an mcp for agents",
-    "content_hash": "32df77bd8824c1b5dd985a798a4840b9"
-  },
-  {
-    "title": "Helping caregivers use AI in everyday life",
-    "normalized": "helping caregivers use ai in everyday life",
-    "content_hash": "cf9fc93ff795abc4b6549f700004dd85"
-  },
-  {
-    "title": "Show HN: Kapso \u2013 Iterative learning from enterprise data",
-    "normalized": "show hn: kapso - iterative learning from enterprise data",
-    "content_hash": "eaff03dd1c239b088619b88d6c14501d"
-  },
-  {
-    "title": "Jensen Huang\u2019s exit puts Nvidia\u2019s support for open source in question",
-    "normalized": "jensen huang's exit puts nvidia's support for open source in question",
-    "content_hash": "d74367f72419b055a3ce1f9232b5a214"
-  },
-  {
-    "title": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang\u2019s exit",
-    "normalized": "hugging face ceo vows to keep fighting for open source ai after jensen huang's exit",
-    "content_hash": "571bf0147840e9ccf85533a5c7496efa"
-  },
-  {
-    "title": "Nvidia\u2019s Jensen Huang resigns, chipmaker names CFO Colette Kress as interim CEO",
-    "normalized": "nvidia's jensen huang resigns, chipmaker names cfo colette kress as interim ceo",
-    "content_hash": "e992748ff3c8e66ecd2d711a93c7721d"
-  },
-  {
-    "title": "Jensen Huang accused of having another affair \u2014 with an Nvidia exec",
-    "normalized": "jensen huang accused of having another affair -- with an nvidia exec",
-    "content_hash": "b7238a15fe0458e97c5b5d43d711d0f3"
-  },
-  {
-    "title": "Five ways Jensen Huang\u2019s ouster from Nvidia could damage the AI industry",
-    "normalized": "five ways jensen huang's ouster from nvidia could damage the ai industry",
-    "content_hash": "542ceb52ba6453a3628bd716ad4d3144"
-  },
-  {
-    "title": "Trump floats Apple chairman Tim Cook as Jensen Huang\u2019s successor",
-    "normalized": "trump floats apple chairman tim cook as jensen huang's successor",
-    "content_hash": "a06f7dd814f1d760c37e53730731d63a"
-  },
-  {
-    "title": "The Jensen Huang scandal is hardly over",
-    "normalized": "the jensen huang scandal is hardly over",
-    "content_hash": "ee3529434b9ffd8a2a966aa1c7034204"
-  },
-  {
-    "title": "Jensen Huang is out. What did China want from him?",
-    "normalized": "jensen huang is out. what did china want from him?",
-    "content_hash": "f0a9ee035dcb6ec41487d1e5e397adb1"
-  },
-  {
-    "title": "Read Nvidia\u2019s internal emails about the \u2018extraordinarily difficult period\u2019 amid CEO shakeup",
-    "normalized": "read nvidia's internal emails about the 'extraordinarily difficult period' amid ceo shakeup",
-    "content_hash": "9ad5898786295386c9b478dd054770d2"
-  },
-  {
     "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
     "normalized": "nectar launches an ai agent to automate creator discovery and outreach for brands",
     "content_hash": "1a1ae749f5c9b43289976756db6f3d4a"
@@ -2498,5 +2373,130 @@
     "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
     "normalized": "sakana ai releases namazu small, a 30b model built on nemotron 3 nano",
     "content_hash": "8e3ce3b864af7555bd42840325af9705"
+  },
+  {
+    "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+    "normalized": "show hn: we audited 32 open-source apps; 26 pay for llm tokens they don't need",
+    "content_hash": "62ec288d27dec165b3bda34083f96cc3"
+  },
+  {
+    "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+    "normalized": "anthropic denies that claude is 'trained to sabotage work'",
+    "content_hash": "991b586facc8dedae5e89acc7cbbd31b"
+  },
+  {
+    "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+    "normalized": "openai's new countersuit accuses apple of 'unlawfully pressuring vendors'",
+    "content_hash": "974ebebb35965e306208b0bed5244b5c"
+  },
+  {
+    "title": "Almost every great Black Friday deal is still available",
+    "normalized": "almost every great black friday deal is still available",
+    "content_hash": "e83ad8225c9e26f0a778cbe011beedfc"
+  },
+  {
+    "title": "A tech girlie\u2019s Black Friday guide to fabulous nails",
+    "normalized": "a tech girlie's black friday guide to fabulous nails",
+    "content_hash": "a5f980be0d7ccd2832826dac30d78e6f"
+  },
+  {
+    "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
+    "normalized": "the best herman miller black friday deals on office chairs, desks, and more",
+    "content_hash": "6bf1c8262119c6f2e6a6a12d7e2d0d73"
+  },
+  {
+    "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
+    "normalized": "the 30 very best amazon black friday deals (2026): up to 60% off",
+    "content_hash": "aaabb7d4438c0ca696e48e9430c124b7"
+  },
+  {
+    "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
+    "normalized": "oura ring 5 is $100 off this black friday and cyber week (2026)",
+    "content_hash": "699d8cc9554f73195f46eb79bc62c954"
+  },
+  {
+    "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
+    "normalized": "air purifier black friday sale: levoit, blueair (2026)",
+    "content_hash": "5317aa58bf523009f36bba075580a146"
+  },
+  {
+    "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
+    "normalized": "the best black friday macbook deals take up to $300 off",
+    "content_hash": "4bd214d50eac28c5c6a4f4eae3647bdf"
+  },
+  {
+    "title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+    "normalized": "show hn: webbrain - open-source browser agent for local llms (ollama, llama.cpp)",
+    "content_hash": "668fe3c2af096f57b50d71ea1dda1612"
+  },
+  {
+    "title": "Iran reportedly used Starlink in military operations against U.S.",
+    "normalized": "iran reportedly used starlink in military operations against u.s.",
+    "content_hash": "f2fd59a764394f55f416a9f5edd664b8"
+  },
+  {
+    "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+    "normalized": "sakana ai's ceo says its homegrown models are about more than japan's national security",
+    "content_hash": "2f3f03515d19a692497a7299f9ad7da0"
+  },
+  {
+    "title": "Birdbuddy\u2019s latest smart feeders are still at their low Black Friday prices",
+    "normalized": "birdbuddy's latest smart feeders are still at their low black friday prices",
+    "content_hash": "99c7f7f80c561e6f08a8cefde4727060"
+  },
+  {
+    "title": "Here\u2019s what other Verge readers bought during Black Friday",
+    "normalized": "here's what other verge readers bought during black friday",
+    "content_hash": "51e60e4a0c04632f37a8263ab5b2fe8a"
+  },
+  {
+    "title": "Best Keychron Black Friday Deals I\u2019ve Found on Our Favorite Keyboards (2026)",
+    "normalized": "best keychron black friday deals i've found on our favorite keyboards (2026)",
+    "content_hash": "db5eb4319584906a5d66f596d38b2298"
+  },
+  {
+    "title": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)",
+    "normalized": "hexclad pans black friday sale: save up to $70 (2026)",
+    "content_hash": "9d60a125f268d213db3f10b068036d5c"
+  },
+  {
+    "title": "The Best Black Friday Action Camera Deals (2026)",
+    "normalized": "the best black friday action camera deals (2026)",
+    "content_hash": "1e245ee5f79fb2e91617070dc6e94383"
+  },
+  {
+    "title": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More",
+    "normalized": "best jbl black friday deals (2026): save on jbl flip 7 and more",
+    "content_hash": "9acdcbdda43fb8f4ecad83525215ed4b"
+  },
+  {
+    "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
+    "normalized": "best black friday meal kit deals: cookunity, green chef, & more",
+    "content_hash": "1a88b813649da16494ca9c0819f9651b"
+  },
+  {
+    "title": "The Best Hatch Black Friday Deals (2026)",
+    "normalized": "the best hatch black friday deals (2026)",
+    "content_hash": "f7c6a39a4f73771b9236987a8c2f54fd"
+  },
+  {
+    "title": "17 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off",
+    "normalized": "17 best buy black friday deals on hot tech (2026): up to 65% off",
+    "content_hash": "bc00f23556439d44c4ce72c7807531ec"
+  },
+  {
+    "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+    "normalized": "best black friday toy deals (2026): up to 50% off lego, board games, and toys",
+    "content_hash": "4a87c04d1640920a31a57c64fea4d275"
+  },
+  {
+    "title": "Best Dyson Vacuum Black Friday Deals (2026): Up to $400 Off",
+    "normalized": "best dyson vacuum black friday deals (2026): up to $400 off",
+    "content_hash": "e9826b4a25ab4b87965aefbf92bbde72"
+  },
+  {
+    "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
+    "normalized": "best black friday nintendo switch 2 deals (2026): up to $50 off bundles, games, accessories",
+    "content_hash": "6e771d608c36e877cf80b31efa99a8b0"
   }
 ]
