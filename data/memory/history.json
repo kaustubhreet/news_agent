@@ -1,130 +1,5 @@
 [
   {
-    "title": "Donald Trump really wants Tim Cook to run Nvidia",
-    "normalized": "donald trump really wants tim cook to run nvidia",
-    "content_hash": "86e1e857996242b7cd7b25c343010c87"
-  },
-  {
-    "title": "Democrats launch Nvidia investigation, write scathing letter on Huang\u2019s \u2018scheme\u2019 with Trump",
-    "normalized": "democrats launch nvidia investigation, write scathing letter on huang's 'scheme' with trump",
-    "content_hash": "5c814788caf4015645abc3bda3544c91"
-  },
-  {
-    "title": "Jensen Huang was having a third affair, Reuters reports",
-    "normalized": "jensen huang was having a third affair, reuters reports",
-    "content_hash": "028834764762f99bf691a20254b59e10"
-  },
-  {
-    "title": "\u2018It\u2019s a mistake\u2019: reactions from tech leaders on Jensen Huang\u2019s resignation",
-    "normalized": "'it's a mistake': reactions from tech leaders on jensen huang's resignation",
-    "content_hash": "6d9f660755e4233ffbcdfb225a660d71"
-  },
-  {
-    "title": "OpenAI, Google, Anthropic hit with lawsuit to stop AI development",
-    "normalized": "openai, google, anthropic hit with lawsuit to stop ai development",
-    "content_hash": "2f082b5424a3bd47578953ea891a53de"
-  },
-  {
-    "title": "Fake OpenAI, SpaceX events used to steal Microsoft, Google accounts",
-    "normalized": "fake openai, spacex events used to steal microsoft, google accounts",
-    "content_hash": "ae5796f68617d9bea46cf9551ce75a73"
-  },
-  {
-    "title": "Luminal Lands $25M Series A as Standard Capital Leads the Round",
-    "normalized": "luminal lands $25m series a as standard capital leads the round",
-    "content_hash": "c2736cfa846e751ccaf2b21a0a7d3409"
-  },
-  {
-    "title": "Nebius tests the neocloud playbook with $40 billion in planned spending",
-    "normalized": "nebius tests the neocloud playbook with $40 billion in planned spending",
-    "content_hash": "54ee47b65e4676284799aa219d7d861b"
-  },
-  {
-    "title": "Google\u2019s latest Search upgrade promises better answers to your most complicated questions",
-    "normalized": "google's latest search upgrade promises better answers to your most complicated questions",
-    "content_hash": "8dca2f1ea86e7adcbaf87704e3e083ba"
-  },
-  {
-    "title": "Silicon Valley Is Still Defending Jensen Huang",
-    "normalized": "silicon valley is still defending jensen huang",
-    "content_hash": "34a76f9c4337f937f88013e6e0cee82a"
-  },
-  {
-    "title": "Jensen Huang Is Out. Will Nvidia\u2019s Rivals Cash In?",
-    "normalized": "jensen huang is out. will nvidia's rivals cash in?",
-    "content_hash": "9ae9b920514c3acb8d7e4c64bea37165"
-  },
-  {
-    "title": "Microsoft Outlook is still down",
-    "normalized": "microsoft outlook is still down",
-    "content_hash": "cc73312906e6b8063ef721972f5262bd"
-  },
-  {
-    "title": "Google\u2019s new Gemini model is better at understanding complicated questions",
-    "normalized": "google's new gemini model is better at understanding complicated questions",
-    "content_hash": "a8eafd3dbca1ace553f28b5a9d9ef78a"
-  },
-  {
-    "title": "Here are the 25 original Xbox games you can now play on PC",
-    "normalized": "here are the 25 original xbox games you can now play on pc",
-    "content_hash": "1cdcc59ebac4affedc4780071aa68784"
-  },
-  {
-    "title": "OpenAI wants agents to tell websites where you are",
-    "normalized": "openai wants agents to tell websites where you are",
-    "content_hash": "cc4a7301f94613aea9c36d51c6cc4769"
-  },
-  {
-    "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-    "normalized": "nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-    "content_hash": "34c800f9abe0ae0d9da46ee40251dff6"
-  },
-  {
-    "title": "DuPont Partners with Microsoft and NobleAI on Agentic AI for R&D",
-    "normalized": "dupont partners with microsoft and nobleai on agentic ai for r&d",
-    "content_hash": "ac3faf4e3c2c555e2f67f894db137497"
-  },
-  {
-    "title": "Neal and Wyden Open Probe Into Nvidia\u2019s China Chip Sales",
-    "normalized": "neal and wyden open probe into nvidia's china chip sales",
-    "content_hash": "592c1569dff20ba69d0d52ea8c51ef4d"
-  },
-  {
-    "title": "Unemployment Labs Reports Blackwell Patterns in Chinese AI Models",
-    "normalized": "unemployment labs reports blackwell patterns in chinese ai models",
-    "content_hash": "8aff5c86c627629486ce6b9498093a9d"
-  },
-  {
-    "title": "Public Citizen, Advocacy Groups Sue to Freeze Frontier AI Development",
-    "normalized": "public citizen, advocacy groups sue to freeze frontier ai development",
-    "content_hash": "f7578e74515354c8d4028c9211ba25f2"
-  },
-  {
-    "title": "Muse can now place calls to US businesses \u2014 if you pay",
-    "normalized": "muse can now place calls to us businesses -- if you pay",
-    "content_hash": "96a0163ec0727eaad209521ba9958a8f"
-  },
-  {
-    "title": "SoftBank\u2019s billion-dollar loss may have put a cap on AI\u2019s natural gas ambitions",
-    "normalized": "softbank's billion-dollar loss may have put a cap on ai's natural gas ambitions",
-    "content_hash": "0f8cd7614abef267bdca185b92f8fce0"
-  },
-  {
-    "title": "Phota Labs uses AI to turn everyday photos into professional-looking shots",
-    "normalized": "phota labs uses ai to turn everyday photos into professional-looking shots",
-    "content_hash": "26c056cfbe46e027ddb64ee2259c52ca"
-  },
-  {
-    "title": "Jensen Huang agrees to testify before Congress",
-    "normalized": "jensen huang agrees to testify before congress",
-    "content_hash": "d9c5fc1648240877149e4bfd58103482"
-  },
-  {
-    "title": "Whoop just launched a social network",
-    "normalized": "whoop just launched a social network",
-    "content_hash": "3e890df5d49b4256fe769592185453e5"
-  },
-  {
     "title": "Export-banned Nvidia chips are behind China\u2019s most powerful AI models\u2014uh oh, Jensen!",
     "normalized": "export-banned nvidia chips are behind china's most powerful ai models--uh oh, jensen!",
     "content_hash": "a8e0ee0681d0c4ca79911539a34fab83"
@@ -2498,5 +2373,130 @@
     "title": "Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre",
     "normalized": "arvica cloud secures us$28m commitment for queensland ai data centre",
     "content_hash": "93899aa74a1fcc8b1080a7c5cc7f7411"
+  },
+  {
+    "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+    "normalized": "these early cyber monday gaming laptop deals offer the most gpu for the least money",
+    "content_hash": "0c868df9b996a25ae80ae3570faadb2b"
+  },
+  {
+    "title": "India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "normalized": "india's astrobase raises $75m to build spacex-style reusable rockets",
+    "content_hash": "54c1a4603667f707f11b49383db39df1"
+  },
+  {
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "normalized": "jensen huang scheduled to testify before congress this week",
+    "content_hash": "4e43b32f50d170865557f1553967b72a"
+  },
+  {
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "normalized": "four federal cases trace $974m in nvidia chips and servers to china",
+    "content_hash": "7d78a1dc0e436751f78492ed69c29666"
+  },
+  {
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "normalized": "rocket, an indian rival to lovable and replit, is shutting down",
+    "content_hash": "e32906c9fa14c94fc8443556f1e848b2"
+  },
+  {
+    "title": "Rocket to Shut Down After Investors Cancel Planned Funding Round",
+    "normalized": "rocket to shut down after investors cancel planned funding round",
+    "content_hash": "b136b4a94d6265c47cb1eb04a6de0de8"
+  },
+  {
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "normalized": "from smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "content_hash": "33dcf13fab6a0b738d7d5fb846b6935a"
+  },
+  {
+    "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
+    "normalized": "whatever you do with ai, don't use it to secretly record your dates",
+    "content_hash": "af25e8a2ec91d9eae3bb44a229301341"
+  },
+  {
+    "title": "Is the newsletter business slowing down?",
+    "normalized": "is the newsletter business slowing down?",
+    "content_hash": "ebb4b4cd6f778f03d55c4bdf5f34ae12"
+  },
+  {
+    "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+    "normalized": "spacex denies that starlink was used by iranian military against u.s.",
+    "content_hash": "18407fd9fbb5d5d9dc39e989e0b3359a"
+  },
+  {
+    "title": "TechCrunch Mobility: Uber and Nuro enter Waymo\u2019s turf",
+    "normalized": "techcrunch mobility: uber and nuro enter waymo's turf",
+    "content_hash": "54b9ec806f4e6d0e02f161825997ff53"
+  },
+  {
+    "title": "RuneScape breached, dev says change your password ASAP",
+    "normalized": "runescape breached, dev says change your password asap",
+    "content_hash": "2babc753d835fe237230d0a0280b62bb"
+  },
+  {
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "normalized": "nvidia reportedly cuts gaming gpu supply by another 20-30% for q4",
+    "content_hash": "236fbc29307af3ae5e639f783508a0ec"
+  },
+  {
+    "title": "Anthropic Denies Training Claude to Sabotage Users\u2019 Work",
+    "normalized": "anthropic denies training claude to sabotage users' work",
+    "content_hash": "797abd31d59037db1a48c9edde8a708d"
+  },
+  {
+    "title": "Vikram Srivats, CCO & Head of Product Experience at WaveMaker \u2013 Interview Series",
+    "normalized": "vikram srivats, cco & head of product experience at wavemaker - interview series",
+    "content_hash": "d16f6e0df38b2943a18eeb5d5feea330"
+  },
+  {
+    "title": "Trump-backed crypto token takes another dive",
+    "normalized": "trump-backed crypto token takes another dive",
+    "content_hash": "335e2d513df43dbe51569135d63c18f9"
+  },
+  {
+    "title": "QuietOn 4 noise cancellation buds work well in India\u2019s loud surroundings, but I have one big gripe",
+    "normalized": "quieton 4 noise cancellation buds work well in india's loud surroundings, but i have one big gripe",
+    "content_hash": "e12aeac156525276772ad060aa822e81"
+  },
+  {
+    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+    "normalized": "the cadillac vistiq is a luxuriously good deal, but maybe not for long",
+    "content_hash": "b410a11a4aea84b82d6066e7a56a4d70"
+  },
+  {
+    "title": "The best gadgets to gift the readers in your life this holiday season",
+    "normalized": "the best gadgets to gift the readers in your life this holiday season",
+    "content_hash": "4300bc2038a1f98efb2f4205feb0c4f4"
+  },
+  {
+    "title": "This new sports app is designed specifically for women\u2019s sports",
+    "normalized": "this new sports app is designed specifically for women's sports",
+    "content_hash": "6f00f818b217539627e818eb49177420"
+  },
+  {
+    "title": "X finally gets parental controls after 20 years",
+    "normalized": "x finally gets parental controls after 20 years",
+    "content_hash": "c3677261aea1976059e57bd5b6dfcef1"
+  },
+  {
+    "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+    "normalized": "the best cyber monday macbook deals take up to $300 off",
+    "content_hash": "c3fd836aa5b98961dc6e5e4e243bf68e"
+  },
+  {
+    "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+    "normalized": "apple cyber monday deals (2026): airpods, ipads, macbooks, and more",
+    "content_hash": "30abd562befab03270fa7d9fd914cb43"
+  },
+  {
+    "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
+    "normalized": "the 31+ very best amazon black friday deals (2026): up to 50% off",
+    "content_hash": "6094aaf8353282ff056b6772c76c5004"
+  },
+  {
+    "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+    "normalized": "how to run your favorite vintage 1990s screensavers on your mac",
+    "content_hash": "a1d7391f1ea79b465b72832960adb587"
   }
 ]
