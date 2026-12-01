@@ -1,105 +1,5 @@
 [
   {
-    "title": "Export-banned Nvidia chips are behind China\u2019s most powerful AI models\u2014uh oh, Jensen!",
-    "normalized": "export-banned nvidia chips are behind china's most powerful ai models--uh oh, jensen!",
-    "content_hash": "a8e0ee0681d0c4ca79911539a34fab83"
-  },
-  {
-    "title": "Israel\u2019s VCs see opportunity for challengers in Nvidia\u2019s turmoil",
-    "normalized": "israel's vcs see opportunity for challengers in nvidia's turmoil",
-    "content_hash": "6adda8c79e86d05a29276e22a4a970c3"
-  },
-  {
-    "title": "Jensen Huang was reckless with the environment, too",
-    "normalized": "jensen huang was reckless with the environment, too",
-    "content_hash": "873e1317f620b39a83ad6842501ec9f1"
-  },
-  {
-    "title": "ChatGPT\u2019s new Wallet lets AI agents shop and check out for you",
-    "normalized": "chatgpt's new wallet lets ai agents shop and check out for you",
-    "content_hash": "35de1cb71168b9de382c65909d389cdc"
-  },
-  {
-    "title": "What&#8217;s really at stake in the Jensen Huang saga",
-    "normalized": "what's really at stake in the jensen huang saga",
-    "content_hash": "18b339b177bb67a1355689dbb2fb5363"
-  },
-  {
-    "title": "Microsoft\u2019s latest email outage turned into a full-blown global cloud crisis",
-    "normalized": "microsoft's latest email outage turned into a full-blown global cloud crisis",
-    "content_hash": "6d8315c80e81717b1e258ef8320ae750"
-  },
-  {
-    "title": "Bloomberg details web of Chinese AI companies with smuggled NVIDIA chips linked to Alice Huang",
-    "normalized": "bloomberg details web of chinese ai companies with smuggled nvidia chips linked to alice huang",
-    "content_hash": "cafaad7a9aac039761a36c94fd2c2bac"
-  },
-  {
-    "title": "Microsoft&#8217;s massive Outlook outage continues",
-    "normalized": "microsoft's massive outlook outage continues",
-    "content_hash": "e8ff033f43037db7ef89444e35eb94db"
-  },
-  {
-    "title": "Databricks Details Three Enterprise Adoption Paths for OpenAI Tools",
-    "normalized": "databricks details three enterprise adoption paths for openai tools",
-    "content_hash": "96aefcac44d8ceb7bfa2438b61247eaa"
-  },
-  {
-    "title": "OpenAI Launches ChatGPT Wallet for Agent-Assisted Purchases",
-    "normalized": "openai launches chatgpt wallet for agent-assisted purchases",
-    "content_hash": "8dee64e1bb4a613b82ae7d8f44351631"
-  },
-  {
-    "title": "Uber confirms hackers stole thousands of drivers\u2019 license information in data breach",
-    "normalized": "uber confirms hackers stole thousands of drivers' license information in data breach",
-    "content_hash": "41a8e32a061351820ce80e752282dfa5"
-  },
-  {
-    "title": "ElevenLabs\u2019 new app combines meeting note-taking and dictation for teams",
-    "normalized": "elevenlabs' new app combines meeting note-taking and dictation for teams",
-    "content_hash": "245cae5e9fc6183d92f75fb9ba769aa6"
-  },
-  {
-    "title": "This Startup Is Betting on AI Microdramas to Get More Black Stories in Hollywood",
-    "normalized": "this startup is betting on ai microdramas to get more black stories in hollywood",
-    "content_hash": "83c08c434d316c273af9b3537af66ff7"
-  },
-  {
-    "title": "\u2018Bring Back THE Boss\u2019: Nvidia Employees Petition for Jensen Huang\u2019s Return",
-    "normalized": "'bring back the boss': nvidia employees petition for jensen huang's return",
-    "content_hash": "c411603e3575b315ef4d4c8b90fef1f8"
-  },
-  {
-    "title": "When an AI Agent Goes Wrong, Can You Stop It?",
-    "normalized": "when an ai agent goes wrong, can you stop it?",
-    "content_hash": "27a0b2a29cee0af7945d35c009580220"
-  },
-  {
-    "title": "Hackers Exploit N-central Flaws to Infect 21 Servers, Including 19 Running Hotfix 2",
-    "normalized": "hackers exploit n-central flaws to infect 21 servers, including 19 running hotfix 2",
-    "content_hash": "46bd0c0aa3ab2c7e3672fa18334347dc"
-  },
-  {
-    "title": "Webinar: See How Identity Blind Spots Put Your SOC at Risk and How to Close Them",
-    "normalized": "webinar: see how identity blind spots put your soc at risk and how to close them",
-    "content_hash": "2a9f8e6b08ebcbe3cd4e771f83afb271"
-  },
-  {
-    "title": "Calendar Invites and Live Proxies: Inside a Google Session Hijacking Campaign",
-    "normalized": "calendar invites and live proxies: inside a google session hijacking campaign",
-    "content_hash": "9209a0743425ad6a6a073ff9ce566e78"
-  },
-  {
-    "title": "You can now tempt fate and give your banking information to ChatGPT",
-    "normalized": "you can now tempt fate and give your banking information to chatgpt",
-    "content_hash": "d7d235127b146eb587f376a256ba82f3"
-  },
-  {
-    "title": "Surface Laptop Ultra review: The most powerful Surface yet, but it still lags behind Apple",
-    "normalized": "surface laptop ultra review: the most powerful surface yet, but it still lags behind apple",
-    "content_hash": "4143ae0f7a0c42d0da7eb3e2ed8391a2"
-  },
-  {
     "title": "Ex-NVIDIA CEO Jensen Huang is set to testify before Congress this month",
     "normalized": "ex-nvidia ceo jensen huang is set to testify before congress this month",
     "content_hash": "67f19ef23e3db27f0e2235ec45c862fa"
@@ -2498,5 +2398,105 @@
     "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
     "normalized": "how to run your favorite vintage 1990s screensavers on your mac",
     "content_hash": "a1d7391f1ea79b465b72832960adb587"
+  },
+  {
+    "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+    "normalized": "these gaming laptop cyber monday deals offer much better prices for the latest nvidia gpus",
+    "content_hash": "a8d91cc00045155bd0dd6ea9ac9bb445"
+  },
+  {
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "normalized": "nvidia tightens chip controls with new hires and tracking requirements",
+    "content_hash": "83f7a2560c2aed175f212fb70b203c6e"
+  },
+  {
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "normalized": "amazon launches ai-native docs, sheets, and slides to challenge microsoft and google",
+    "content_hash": "8c2bc5a78ea33ece8273c5d2cd4948c8"
+  },
+  {
+    "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+    "normalized": "openai echoes anthropic's call to pace ai, minus the details",
+    "content_hash": "2f5276210345b2db61ca3840f90b69ab"
+  },
+  {
+    "title": "Nvidia is reportedly considering \u2018sweeping changes\u2019 to its board following the Jensen Huang crisis",
+    "normalized": "nvidia is reportedly considering 'sweeping changes' to its board following the jensen huang crisis",
+    "content_hash": "d4d5542d5f7770efd1f641831c9d1b72"
+  },
+  {
+    "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "normalized": "taiwan's gigabyte says nvidia servers reportedly in china were shipped to malaysia",
+    "content_hash": "ccc37e8a91766e2e131579952385786c"
+  },
+  {
+    "title": "UK says cyberattack on pensions department was \u2018AI-enabled\u2019",
+    "normalized": "uk says cyberattack on pensions department was 'ai-enabled'",
+    "content_hash": "c20cfd49c8e574958f4177a3738ed5c9"
+  },
+  {
+    "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
+    "normalized": "anthropic says its ai hasn't broken current encryption standards",
+    "content_hash": "c9d215ba8eb1121a06a49c01f867783d"
+  },
+  {
+    "title": "OpenAI\u2019s latest model cracked a  historical mystery. That\u2019s a warning for the future.",
+    "normalized": "openai's latest model cracked a historical mystery. that's a warning for the future.",
+    "content_hash": "90487a673d86c02d408ad1690c1532e3"
+  },
+  {
+    "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
+    "normalized": "new ai-driven chemistry discovery points the way to 'alien science'",
+    "content_hash": "a8937b2bb64883112b4de098ce5eb694"
+  },
+  {
+    "title": "Google backtracks on controversial AI training policy",
+    "normalized": "google backtracks on controversial ai training policy",
+    "content_hash": "bd3fe1f0a7b7593e5cf0f828b61293f8"
+  },
+  {
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "normalized": "anthropic delays its next ai model as amodei calls for laws to slow the frontier",
+    "content_hash": "dd1e4005299255d12da0c4f01def665a"
+  },
+  {
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "normalized": "this startup uses ai to predict building and bridge collapses from space",
+    "content_hash": "c1cc0e5f4d76ca13897886d5c6d76a01"
+  },
+  {
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "normalized": "next-gen cpu startup nuvacore hits $2.2b valuation",
+    "content_hash": "6a87e89459f0e7b91558447d15b481d9"
+  },
+  {
+    "title": "Google to roll out SMS verification to resolve automated account locks",
+    "normalized": "google to roll out sms verification to resolve automated account locks",
+    "content_hash": "fe0e7e3ee20cf77cf7eebe2410125221"
+  },
+  {
+    "title": "Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+    "normalized": "last chance: the best cyber monday macbook deals take up to $300 off",
+    "content_hash": "98a3293a437770511031e7c09eb0454b"
+  },
+  {
+    "title": "Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+    "normalized": "last call for apple cyber monday deals (2026): airpods, ipads, macbooks, and more",
+    "content_hash": "57c777aac2d01dbf0222166bd1e82e1e"
+  },
+  {
+    "title": "Best Cyber Monday AirPods Deals (2026): Up to $150 Off",
+    "normalized": "best cyber monday airpods deals (2026): up to $150 off",
+    "content_hash": "2998655e3e182ece3b4e49cba116c5bb"
+  },
+  {
+    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+    "normalized": "threatbook kills open-source version of cyberstrikeai after hackers use it to automate attacks",
+    "content_hash": "edcc510abb2c948cbb960f564ae219a3"
+  },
+  {
+    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+    "normalized": "pcloud password manager hit by cyber attack involving email address exposure and login attempts",
+    "content_hash": "157b8103fb42ddc9a28cbe800d4a1c2c"
   }
 ]
