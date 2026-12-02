@@ -1,105 +1,5 @@
 [
   {
-    "title": "Ex-NVIDIA CEO Jensen Huang is set to testify before Congress this month",
-    "normalized": "ex-nvidia ceo jensen huang is set to testify before congress this month",
-    "content_hash": "67f19ef23e3db27f0e2235ec45c862fa"
-  },
-  {
-    "title": "You can adjust the position of the trackball on Keychron\u2019s new wireless mouse",
-    "normalized": "you can adjust the position of the trackball on keychron's new wireless mouse",
-    "content_hash": "2b9a93d156c3358665bcf260aea4daf9"
-  },
-  {
-    "title": "The smallest version of Camp Snap\u2019s retro digital camcorder fits on your keychain",
-    "normalized": "the smallest version of camp snap's retro digital camcorder fits on your keychain",
-    "content_hash": "8af331dc17370cf3ea4e290e3e4f1293"
-  },
-  {
-    "title": "The new Apple TV has a YouTube problem",
-    "normalized": "the new apple tv has a youtube problem",
-    "content_hash": "f9233b2ca7172090e17d54ace7eb07d1"
-  },
-  {
-    "title": "Apple announces release dates for the first Apple Home Collection smart devices",
-    "normalized": "apple announces release dates for the first apple home collection smart devices",
-    "content_hash": "b2d25b02abfc4e9f2fae4cc6e76fde38"
-  },
-  {
-    "title": "Jensen Huang\u2019s departure blasts big hole in AI startup funding, VCs and founders say",
-    "normalized": "jensen huang's departure blasts big hole in ai startup funding, vcs and founders say",
-    "content_hash": "c65dac047eab0bf7e64d1d32ebe6fa71"
-  },
-  {
-    "title": "Nvidia Allegedly Engineered Scarcity by Funding AI Startups to Buy Its GPUs",
-    "normalized": "nvidia allegedly engineered scarcity by funding ai startups to buy its gpus",
-    "content_hash": "ed252bd0d9b8875f276c6e0ef7f8c8e3"
-  },
-  {
-    "title": "Export-banned Nvidia chips are behind China\u2019s most powerful AI models \u2014 uh-oh, Jensen!",
-    "normalized": "export-banned nvidia chips are behind china's most powerful ai models -- uh-oh, jensen!",
-    "content_hash": "3884c1017aa46ae21a9ebaa104285ee1"
-  },
-  {
-    "title": "ChatGPT Wallet lets OpenAI\u2019s Dots agents make purchases for you",
-    "normalized": "chatgpt wallet lets openai's dots agents make purchases for you",
-    "content_hash": "1d75b41a03ac5df476972a78f51f055a"
-  },
-  {
-    "title": "AI agent startup LangChain hits $3B valuation",
-    "normalized": "ai agent startup langchain hits $3b valuation",
-    "content_hash": "b27a78b5d2211729635e437fe5394924"
-  },
-  {
-    "title": "Route coding agent requests to the right model on Amazon Bedrock with NVIDIA NeMo Switchyard",
-    "normalized": "route coding agent requests to the right model on amazon bedrock with nvidia nemo switchyard",
-    "content_hash": "c09c4ccef3fc4b77a33eacc4e5530acc"
-  },
-  {
-    "title": "Here\u2019s how you can save on your GTA VI preorder ahead of launch",
-    "normalized": "here's how you can save on your gta vi preorder ahead of launch",
-    "content_hash": "4b3f8d2f8ec7d4072ed27acad32d4314"
-  },
-  {
-    "title": "Microsoft&#8217;s massive Outlook outage might be over",
-    "normalized": "microsoft's massive outlook outage might be over",
-    "content_hash": "e1dc6625eb52805956ce1d6e4a845ea8"
-  },
-  {
-    "title": "US government grounds all flights across the United States \u2018due to extraordinary circumstances\u2019",
-    "normalized": "us government grounds all flights across the united states 'due to extraordinary circumstances'",
-    "content_hash": "0ff58a0c846f754103a51d54bb167eb4"
-  },
-  {
-    "title": "This young startup wants to power floating data centers with the ocean\u2019s heat, and investors are already on board",
-    "normalized": "this young startup wants to power floating data centers with the ocean's heat, and investors are already on board",
-    "content_hash": "4f54fa86bf4c7c74dcd7f4ffa8a9d9e0"
-  },
-  {
-    "title": "Microsoft 365 Crawls Back to Life After a 24-Hour Outage",
-    "normalized": "microsoft 365 crawls back to life after a 24-hour outage",
-    "content_hash": "7fcaa345ab7cc23566658118ccb52cea"
-  },
-  {
-    "title": "FAA lifts nationwide ground stop that blocked takeoffs for hours",
-    "normalized": "faa lifts nationwide ground stop that blocked takeoffs for hours",
-    "content_hash": "9b850081c7468a6c84664c6ba20a4ce2"
-  },
-  {
-    "title": "Amazon has a plan to index the world\u2019s online shopping data",
-    "normalized": "amazon has a plan to index the world's online shopping data",
-    "content_hash": "451408093d153f9f72abd968ed5bec42"
-  },
-  {
-    "title": "CMF\u2019s milk carton-shaped Bluetooth speaker is down to a new low price",
-    "normalized": "cmf's milk carton-shaped bluetooth speaker is down to a new low price",
-    "content_hash": "c0673ae938fbeaafaf6c1310ce88d939"
-  },
-  {
-    "title": "Reverse engineering my Coway air purifier to ditch the cloud",
-    "normalized": "reverse engineering my coway air purifier to ditch the cloud",
-    "content_hash": "26598e82d4b2a6bf122713691fb705ca"
-  },
-  {
     "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers hands-free",
     "normalized": "anthropic upgrades claude code projects to run parallel ai workers hands-free",
     "content_hash": "c0e45736122670eaefc92512995a9ce1"
@@ -2498,5 +2398,105 @@
     "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
     "normalized": "pcloud password manager hit by cyber attack involving email address exposure and login attempts",
     "content_hash": "157b8103fb42ddc9a28cbe800d4a1c2c"
+  },
+  {
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "normalized": "openai and anthropic ai agents cheat far less than rivals, new tests find",
+    "content_hash": "64f6e759e7ff898533253c1649b84540"
+  },
+  {
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "normalized": "huang defends china chip strategy, denies national security violations",
+    "content_hash": "cd634db5c127994193925385694b673d"
+  },
+  {
+    "title": "Jensen Huang\u2019s congressional gauntlet is just getting started",
+    "normalized": "jensen huang's congressional gauntlet is just getting started",
+    "content_hash": "2c6c46eeb83d1737d10b1a31f9017ec1"
+  },
+  {
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "normalized": "spacex is planning to launch $19 billion of chips into space every year",
+    "content_hash": "5ebf82663f0254b868acaf721c4b52e1"
+  },
+  {
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "normalized": "docker sandboxes flaw lets malicious ai agent kit updates steal developers' api keys",
+    "content_hash": "ccbc656484315b7f8db71122d66d30a8"
+  },
+  {
+    "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
+    "normalized": "google reportedly plans to 'fundamentally shift' search with ai",
+    "content_hash": "b6f408989517311ecec0a650eba4bc95"
+  },
+  {
+    "title": "Gray Swan Launches AI Hazard Tracker With Agent Cheating Results",
+    "normalized": "gray swan launches ai hazard tracker with agent cheating results",
+    "content_hash": "06c0c7895b7837aab6ba653456d04cd5"
+  },
+  {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "normalized": "the unfolding jensen huang scandal: a timeline",
+    "content_hash": "e928072744b13fb7e23959f31cfc6762"
+  },
+  {
+    "title": "AI data startup Eon raises $250M at $7B valuation",
+    "normalized": "ai data startup eon raises $250m at $7b valuation",
+    "content_hash": "a80f761240619cdef382fd9a0f6b097d"
+  },
+  {
+    "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+    "normalized": "google fixes authenticator bug that locked iphone users out of their accounts",
+    "content_hash": "8faebb2a5bb6d7efef238fa82607a6fe"
+  },
+  {
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "normalized": "google expands its tools for publishers as search traffic dries up",
+    "content_hash": "31c3acf10d9f255a7cdfbde339bbbd2a"
+  },
+  {
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "normalized": "google and anthropic ai found an 18-year-old uefi flaw that can bypass secure boot",
+    "content_hash": "d05a8df50549e32e3b81b14c6a422fd2"
+  },
+  {
+    "title": "Google will allow you to opt out of AI training without losing your search history",
+    "normalized": "google will allow you to opt out of ai training without losing your search history",
+    "content_hash": "bd2dab6f95cffa12a4f54a295f03a124"
+  },
+  {
+    "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
+    "normalized": "anthropic seemed poised to end privacy -- then its research dropped",
+    "content_hash": "06e5d5e21d24acca0b9a99c99be922c6"
+  },
+  {
+    "title": "AWS Plans to Deploy 2 Million More NVIDIA GPUs for AI Compute",
+    "normalized": "aws plans to deploy 2 million more nvidia gpus for ai compute",
+    "content_hash": "a7fa28d34c7fc2980752bf663dcfb6f8"
+  },
+  {
+    "title": "Europe\u2019s Planet A looks beyond climate tech with new $215M fund",
+    "normalized": "europe's planet a looks beyond climate tech with new $215m fund",
+    "content_hash": "2f75c76476d78cce2b0b53d3eee1b610"
+  },
+  {
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "normalized": "once worth over $1b, bankrupt character.ai is poised to sell user data for $10m to an anonymous bidder",
+    "content_hash": "a1b0567af2fac0a036ee48a233305d97"
+  },
+  {
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "normalized": "spacex wants to power starmind data center by skirting major source air pollution regulations",
+    "content_hash": "0e724c8dfc726b34937351d2c52525ec"
+  },
+  {
+    "title": "Meta\u2019s Muse Charm is officially on sale",
+    "normalized": "meta's muse charm is officially on sale",
+    "content_hash": "3e1be5349181d949324593e83e0f20a5"
+  },
+  {
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
+    "normalized": "amazon releases its first open-weight model, ergo, to protect enterprise 'exhaust'",
+    "content_hash": "cd55857fc3b53d18d0b5cbce52a98cef"
   }
 ]
