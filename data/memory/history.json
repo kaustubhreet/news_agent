@@ -1,130 +1,5 @@
 [
   {
-    "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers hands-free",
-    "normalized": "anthropic upgrades claude code projects to run parallel ai workers hands-free",
-    "content_hash": "c0e45736122670eaefc92512995a9ce1"
-  },
-  {
-    "title": "Nvidia director sold nearly $1B in stock weeks before the Jensen Huang scandal",
-    "normalized": "nvidia director sold nearly $1b in stock weeks before the jensen huang scandal",
-    "content_hash": "4e2e1724cea52618b40ed036cdedf16b"
-  },
-  {
-    "title": "Autonomous (YC F25) is hiring MTS to build AI agents that manage your wealth",
-    "normalized": "autonomous (yc f25) is hiring mts to build ai agents that manage your wealth",
-    "content_hash": "50a7ad2065ab94c8331ef8f3eaa52a69"
-  },
-  {
-    "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-    "normalized": "shield helps technicians hand off legacy portal work with openai",
-    "content_hash": "058835e95726dd49a96e06a195d8d2f3"
-  },
-  {
-    "title": "How Amplitude ships product improvements in 1\u20132 days with OpenAI",
-    "normalized": "how amplitude ships product improvements in 1-2 days with openai",
-    "content_hash": "581dbcf2bf9405815b6af0757de2d9cb"
-  },
-  {
-    "title": "Gondola doubles revenue as its team builds more with Codex",
-    "normalized": "gondola doubles revenue as its team builds more with codex",
-    "content_hash": "a66e662b345b2cf57024108ad1883ee5"
-  },
-  {
-    "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-    "normalized": "cogent and openai build cyber defense factories for enterprises",
-    "content_hash": "11e173378caaf856924e773a91e4ee6d"
-  },
-  {
-    "title": "Kuken Industries searches 70 years of drawings in minutes",
-    "normalized": "kuken industries searches 70 years of drawings in minutes",
-    "content_hash": "4306846de2d397813f1028f29d2bdd78"
-  },
-  {
-    "title": "Architecture patterns for fast session startup on Amazon Bedrock AgentCore runtime",
-    "normalized": "architecture patterns for fast session startup on amazon bedrock agentcore runtime",
-    "content_hash": "0fced8034a29f2e10e651b85b510ed53"
-  },
-  {
-    "title": "Building a self-service LLM gateway with Amazon Bedrock and LiteLLM",
-    "normalized": "building a self-service llm gateway with amazon bedrock and litellm",
-    "content_hash": "c63e6b35d5398c1c84cd54433b272917"
-  },
-  {
-    "title": "Evening newswrap: Rahul Gandhi questions legitimacy of 2024 polls; US flight meltdown exposes ageing air traffic control system, and more",
-    "normalized": "evening newswrap: rahul gandhi questions legitimacy of 2024 polls; us flight meltdown exposes ageing air traffic control system, and more",
-    "content_hash": "d9a017a8aa05d4202349b33a0fee47a5"
-  },
-  {
-    "title": "Businesses in ChatGPT",
-    "normalized": "businesses in chatgpt",
-    "content_hash": "a26b4dc2484b3c75912ceefb63eb4b79"
-  },
-  {
-    "title": "Here are our favorite deals from REI\u2019s giant Holiday Sale",
-    "normalized": "here are our favorite deals from rei's giant holiday sale",
-    "content_hash": "f5a5cad116d13178fcaf60a57827ec35"
-  },
-  {
-    "title": "Tesla is inviting some people to buy a Cybercab \u2018for personal use\u2019 \u2014 but read the fine print",
-    "normalized": "tesla is inviting some people to buy a cybercab 'for personal use' -- but read the fine print",
-    "content_hash": "596420c2de7d2b241990f3e0a03266b1"
-  },
-  {
-    "title": "SynthCorp: A Platform for Creating Benchmarks for Data Agents",
-    "normalized": "synthcorp: a platform for creating benchmarks for data agents",
-    "content_hash": "20ca1a37e5692c9f6202a7d67fa6845b"
-  },
-  {
-    "title": "Rational Use of Time for Social Coordination in Humans and AI",
-    "normalized": "rational use of time for social coordination in humans and ai",
-    "content_hash": "09c515fa2f0921decea514532370fecc"
-  },
-  {
-    "title": "RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving",
-    "normalized": "rsi-pdebench: a benchmark for self-improving agents in pde solving",
-    "content_hash": "6d81aee9ddf15ed9c05b396334aab85c"
-  },
-  {
-    "title": "EvoX: Rethinking the Agent Harness as a Runtime Policy",
-    "normalized": "evox: rethinking the agent harness as a runtime policy",
-    "content_hash": "2788062178eecb144f5694f8e883ee37"
-  },
-  {
-    "title": "Anthropic IPO Could Raise $64 Billion as Orders Reach Six Times",
-    "normalized": "anthropic ipo could raise $64 billion as orders reach six times",
-    "content_hash": "e11d83e070800dbf375d21542e92c5d3"
-  },
-  {
-    "title": "NVIDIA Says Permanent CEO Search Remains at Search-Firm Stage",
-    "normalized": "nvidia says permanent ceo search remains at search-firm stage",
-    "content_hash": "bc4cc3c4ee0c5b03e00d2331720c4811"
-  },
-  {
-    "title": "Where was Nvidia\u2019s security team?",
-    "normalized": "where was nvidia's security team?",
-    "content_hash": "53de58cf956946aee4e3e3062b3dd60a"
-  },
-  {
-    "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
-    "normalized": "the ai graveyard: a running list of projects and startups that didn't make it",
-    "content_hash": "d14790faa76bdeff3bfb22d5aa426274"
-  },
-  {
-    "title": "Asian governments react to Nvidia CEO Jensen Huang\u2019s exit",
-    "normalized": "asian governments react to nvidia ceo jensen huang's exit",
-    "content_hash": "5e452236017204db37c1e0bf76986a19"
-  },
-  {
-    "title": "Jensen Huang and the decline of the visionary showman founder CEO",
-    "normalized": "jensen huang and the decline of the visionary showman founder ceo",
-    "content_hash": "e98846d7bea6ea2fe9e6918bf7f0fca8"
-  },
-  {
-    "title": "Edge-Native Multimodal RAG: Hardware-Aware Quantization and Architectural Optimization for Consumer GPUs",
-    "normalized": "edge-native multimodal rag: hardware-aware quantization and architectural optimization for consumer gpus",
-    "content_hash": "444962467dfc9100f22ca50c4b6fd618"
-  },
-  {
     "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
     "normalized": "elon musk, other tech execs sign petition calling on nvidia to reinstate jensen huang",
     "content_hash": "783ed62d3fd530aaaa4915b0c17331ab"
@@ -2498,5 +2373,130 @@
     "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
     "normalized": "amazon releases its first open-weight model, ergo, to protect enterprise 'exhaust'",
     "content_hash": "cd55857fc3b53d18d0b5cbce52a98cef"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+    "normalized": "nvidia ceo jensen huang's credibility takes a beating in the senate",
+    "content_hash": "a7b02b4c13a3bc6e958277ed63deb1bf"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
+    "normalized": "nvidia ceo jensen huang blamed supply chain 'leakages' for chip smuggling",
+    "content_hash": "066afdda25f2ce7fa0f4439e8e17a811"
+  },
+  {
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "normalized": "huang explains why nvidia banned megaspeed in june 2025",
+    "content_hash": "51c1ac058a14fd1763bed30a264c928c"
+  },
+  {
+    "title": "9 big moments from Jensen Huang\u2019s hearing",
+    "normalized": "9 big moments from jensen huang's hearing",
+    "content_hash": "cd7f7ea7af8ac6c676aa21845bcbbac2"
+  },
+  {
+    "title": "T. Rowe Price raises $880M for late-stage startups",
+    "normalized": "t. rowe price raises $880m for late-stage startups",
+    "content_hash": "9b771cbd148cc817cf754e4fca610952"
+  },
+  {
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "normalized": "vibe-coding startups look to advertising for growth, but spam risks loom",
+    "content_hash": "8ddf6766868457c837c8aa8e81a394a0"
+  },
+  {
+    "title": "The most important indicator in AI hasn\u2019t turned red yet",
+    "normalized": "the most important indicator in ai hasn't turned red yet",
+    "content_hash": "6307341806b39671501319b261e7377d"
+  },
+  {
+    "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
+    "normalized": "'the board did not ask me to leave,' jensen huang says",
+    "content_hash": "b49cd5978e938a8cd0d054591e05ffde"
+  },
+  {
+    "title": "Silicon Valley, is this your king?",
+    "normalized": "silicon valley, is this your king?",
+    "content_hash": "6a9216f31ff2d5b1f94a6a86feb6102c"
+  },
+  {
+    "title": "Congress to Jensen: Seriously?",
+    "normalized": "congress to jensen: seriously?",
+    "content_hash": "bfeb629ea11e8f8e7b2b78011bdceec6"
+  },
+  {
+    "title": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+    "normalized": "openai trails internal targets in year-end push to increase revenue",
+    "content_hash": "1dce593eb3b7ee58aca0b667f292caeb"
+  },
+  {
+    "title": "Google just exposed OpenAI and Anthropic [video]",
+    "normalized": "google just exposed openai and anthropic [video]",
+    "content_hash": "3f00d44617c317a59a0e0684bcab2836"
+  },
+  {
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "normalized": "joint statement on transition to post-quantum cryptography",
+    "content_hash": "3e1469453b3fee4c149b5065b5243bf7"
+  },
+  {
+    "title": "Inference startup Baseten raises $3B at $30B valuation",
+    "normalized": "inference startup baseten raises $3b at $30b valuation",
+    "content_hash": "677cec8f995eab8060dcc7105548dbe3"
+  },
+  {
+    "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+    "normalized": "trump backs congressional investigation into nvidia ceo jensen huang",
+    "content_hash": "a9c3778027bfa1a66954d54cc7892a12"
+  },
+  {
+    "title": "YouTube TV\u2019s base plan price is increasing by $7",
+    "normalized": "youtube tv's base plan price is increasing by $7",
+    "content_hash": "676ed322ef39c84dbc246e128a2aa5ea"
+  },
+  {
+    "title": "Google\u2019s newest app is a collaborative game builder, Pillowfort",
+    "normalized": "google's newest app is a collaborative game builder, pillowfort",
+    "content_hash": "aad8a6490f35e002c593625788838a41"
+  },
+  {
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
+    "normalized": "aikido quadruples its valuation to $4b, becoming europe's most valuable cybersecurity startup",
+    "content_hash": "67b8ed43eec5c2a44111a4d38b541a04"
+  },
+  {
+    "title": "Jensen Huang\u2019s Story Keeps Changing",
+    "normalized": "jensen huang's story keeps changing",
+    "content_hash": "97378716b21360afd286172bdbfc765c"
+  },
+  {
+    "title": "Jensen Huang\u2019s \u2018I Don\u2019t Recall\u2019 Testimony",
+    "normalized": "jensen huang's 'i don't recall' testimony",
+    "content_hash": "4cf10bfb1bfc7b2d47249664570e7226"
+  },
+  {
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "normalized": "autonomous ai hacker targets perplexity, reportedly breaches two other companies",
+    "content_hash": "08e04796fcce3bae80e9876b1ddbdeaf"
+  },
+  {
+    "title": "Dots for ChatGPT Plus",
+    "normalized": "dots for chatgpt plus",
+    "content_hash": "3163b7d1ddbe479c9e3339614e707599"
+  },
+  {
+    "title": "Googlebooks now let you remap Caps Lock",
+    "normalized": "googlebooks now let you remap caps lock",
+    "content_hash": "3e33d45f86b25fa1c0bee6ef9953365f"
+  },
+  {
+    "title": "Google\u2019s easy-to-use mesh router is on sale for nearly a third of its usual price",
+    "normalized": "google's easy-to-use mesh router is on sale for nearly a third of its usual price",
+    "content_hash": "056ffc4508569276b7cb20ea255e9796"
+  },
+  {
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "normalized": "openai slapped with a human rights complaint over its climate pollution",
+    "content_hash": "53b06b8fe00aa0aa7721a8e69f422816"
   }
 ]
