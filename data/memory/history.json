@@ -1,130 +1,5 @@
 [
   {
-    "title": "Show HN: db-branch \u2013 database branches in seconds for AI agents and CI, via ZFS",
-    "normalized": "show hn: db-branch - database branches in seconds for ai agents and ci, via zfs",
-    "content_hash": "56589a95cb010500e9bc36147f18ef83"
-  },
-  {
-    "title": "Show HN: Local AI Video Agent",
-    "normalized": "show hn: local ai video agent",
-    "content_hash": "69738014463501db03b9ad9aeaed54e9"
-  },
-  {
-    "title": "Show HN: Pizza \u2013 An event-driven AI agent, no while true",
-    "normalized": "show hn: pizza - an event-driven ai agent, no while true",
-    "content_hash": "f370f6844f2d6a9206124097b09b700f"
-  },
-  {
-    "title": "FlashVMM \u2013 jail your AI agent in a MicroVM that boots in 18 ms",
-    "normalized": "flashvmm - jail your ai agent in a microvm that boots in 18 ms",
-    "content_hash": "7708761ae97d25e72e333605335f5ca5"
-  },
-  {
-    "title": "A Straight Line Predicts How Fast My Laptop Generates LLM Tokens",
-    "normalized": "a straight line predicts how fast my laptop generates llm tokens",
-    "content_hash": "64eb536f1fae2813dd2a1688a1c23cb9"
-  },
-  {
-    "title": "Anatomy of a trojan: backdooring an LLM by editing few dormant neurons",
-    "normalized": "anatomy of a trojan: backdooring an llm by editing few dormant neurons",
-    "content_hash": "0b9112c8e939d11928c726fb2fe9000e"
-  },
-  {
-    "title": "Let your AI agent call you, over MCP",
-    "normalized": "let your ai agent call you, over mcp",
-    "content_hash": "920a29a255ad56e65dd3f88671b1620f"
-  },
-  {
-    "title": "Stop building new AI agent orchestrators \u2013 there are 636",
-    "normalized": "stop building new ai agent orchestrators - there are 636",
-    "content_hash": "b4fb3c824e91a5990cd79f18433ba137"
-  },
-  {
-    "title": "Sandlock: Confining AI Agent Code with Unprivileged Linux Primitives",
-    "normalized": "sandlock: confining ai agent code with unprivileged linux primitives",
-    "content_hash": "2595059770e1a942667fdf449cedacf1"
-  },
-  {
-    "title": "Anthropic, can you please make up your mind with your models?",
-    "normalized": "anthropic, can you please make up your mind with your models?",
-    "content_hash": "5025ed4a373ab3e6b374e56e02f0f7db"
-  },
-  {
-    "title": "Anthropic bought a one-person, AI-powered biotech",
-    "normalized": "anthropic bought a one-person, ai-powered biotech",
-    "content_hash": "74bdc0dd4984ca5ce4982f6d2df3e270"
-  },
-  {
-    "title": "Bessent Gives Nvidia 10 Days to Address Export-Control Questions",
-    "normalized": "bessent gives nvidia 10 days to address export-control questions",
-    "content_hash": "35f8b9ccc711b4ddda3cf9ab67ab464c"
-  },
-  {
-    "title": "The tech products we enthusiastically recommend this holiday season",
-    "normalized": "the tech products we enthusiastically recommend this holiday season",
-    "content_hash": "07c70c76c639a59bf87ca83e3b0b25d7"
-  },
-  {
-    "title": "AI DJs Completely Kill My Groove",
-    "normalized": "ai djs completely kill my groove",
-    "content_hash": "9ba7c920149f8b6ca649e6e4fff85553"
-  },
-  {
-    "title": "This AI Tamagotchi Turns Everyday Objects Into Needy Virtual Pets",
-    "normalized": "this ai tamagotchi turns everyday objects into needy virtual pets",
-    "content_hash": "f62e4a1266c7740f26a92355f54e312f"
-  },
-  {
-    "title": "Trezor Confirms Hidden Implants in CryptoBilis-Sold Wallets That Can Steal Recovery Phrases",
-    "normalized": "trezor confirms hidden implants in cryptobilis-sold wallets that can steal recovery phrases",
-    "content_hash": "6a4259d20afd04c5da15ba1a21087050"
-  },
-  {
-    "title": "SilentAir Hijacks Asian Telecom Networks to Intercept SMS 2FA Codes and Spy on Taiwanese Users",
-    "normalized": "silentair hijacks asian telecom networks to intercept sms 2fa codes and spy on taiwanese users",
-    "content_hash": "4ff22f8bd74aa3d9eb0606ee4afc54ed"
-  },
-  {
-    "title": "Operation Endgame Takes Down Gootloader, CastleRAT and StealC Servers, Seizes 6.4M Stolen Logins",
-    "normalized": "operation endgame takes down gootloader, castlerat and stealc servers, seizes 6.4m stolen logins",
-    "content_hash": "b0db5aa1479eca2afb744f624b813720"
-  },
-  {
-    "title": "Hackers Exploit PHP2Shell Flaws in Check Point Gateways to Deploy TSGA Backdoor and Wipe ESXi Files",
-    "normalized": "hackers exploit php2shell flaws in check point gateways to deploy tsga backdoor and wipe esxi files",
-    "content_hash": "d6dc06c14024d9c3d4c01e0e363d3bed"
-  },
-  {
-    "title": "ThreatsDay: 59 Linux Kernel Bugs, Falcon Spyware, GSocket Backdoors + 17 More Stories",
-    "normalized": "threatsday: 59 linux kernel bugs, falcon spyware, gsocket backdoors + 17 more stories",
-    "content_hash": "f6dd6f08da54b9905d28949d87eb8c57"
-  },
-  {
-    "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
-    "normalized": "indian chip startup bharat semi lands $24m seed round as it eyes global ai sensor market",
-    "content_hash": "efab1c367160dc24c804e297465083dc"
-  },
-  {
-    "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-    "normalized": "congress wants to tighten export rules on ai chips after nvidia spy scandal",
-    "content_hash": "a4dc5c281419344e44cc6913ee4dedd2"
-  },
-  {
-    "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
-    "normalized": "is bad news for jensen huang also bad news for the ai industry?",
-    "content_hash": "9d29b72a2d4d0a2b7b93ded0a2e31ad0"
-  },
-  {
-    "title": "Jensen Huang might be plotting a return and more of the latest Nvidia drama",
-    "normalized": "jensen huang might be plotting a return and more of the latest nvidia drama",
-    "content_hash": "1aeeec5cbfa65a16555757ccb50ea46e"
-  },
-  {
-    "title": "Apple launches new app to study how people use AI for health",
-    "normalized": "apple launches new app to study how people use ai for health",
-    "content_hash": "bd45d9b933a2c87052d7e7c8c997523b"
-  },
-  {
     "title": "Sam Altman on Nvidia without Jensen Huang: the industry will be \u2018fine\u2019",
     "normalized": "sam altman on nvidia without jensen huang: the industry will be 'fine'",
     "content_hash": "1a78375e93abd32b0650d2ddf3ffaef0"
@@ -2498,5 +2373,130 @@
     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
     "normalized": "google chrome to distrust p-256 ca keys in march 2027 amid growing cryptography concerns",
     "content_hash": "ebf22054328d7a468e311a1742531556"
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "normalized": "jensen huang does not recall",
+    "content_hash": "75360efa03804bcb9cceba0e5fe87f92"
+  },
+  {
+    "title": "Pebble\u2019s $75 ring puts AI agents at your fingertips",
+    "normalized": "pebble's $75 ring puts ai agents at your fingertips",
+    "content_hash": "1753c742352f2b2382cfcfb2baf75bce"
+  },
+  {
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "normalized": "openai and anthropic confirm internet cryptography weaknesses found during ai model testing",
+    "content_hash": "53852276a1df3a0d34e95b8a998b1ddb"
+  },
+  {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "normalized": "joint statement from anthropic and openai on recent advances in cryptography",
+    "content_hash": "413f8bc0ff143f1247d40cb993e89eb2"
+  },
+  {
+    "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+    "normalized": "youtube says it's cutting off 'fully ai' tracks from subscription payouts",
+    "content_hash": "0394edb1455595914f3aa45c5cd5dada"
+  },
+  {
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "normalized": "fake mcp servers on github target claude and cursor users with crypto-stealing malware",
+    "content_hash": "8b566dba75ae7c01fbafea1ef4e1da21"
+  },
+  {
+    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+    "normalized": "lunex stealer targets european hospitality firms with fake google translate extension",
+    "content_hash": "8b2c254efb14d30789f03638bcffa7b9"
+  },
+  {
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "normalized": "how to train your robot, with odyssey ceo oliver cameron",
+    "content_hash": "ca36cfda6df1d81439fc980b6e745397"
+  },
+  {
+    "title": "Solitaire is having a moment",
+    "normalized": "solitaire is having a moment",
+    "content_hash": "1b78cf5447de70902c8e31353f73ed98"
+  },
+  {
+    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "normalized": "chamberlain is giving itself a permanent license to your data and may use it to train ai",
+    "content_hash": "9840e82da4686e265f1a570f2c4559d5"
+  },
+  {
+    "title": "Apple\u2019s latest entry-level AirPods are on sale for just $99 today",
+    "normalized": "apple's latest entry-level airpods are on sale for just $99 today",
+    "content_hash": "76491393156ad77d1d9be2880d91715d"
+  },
+  {
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "normalized": "openai mcpfs: mcp filesystem tools",
+    "content_hash": "b13865ddfb8219388a8476c8c66225ea"
+  },
+  {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "normalized": "joint statement from openai and anthropic on recent advances in cryptography",
+    "content_hash": "0b256db9720887b25af0d4d3c0d3d7b7"
+  },
+  {
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "normalized": "openai and salesforce expand partnership to bring salesforce workflows to chatgpt and dots",
+    "content_hash": "02197707ae72effe72adc211078c5b39"
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "normalized": "netomi unlocks the agentic web for the enterprise",
+    "content_hash": "ac2b525b313fb15b17d358e17e3b325b"
+  },
+  {
+    "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+    "normalized": "google ai releases medgemma 2: open medical ai model with tool calling",
+    "content_hash": "877c2dc142f511303207d94960f18b08"
+  },
+  {
+    "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+    "normalized": "nvidia open-sources kumo engine to train gnns on relational databases",
+    "content_hash": "f0c32f8379b37c0a4508d9face288d8e"
+  },
+  {
+    "title": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
+    "normalized": "ai agent memory explained: trimming vs. summarization with the openai api",
+    "content_hash": "15287ef888ade7de4bd1eeb92da2b18f"
+  },
+  {
+    "title": "Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline",
+    "normalized": "enterprise rag advent calendar: 24 days to shape a perfect pipeline",
+    "content_hash": "e00879996a8557554ccd3d1aa11bd00b"
+  },
+  {
+    "title": "Anthropic and OpenAI Move Up Post-Quantum Migration After AI Discoveries",
+    "normalized": "anthropic and openai move up post-quantum migration after ai discoveries",
+    "content_hash": "856644d881d3ce026136acef58ba252c"
+  },
+  {
+    "title": "NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses",
+    "normalized": "nvidia delays 10-q over financial reporting control weaknesses",
+    "content_hash": "bc4776147c6a2c1fc3d8bd1dfb0268fa"
+  },
+  {
+    "title": "Second Circuit Clears Amended DMCA Claim Against OpenAI to Proceed",
+    "normalized": "second circuit clears amended dmca claim against openai to proceed",
+    "content_hash": "ccda42ece600e5f5f543382d372201e8"
+  },
+  {
+    "title": "Anthropic Shares Loss Curve and Proposes Multi-Metric AI Pacing",
+    "normalized": "anthropic shares loss curve and proposes multi-metric ai pacing",
+    "content_hash": "d2c6ae1c12ab55a1f58a571066bd77ef"
+  },
+  {
+    "title": "OpenAI Announces ChatGPT Enterprise Discounts for California Agencies",
+    "normalized": "openai announces chatgpt enterprise discounts for california agencies",
+    "content_hash": "21b2f2dcc48dddfdc5ff0fe04dae9de2"
+  },
+  {
+    "title": "Google Research Uses Gradient Amplification to Skip Rationale Warmups",
+    "normalized": "google research uses gradient amplification to skip rationale warmups",
+    "content_hash": "828c94c432f75f41315c4aa94f336f06"
   }
 ]
