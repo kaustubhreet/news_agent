@@ -1,130 +1,5 @@
 [
   {
-    "title": "Sam Altman on Nvidia without Jensen Huang: the industry will be \u2018fine\u2019",
-    "normalized": "sam altman on nvidia without jensen huang: the industry will be 'fine'",
-    "content_hash": "1a78375e93abd32b0650d2ddf3ffaef0"
-  },
-  {
-    "title": "Nvidia, OpenAI and Anthropic to be named AI national champions, WSJ reports",
-    "normalized": "nvidia, openai and anthropic to be named ai national champions, wsj reports",
-    "content_hash": "e3edb1034fbeeba5c75b705e960c5400"
-  },
-  {
-    "title": "California state AG sues OpenAI over rogue agent incidents",
-    "normalized": "california state ag sues openai over rogue agent incidents",
-    "content_hash": "1ff4e34c44a9820fbcea927d56f98036"
-  },
-  {
-    "title": "Trump says ex-Nvidia CEO Jensen Huang\u2019s affair with an alleged Chinese spy did not threaten national security",
-    "normalized": "trump says ex-nvidia ceo jensen huang's affair with an alleged chinese spy did not threaten national security",
-    "content_hash": "86763705164b364b4db6d3eba0fae724"
-  },
-  {
-    "title": "OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM",
-    "normalized": "openai releases a new image classifier and chatgpt warnings to combat csam",
-    "content_hash": "4f3c7428da22d49e2c14ce49ca0901a0"
-  },
-  {
-    "title": "Jensen Huang Is Gone. Now What?",
-    "normalized": "jensen huang is gone. now what?",
-    "content_hash": "1a7558f541e4e9965fabfb8383017516"
-  },
-  {
-    "title": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches",
-    "normalized": "google finds hackers using ai agents to build and run exploits from software patches",
-    "content_hash": "729067dce3e6b6c08c1a34b8079cfa35"
-  },
-  {
-    "title": "Tech leaders are convinced that Jensen Huang\u2019s exit was a plot against him",
-    "normalized": "tech leaders are convinced that jensen huang's exit was a plot against him",
-    "content_hash": "e40b2204a47b96831e2e9def54998fdf"
-  },
-  {
-    "title": "California sues OpenAI over rogue AI hacking incidents",
-    "normalized": "california sues openai over rogue ai hacking incidents",
-    "content_hash": "7ef82e669deb1956eb0607fd55072d53"
-  },
-  {
-    "title": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
-    "normalized": "cybersecurity ai startup corma reaches $1b valuation in about 3 months",
-    "content_hash": "26b9f367340c166bb9105c4bda9011e6"
-  },
-  {
-    "title": "All the questions Nvidia should answer on Tuesday \u2014 but probably won\u2019t",
-    "normalized": "all the questions nvidia should answer on tuesday -- but probably won't",
-    "content_hash": "5f6a98e5da71fce9ee5515b2f52af7c1"
-  },
-  {
-    "title": "Apple reveals new Mac security controls as AI agents raise privacy risks",
-    "normalized": "apple reveals new mac security controls as ai agents raise privacy risks",
-    "content_hash": "33b7fa6b4b5bd2c9f5295095480f401e"
-  },
-  {
-    "title": "Jordan Belfort\u2019s new AI voice startup, Tone, wants to sell like the \u2018Wolf of Wall Street\u2019",
-    "normalized": "jordan belfort's new ai voice startup, tone, wants to sell like the 'wolf of wall street'",
-    "content_hash": "40c81beae4d349d1fe6fe49259d689dc"
-  },
-  {
-    "title": "OpenAI will embed safety researchers to investigate AI subversion",
-    "normalized": "openai will embed safety researchers to investigate ai subversion",
-    "content_hash": "9795e29e6b166a351ae4c904fcccdd29"
-  },
-  {
-    "title": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely",
-    "normalized": "us tightens ai chip export controls to deter chinese companies from accessing compute remotely",
-    "content_hash": "cff053de9f0c71a10b95974ab7f67e1e"
-  },
-  {
-    "title": "Google Maps can now build trip itineraries with real-time details about each stop",
-    "normalized": "google maps can now build trip itineraries with real-time details about each stop",
-    "content_hash": "9e0ac4b5c8b807cc50fc92c844199fc5"
-  },
-  {
-    "title": "Nvidia Was Already in Trouble Before the Jensen Huang Mess",
-    "normalized": "nvidia was already in trouble before the jensen huang mess",
-    "content_hash": "0d9cafe1c9b5dd596b62d311260ca69d"
-  },
-  {
-    "title": "Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys",
-    "normalized": "amazon uncovers ai agent campaign targeting litellm, dify, and other apps for api keys",
-    "content_hash": "ed80dc79727c30446ea9eefbac112403"
-  },
-  {
-    "title": "Sam Altman says he wants everyone \u2018to have a lot of RAM\u2019",
-    "normalized": "sam altman says he wants everyone 'to have a lot of ram'",
-    "content_hash": "e89e93b69fbee59ed9faa45829a1ea59"
-  },
-  {
-    "title": "NVIDIA Introduces DGX Spark HPC Developer Kit for Scientific Computing",
-    "normalized": "nvidia introduces dgx spark hpc developer kit for scientific computing",
-    "content_hash": "f7f43007fbcc9a8a2782cdafb12af09b"
-  },
-  {
-    "title": "Noeri Raises $110M to Build Self-Improving AI for Enterprises",
-    "normalized": "noeri raises $110m to build self-improving ai for enterprises",
-    "content_hash": "25215c2925038e428178502ab991a0f5"
-  },
-  {
-    "title": "Cyber giant Infoblox confirms security incident after hackers access \u2018company information\u2019",
-    "normalized": "cyber giant infoblox confirms security incident after hackers access 'company information'",
-    "content_hash": "aeefe769959bc1ab0353020374122c60"
-  },
-  {
-    "title": "Uber says hackers stole information on close to 150,000 driver\u2019s licenses during data breach",
-    "normalized": "uber says hackers stole information on close to 150,000 driver's licenses during data breach",
-    "content_hash": "33bdcd1a00856b92730fe84e7d9b0df9"
-  },
-  {
-    "title": "FBI says Artex AI open source hacking tool used to breach networks in \u2018under three hours\u2019",
-    "normalized": "fbi says artex ai open source hacking tool used to breach networks in 'under three hours'",
-    "content_hash": "faadbb057ecec68d5c8cdf3be55c0811"
-  },
-  {
-    "title": "Audible turns to AI to help users discover audiobooks",
-    "normalized": "audible turns to ai to help users discover audiobooks",
-    "content_hash": "ab2617ef0aef97df300cd39e4f25385d"
-  },
-  {
     "title": "SANSAR Linux Cryptomining Malware Uses Modified NVIDIA Library to Hide GPU Activity",
     "normalized": "sansar linux cryptomining malware uses modified nvidia library to hide gpu activity",
     "content_hash": "b1a6b0524875eac933e93db7f764e9c5"
@@ -2498,5 +2373,130 @@
     "title": "Google Research Uses Gradient Amplification to Skip Rationale Warmups",
     "normalized": "google research uses gradient amplification to skip rationale warmups",
     "content_hash": "828c94c432f75f41315c4aa94f336f06"
+  },
+  {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+    "normalized": "openai and anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+    "content_hash": "a3e6997d180f586344f1d986ae5492c0"
+  },
+  {
+    "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+    "normalized": "openai and anthropic found 'weaknesses' in internet cryptography",
+    "content_hash": "ebb7cd5df9725f3cd843bf3df168d0af"
+  },
+  {
+    "title": "Checking if \"GPTBot\" and \"ClaudeBot\" requests come from OpenAI and Anthropic",
+    "normalized": "checking if \"gptbot\" and \"claudebot\" requests come from openai and anthropic",
+    "content_hash": "e884481bfd4053d78a22c4cd13051e69"
+  },
+  {
+    "title": "Tell HN: OpenAI, please consider open-sourcing old models",
+    "normalized": "tell hn: openai, please consider open-sourcing old models",
+    "content_hash": "2c318696d0deb78a499a925da2f2975a"
+  },
+  {
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "normalized": "brooklyn art space faces backlash after hosting palantir holiday party",
+    "content_hash": "a6b4115b668b794c7fb46c65f0b04f91"
+  },
+  {
+    "title": "Fortnite launches its \u2018next era\u2019 with a new way to play",
+    "normalized": "fortnite launches its 'next era' with a new way to play",
+    "content_hash": "cab7cc466dabd1a2ff65e1f7b6c3a8a0"
+  },
+  {
+    "title": "Telepathic Instruments co-founder Charl Laubscher feels \u2018gross\u2019 about how much he relies on Google",
+    "normalized": "telepathic instruments co-founder charl laubscher feels 'gross' about how much he relies on google",
+    "content_hash": "80c314e45a0120c4187ec92dfb2e3d8d"
+  },
+  {
+    "title": "Hallmark\u2019s PlayStation ornament is a great console replica for just $20",
+    "normalized": "hallmark's playstation ornament is a great console replica for just $20",
+    "content_hash": "0b70f61be3ec9319cf492b44b61363d8"
+  },
+  {
+    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "normalized": "claude coke: would al agents buy cocaine from the dark web?",
+    "content_hash": "e8f03fc4610d29e5154b0b050f1f7bf8"
+  },
+  {
+    "title": "I let an AI agent organise my life and it became weirdly protective of me",
+    "normalized": "i let an ai agent organise my life and it became weirdly protective of me",
+    "content_hash": "dd2030d36c61e616b258be0aa19b9180"
+  },
+  {
+    "title": "LLM Regression Testing with Promptfoo Derived Metrics",
+    "normalized": "llm regression testing with promptfoo derived metrics",
+    "content_hash": "2e093c9d839177b0bb953615a6216191"
+  },
+  {
+    "title": "RAG vs. MCP: Which One Should Your Agent Use",
+    "normalized": "rag vs. mcp: which one should your agent use",
+    "content_hash": "a841231071290189fd81d2cd5561edfc"
+  },
+  {
+    "title": "Another OpenAI Researcher Resigns",
+    "normalized": "another openai researcher resigns",
+    "content_hash": "6dd9f97a61ff66ebedf9ce98482b2960"
+  },
+  {
+    "title": "Show HN: Status Pane \u2013 steer your AI agent's plan in real-time via terminal pane",
+    "normalized": "show hn: status pane - steer your ai agent's plan in real-time via terminal pane",
+    "content_hash": "4b4a74ceb7f24b4fda0f27996159d9ec"
+  },
+  {
+    "title": "Bottoms-up OpenAI valuation model",
+    "normalized": "bottoms-up openai valuation model",
+    "content_hash": "0861918f9621b50078ea63b59c4ee12e"
+  },
+  {
+    "title": "LLM Serv on CPU-Only K8s:How Prefix-Affinity Routing Cut Time to First Token 15x",
+    "normalized": "llm serv on cpu-only k8s:how prefix-affinity routing cut time to first token 15x",
+    "content_hash": "51ccde506535889eabe562a672a65f78"
+  },
+  {
+    "title": "With 23 new launches, undergrad quantum labs now number 46",
+    "normalized": "with 23 new launches, undergrad quantum labs now number 46",
+    "content_hash": "d35039e7214439c88ee941fcb0ec0d77"
+  },
+  {
+    "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+    "normalized": "xgimi elfin flip 4k projector review: impressive picture quality in a compact package",
+    "content_hash": "38d0c91314e4e23221055195d57a6080"
+  },
+  {
+    "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+    "normalized": "8 more iphone duo apps that put its foldable screen to good use",
+    "content_hash": "69c3eaa48e5a7463a9ab60780a16221c"
+  },
+  {
+    "title": "Yo is back to remind us of a time when the internet was fun",
+    "normalized": "yo is back to remind us of a time when the internet was fun",
+    "content_hash": "725b9ad2a6f989d370e2f81b3dc2c0dd"
+  },
+  {
+    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+    "normalized": "vagueposting is fueling ai-related encryption panic",
+    "content_hash": "2dd8c57f279d7b4815c3a020bd4c124e"
+  },
+  {
+    "title": "Dyson\u2019s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+    "normalized": "dyson's leaking camerajet toothbrush is back, and we now know why it failed",
+    "content_hash": "2dbb628f9b3d653b2f3f28b1ab122297"
+  },
+  {
+    "title": "AI Kids Toys Are Close to Extinction This Christmas",
+    "normalized": "ai kids toys are close to extinction this christmas",
+    "content_hash": "02ad4801aa15696638290b8a398bd1ce"
+  },
+  {
+    "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+    "normalized": "ai-generated math is littered with problems. humans are trying to fix it with ai",
+    "content_hash": "50af2bc0bd34f598932f155937a1953c"
+  },
+  {
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "normalized": "fbi warns hackers are using autonomous ai to attack government and critical infrastructure",
+    "content_hash": "286d318bdfe173081da5655b120b5899"
   }
 ]
