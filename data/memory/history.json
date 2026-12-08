@@ -1,105 +1,5 @@
 [
   {
-    "title": "Meta\u2019s AI agent Muse is mixing up conversations and could be exposing private data, report says",
-    "normalized": "meta's ai agent muse is mixing up conversations and could be exposing private data, report says",
-    "content_hash": "300af18bb6d0c23bdae7d530e0dc1e32"
-  },
-  {
-    "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
-    "normalized": "anthropic hits nasdaq exchanges at $111, 33% above ipo price",
-    "content_hash": "e923ff49c18d583c2d8a342ebb8e116c"
-  },
-  {
-    "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
-    "normalized": "at nasdaq opening bell, anthropic ceo recommits to pacing ai development",
-    "content_hash": "bc648c2bc703ef63fdb68d6c2edfd479"
-  },
-  {
-    "title": "Nimble enters the item-tracking market with eco-friendly luggage tags and keychains",
-    "normalized": "nimble enters the item-tracking market with eco-friendly luggage tags and keychains",
-    "content_hash": "0df28ea0541df3670c4e83b8a1ecf8f7"
-  },
-  {
-    "title": "Superhuman pushes its Go assistant everywhere",
-    "normalized": "superhuman pushes its go assistant everywhere",
-    "content_hash": "47b5db6d890cde06d0ea4d8a6934a380"
-  },
-  {
-    "title": "What\u2019s With All These Outages?",
-    "normalized": "what's with all these outages?",
-    "content_hash": "f5d983e9c6520d7a519d760c3973ad32"
-  },
-  {
-    "title": "The Jensen Huang Blast Radius Has Hit His Favorite Restaurants",
-    "normalized": "the jensen huang blast radius has hit his favorite restaurants",
-    "content_hash": "c183517ebed63ef671974d361aba5bdc"
-  },
-  {
-    "title": "Google Built a Giant \u2018Mirror Dimension\u2019 Internet to Test Its Chrome AI Agents",
-    "normalized": "google built a giant 'mirror dimension' internet to test its chrome ai agents",
-    "content_hash": "dca8b46c3efa6abb005a65601c29490b"
-  },
-  {
-    "title": "Meta\u2019s Muse Charm might cost $300",
-    "normalized": "meta's muse charm might cost $300",
-    "content_hash": "7e50141908f0c0be46cc09904216e6cb"
-  },
-  {
-    "title": "Google is putting AI chats right on the homepage",
-    "normalized": "google is putting ai chats right on the homepage",
-    "content_hash": "11b3f1ed5275e785c690d4eca28dc4b7"
-  },
-  {
-    "title": "Advancing chip design with OpenAI models",
-    "normalized": "advancing chip design with openai models",
-    "content_hash": "3e754ad87fdbc76467b4a4aedcf8eaf0"
-  },
-  {
-    "title": "RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents",
-    "normalized": "regimecouncil: paired-evidence routing for memory conflict governance in llm agents",
-    "content_hash": "5286289403696a76288746359caa8ca5"
-  },
-  {
-    "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
-    "normalized": "telechat to xing4: advancing frontier agentic models on domestic chips and frameworks",
-    "content_hash": "cfdb822dd9b62e9024fd750477095385"
-  },
-  {
-    "title": "Perplexity Launches Orchestrator API for Failover and Model Routing",
-    "normalized": "perplexity launches orchestrator api for failover and model routing",
-    "content_hash": "8eeb516bb1d1ada0a4162e24fc610235"
-  },
-  {
-    "title": "Mast Releases NVIDIA and AMD AI Chip License Records for China",
-    "normalized": "mast releases nvidia and amd ai chip license records for china",
-    "content_hash": "745e8bcc1ce1102fd03b3d9e65714e51"
-  },
-  {
-    "title": "Behind Jensen Huang\u2019s exit, questions about a management style reportedly built on fear",
-    "normalized": "behind jensen huang's exit, questions about a management style reportedly built on fear",
-    "content_hash": "5bb91fa6ef46a6cf2fa08026f95a5f14"
-  },
-  {
-    "title": "California AG subpoenas Nvidia over worries about Huang\u2019s ties with China",
-    "normalized": "california ag subpoenas nvidia over worries about huang's ties with china",
-    "content_hash": "f260daf18fffc01473e1cd6f07eb993a"
-  },
-  {
-    "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-    "normalized": "anthropic mathematician claims to have solved prestigious millennium prize problem with claude",
-    "content_hash": "108320ec298626d9b86c9c9671d34c3e"
-  },
-  {
-    "title": "KnowMe Paper Radar: Lightweight Discovery of Promising Papers in the Age of Autoresearch",
-    "normalized": "knowme paper radar: lightweight discovery of promising papers in the age of autoresearch",
-    "content_hash": "d968c2026f538436dad9305b892b0d2b"
-  },
-  {
-    "title": "Super-hot rock geothermal could end data center energy woes",
-    "normalized": "super-hot rock geothermal could end data center energy woes",
-    "content_hash": "af8c59f967359bc5765e80cbb038a3ee"
-  },
-  {
     "title": "Startup sues Apple in India over tap-to-share contacts feature",
     "normalized": "startup sues apple in india over tap-to-share contacts feature",
     "content_hash": "723a4fd05d9e05f2a2563d51972f7987"
@@ -2498,5 +2398,105 @@
     "title": "The New York Times is acquiring Letterboxd for $330M",
     "normalized": "the new york times is acquiring letterboxd for $330m",
     "content_hash": "820f65cc9505805a516b02ed0dfa9030"
+  },
+  {
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "normalized": "inco ai wants to speed up ai inference using, you guessed it, ai agents",
+    "content_hash": "c57741ce640a49e1e92be36ccf62a78e"
+  },
+  {
+    "title": "A data center trade group set new standards for companies",
+    "normalized": "a data center trade group set new standards for companies",
+    "content_hash": "80115e19dd061a67a3d43748f05ec49c"
+  },
+  {
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "normalized": "doj links megaspeed to alleged nvidia chip smuggling",
+    "content_hash": "0cd01919e987981bc1942e6960a82a76"
+  },
+  {
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "normalized": "nvidia keeps finding out about chip diversion from journalists",
+    "content_hash": "82a0208201703f22eca2e0692fbbf9e0"
+  },
+  {
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "normalized": "the new york times sues spacexai for allegedly training grok on its copyrighted work",
+    "content_hash": "588fd0a9a0e8a76ce1fc1f3544a95a6e"
+  },
+  {
+    "title": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million",
+    "normalized": "grubhub co-founder's ai-native food ordering startup bites raises $6 million",
+    "content_hash": "1fca2be934ad81ced3b5bb80690cdf0d"
+  },
+  {
+    "title": "Ceres Announces $65M Series A to Commercialize Photonic AI Chips",
+    "normalized": "ceres announces $65m series a to commercialize photonic ai chips",
+    "content_hash": "55eb865cfee93856180985bbf149362a"
+  },
+  {
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "normalized": "concept raises $18m to teach ai agents how to be good coworkers",
+    "content_hash": "f0a8a9651ef0f575fcb9a4d215dabcef"
+  },
+  {
+    "title": "Interesting fact: Nvidia took Enron\u2019s place on the S&P 500",
+    "normalized": "interesting fact: nvidia took enron's place on the s&p 500",
+    "content_hash": "3fc89cb1b54f8587eff0422b98e2e531"
+  },
+  {
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "normalized": "anthropic bans use of claude to research vulnerabilities in widely used encryption",
+    "content_hash": "f5b7348a3f878b6b53097f8e36d65c8a"
+  },
+  {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "normalized": "canva launches cora, a new ai assistant, after layoffs and slowing growth",
+    "content_hash": "7274b0c59ae0d8664639497044406915"
+  },
+  {
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "normalized": "us charges 3 men with diverting nvidia gpus to sell to megaspeed",
+    "content_hash": "661fee80c6025f42437821330aec3fb6"
+  },
+  {
+    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI\u2019s fundamental cybersecurity problem",
+    "normalized": "a crypto wunderkind raised $35m from a16z, thrive to solve ai's fundamental cybersecurity problem",
+    "content_hash": "115977031443527af66b9985de0a51fe"
+  },
+  {
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "normalized": "nori launches an ai agent to help families manage their everyday lives",
+    "content_hash": "7100c281db14eb76ba3854019241c732"
+  },
+  {
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "normalized": "anthropic blocks claude from cybersecurity research that could crack encryption",
+    "content_hash": "bafb3e230fbc502ec4a66926675ff403"
+  },
+  {
+    "title": "Uber backs Brazil\u2019s newest unicorn Mottu in $125M deal",
+    "normalized": "uber backs brazil's newest unicorn mottu in $125m deal",
+    "content_hash": "b68aaff74680f40e5dbd667cbbf8d30c"
+  },
+  {
+    "title": "Google\u2019s Nano Banana 3 adds layers to take on pro image editing",
+    "normalized": "google's nano banana 3 adds layers to take on pro image editing",
+    "content_hash": "f975fca548737969ce46b1b73f7d21b5"
+  },
+  {
+    "title": "Nothing\u2019s $199 notetaking earbuds are the company\u2019s first bet at AI productivity",
+    "normalized": "nothing's $199 notetaking earbuds are the company's first bet at ai productivity",
+    "content_hash": "3b4ca4ff3e5f876df53d41a3ef7b2b8f"
+  },
+  {
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "normalized": "roblox brings its ai game creation tool build to the us",
+    "content_hash": "c208d82d0a8bfcc602aa9193a9f090b5"
+  },
+  {
+    "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users\u2019 devices",
+    "normalized": "teamviewer urges immediate software update after new bug allows hackers to take control of users' devices",
+    "content_hash": "061ae55cab97fdf7799f9f24572ecf82"
   }
 ]
