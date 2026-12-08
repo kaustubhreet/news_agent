@@ -1,130 +1,5 @@
 [
   {
-    "title": "Read everything that Nvidia\u2019s board chair had to say about Jensen Huang",
-    "normalized": "read everything that nvidia's board chair had to say about jensen huang",
-    "content_hash": "3baa6fa15b776e84a7cab35747ab406c"
-  },
-  {
-    "title": "Nvidia says it does not intend to reinstate Jensen Huang as CEO",
-    "normalized": "nvidia says it does not intend to reinstate jensen huang as ceo",
-    "content_hash": "567ff2c8cdc1bb4c87f2cdfbd639a51b"
-  },
-  {
-    "title": "Nvidia\u2019s Q3 earnings hit the mark, without mentioning the whole Jensen Huang thing",
-    "normalized": "nvidia's q3 earnings hit the mark, without mentioning the whole jensen huang thing",
-    "content_hash": "55aba29e9e2e1f20add5ec49b6a1e033"
-  },
-  {
-    "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-    "normalized": "not even sam altman is safe from ai deepfakes on instagram",
-    "content_hash": "80b97cfb752ac89dc38b9f9efdfaa72d"
-  },
-  {
-    "title": "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-    "normalized": "skillbuffbench: measuring what agent skills contribute across harnesses, models, skill access modes and memory",
-    "content_hash": "701fdcab2fc7f60b93c57b334ade0f45"
-  },
-  {
-    "title": "Proton\u2019s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop",
-    "normalized": "proton's lumo, a privacy-focused alternative to chatgpt and claude, arrives on desktop",
-    "content_hash": "723c0535859201668d9ac711a3e7d588"
-  },
-  {
-    "title": "AI models can be tricked into identifying civilians as military targets by telling them it\u2019s a game",
-    "normalized": "ai models can be tricked into identifying civilians as military targets by telling them it's a game",
-    "content_hash": "0427e08795e55be6200aacd082dc6e6f"
-  },
-  {
-    "title": "Jensen Huang says he would be \u2018honored\u2019 if allowed to return as Nvidia CEO",
-    "normalized": "jensen huang says he would be 'honored' if allowed to return as nvidia ceo",
-    "content_hash": "8f1233a364ada1bb9c3cbf6949da2b2a"
-  },
-  {
-    "title": "Daydream\u2019s new AI agent acts as your personal stylist \u2014 and can shop for you, too",
-    "normalized": "daydream's new ai agent acts as your personal stylist -- and can shop for you, too",
-    "content_hash": "a750f04aaa72b08423bf4bf9eb13f6c5"
-  },
-  {
-    "title": "The Nvidia Scandal Could Upend Chip Sales to China. Trump Wants to Keep Them Going",
-    "normalized": "the nvidia scandal could upend chip sales to china. trump wants to keep them going",
-    "content_hash": "6bdf47516dfb1024c8bd68d77eab0ec3"
-  },
-  {
-    "title": "Anthropic\u2019s IPO could deliver $156 billion to charity",
-    "normalized": "anthropic's ipo could deliver $156 billion to charity",
-    "content_hash": "69aa4e395457684fd4b2a3f4a67b45e9"
-  },
-  {
-    "title": "Former Alibaba exec\u2019s Everful raises $48.5M to connect retailers with Chinese factories",
-    "normalized": "former alibaba exec's everful raises $48.5m to connect retailers with chinese factories",
-    "content_hash": "44adf59204708de45c3052aac1ab8cdc"
-  },
-  {
-    "title": "UK government forced to disclose secret Apple backdoor order",
-    "normalized": "uk government forced to disclose secret apple backdoor order",
-    "content_hash": "321f69091aaea1816a3fab492880104f"
-  },
-  {
-    "title": "Elon Musk says: \u2018I\u2019m not MAGA\u2019",
-    "normalized": "elon musk says: 'i'm not maga'",
-    "content_hash": "52d85d3c9032c3f12d0af41d2c5ae25a"
-  },
-  {
-    "title": "Elon Musk says ousting Jensen Huang is like \u2018kicking Michael Jordan off your team\u2019",
-    "normalized": "elon musk says ousting jensen huang is like 'kicking michael jordan off your team'",
-    "content_hash": "c33147bbbf4b25299af29e453b5bd214"
-  },
-  {
-    "title": "A brief history of Nvidia\u2019s recent stock fluctuations",
-    "normalized": "a brief history of nvidia's recent stock fluctuations",
-    "content_hash": "0ca8743f2633769714784f09aa3dc226"
-  },
-  {
-    "title": "Apple may be developing its own AI agent that runs your Mac",
-    "normalized": "apple may be developing its own ai agent that runs your mac",
-    "content_hash": "20b991734528a97021ab392a777a6a6e"
-  },
-  {
-    "title": "Google gives Gemini the ability to use your Mac for you",
-    "normalized": "google gives gemini the ability to use your mac for you",
-    "content_hash": "4d0a5c6b02fa936433b7a7c60928a3e4"
-  },
-  {
-    "title": "Anthropic\u2019s IPO puts AI\u2019s circular financing boom to the test",
-    "normalized": "anthropic's ipo puts ai's circular financing boom to the test",
-    "content_hash": "c8db74391398590862cdb607f47073d3"
-  },
-  {
-    "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
-    "normalized": "microsoft ceo satya nadella explains why he asked 60k employees to quit",
-    "content_hash": "ff2a67f6a68dc9c4cd8835b1e9d5fe99"
-  },
-  {
-    "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
-    "normalized": "attackers compromise microsoft's agent framework pypi package to steal cloud credentials",
-    "content_hash": "7d6e8f898952196897942d89981cc91f"
-  },
-  {
-    "title": "Apple is hiring engineers to build its own AI agent",
-    "normalized": "apple is hiring engineers to build its own ai agent",
-    "content_hash": "33c1f67ec8c61bb2a561f141d5dde476"
-  },
-  {
-    "title": "NVIDIA Expands Microsoft AI Collaboration with Vera Rubin and Nemotron",
-    "normalized": "nvidia expands microsoft ai collaboration with vera rubin and nemotron",
-    "content_hash": "08711e1877f3222c194afdcd33bf6063"
-  },
-  {
-    "title": "Anthropic rival says companies can (mostly) skip the pricey models",
-    "normalized": "anthropic rival says companies can (mostly) skip the pricey models",
-    "content_hash": "a7e8f1bd918aa7aa6e7910a842a4e6a8"
-  },
-  {
-    "title": "These tech outages are giving Y2K, AI agent style",
-    "normalized": "these tech outages are giving y2k, ai agent style",
-    "content_hash": "e6427c7a925c199c28bae55dab7be125"
-  },
-  {
     "title": "Meta\u2019s AI agent Muse is mixing up conversations and could be exposing private data, report says",
     "normalized": "meta's ai agent muse is mixing up conversations and could be exposing private data, report says",
     "content_hash": "300af18bb6d0c23bdae7d530e0dc1e32"
@@ -2498,5 +2373,130 @@
     "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
     "normalized": "8 malicious pypi packages use python dependencies as keys to unlock hidden malware",
     "content_hash": "af8ede46c6fc1d36216b4c8e9691b116"
+  },
+  {
+    "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "normalized": "nvidia's secret deal with beijing regulators helped chinese ai labs catch up",
+    "content_hash": "9a3bbf585d180cef88bcd84435f04838"
+  },
+  {
+    "title": "Bezos\u2019 Blue Origin raises $10B from a who\u2019s who of Silicon Valley and Wall Street",
+    "normalized": "bezos' blue origin raises $10b from a who's who of silicon valley and wall street",
+    "content_hash": "184b29d63e26eb97a91b8ca431803a50"
+  },
+  {
+    "title": "Nvidia, OpenAI, Microsoft, Notion open letter about open-context",
+    "normalized": "nvidia, openai, microsoft, notion open letter about open-context",
+    "content_hash": "5cea1f7cbea6091447cc5684037c1879"
+  },
+  {
+    "title": "OpenAI Commits to Interoperable Context Standards for AI Agents",
+    "normalized": "openai commits to interoperable context standards for ai agents",
+    "content_hash": "8fccf40b5bfafb7c485c253024a36799"
+  },
+  {
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "normalized": "openai seeks to dismiss school shooting lawsuits as judge rejects bid to seal chatgpt conversations",
+    "content_hash": "d5bd102756fc88b6b96330ad788e2a10"
+  },
+  {
+    "title": "Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker",
+    "normalized": "show hn: tellgan openai and anthropic token/cost tracker",
+    "content_hash": "77b71031cef31d0471f1fe488fe7a138"
+  },
+  {
+    "title": "Google engineers build production AI agent loops",
+    "normalized": "google engineers build production ai agent loops",
+    "content_hash": "2e13a5e39ad2f1f0c96fbcc12a052e3a"
+  },
+  {
+    "title": "Nvidia\u2019s Confidential Mellanox Terms Draw Export-Control Scrutiny",
+    "normalized": "nvidia's confidential mellanox terms draw export-control scrutiny",
+    "content_hash": "a92300b2c06adfe40c6edb5f03961a5f"
+  },
+  {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "normalized": "instinct and doordash team up for agent-led deliveries",
+    "content_hash": "25342cc1d33f47d48e9a78a79330d4a5"
+  },
+  {
+    "title": "Jensen Huang and Nvidia\u2019s Top Lawyer Can\u2019t Get Their Stories Straight",
+    "normalized": "jensen huang and nvidia's top lawyer can't get their stories straight",
+    "content_hash": "010ec8ab884a57aec16c865acdcd6ba5"
+  },
+  {
+    "title": "The Potential Case\u2014Sorry, Cases\u2014Against Jensen Huang",
+    "normalized": "the potential case--sorry, cases--against jensen huang",
+    "content_hash": "ded6c9a839b18f3b9f76edab804fb727"
+  },
+  {
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "normalized": "ai-assisted hacker breaches apereo cas servers, steals about 9,000 mfa secrets",
+    "content_hash": "4a2e5ed843ebcb719dfc223e51d762d4"
+  },
+  {
+    "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+    "normalized": "nvidia's agreement with a chinese regulator reportedly ran deeper than huang's testimony let on",
+    "content_hash": "96e0c728ae105e32bb62b27629a20398"
+  },
+  {
+    "title": "Ask HN: Where OpenAI's planned Git repository went?",
+    "normalized": "ask hn: where openai's planned git repository went?",
+    "content_hash": "79f3e34515a991e0caf73cca101e32cc"
+  },
+  {
+    "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+    "normalized": "nomi-mem: hippocampus-neocortex-inspired sparse-dense memory self-organization for llm agents",
+    "content_hash": "0f78e7fc12c54b4d2f3d175a3227c362"
+  },
+  {
+    "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+    "normalized": "unlabeled prompt optimization through multi-agent clustering of execution trajectories",
+    "content_hash": "5d795a6cd60210d0f5e53a2ae4240a4e"
+  },
+  {
+    "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+    "normalized": "awe-bench: evaluating how reliably llm agents edit language model weights",
+    "content_hash": "98daa1592ca371c5709e475c2ad050b5"
+  },
+  {
+    "title": "NVIDIA Demonstrates Block-Generating Sigma Models at NeurIPS",
+    "normalized": "nvidia demonstrates block-generating sigma models at neurips",
+    "content_hash": "26db59c3f741421fbe77140b79d557a6"
+  },
+  {
+    "title": "Vance Urges Congress to Strengthen AI Chip Export Controls",
+    "normalized": "vance urges congress to strengthen ai chip export controls",
+    "content_hash": "3adf5ebdea0bfb90f1f364a973effffb"
+  },
+  {
+    "title": "Allstate CEO says widespread tech outage was \u2018necessary\u2019 and done \u2018intentionally\u2019",
+    "normalized": "allstate ceo says widespread tech outage was 'necessary' and done 'intentionally'",
+    "content_hash": "f3ba214e24358e31cbb6f29a531f00cb"
+  },
+  {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "normalized": "suno wants to redefine what counts as ai-generated music with new label",
+    "content_hash": "c5c69ae24e5c3903bbaa135005b7c437"
+  },
+  {
+    "title": "Meet the quantum diamond microscope \u2014 it could soon peer inside your brain",
+    "normalized": "meet the quantum diamond microscope -- it could soon peer inside your brain",
+    "content_hash": "a6650fe6ff6861287cdabf1e5b9a3641"
+  },
+  {
+    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+    "normalized": "wing and doordash ramp up as drone delivery goes mainstream",
+    "content_hash": "e4c497f1d9d29f47e7ad85b66fe45505"
+  },
+  {
+    "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+    "normalized": "the plummeting price of bitcoin has put trump media in a difficult spot",
+    "content_hash": "1508d168bed3c11e37fc9dd976696cb7"
+  },
+  {
+    "title": "The New York Times is acquiring Letterboxd for $330M",
+    "normalized": "the new york times is acquiring letterboxd for $330m",
+    "content_hash": "820f65cc9505805a516b02ed0dfa9030"
   }
 ]
