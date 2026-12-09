@@ -1,130 +1,5 @@
 [
   {
-    "title": "Startup sues Apple in India over tap-to-share contacts feature",
-    "normalized": "startup sues apple in india over tap-to-share contacts feature",
-    "content_hash": "723a4fd05d9e05f2a2563d51972f7987"
-  },
-  {
-    "title": "Daniel Ek backs AI researcher\u2019s fusion power startup. Here\u2019s what they\u2019re building.",
-    "normalized": "daniel ek backs ai researcher's fusion power startup. here's what they're building.",
-    "content_hash": "e9c8f15681e69a042ce0c237b3647801"
-  },
-  {
-    "title": "Jensen Huang\u2019s \u2018Lying\u2019 Alarmed Nvidia Board Ahead of His Resignation",
-    "normalized": "jensen huang's 'lying' alarmed nvidia board ahead of his resignation",
-    "content_hash": "a00b3fb16baa02c514710f23533445a9"
-  },
-  {
-    "title": "YouTube is reportedly preparing to settle social media addiction claims for $3 billion",
-    "normalized": "youtube is reportedly preparing to settle social media addiction claims for $3 billion",
-    "content_hash": "02f0300de2910a701853bf0626a59525"
-  },
-  {
-    "title": "I Spent a Year Talking to Anthropic Employees",
-    "normalized": "i spent a year talking to anthropic employees",
-    "content_hash": "6a4c930e4a94498ae2faea45533d69d5"
-  },
-  {
-    "title": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
-    "normalized": "experts warn: nearly everyone in ai is susceptible to a honey-trap scheme right now",
-    "content_hash": "44392dc9b1ddb58e61cf10a50e721d20"
-  },
-  {
-    "title": "AI claimed a solution to the 167-year-old Riemann hypothesis \u2014 and a human did, too",
-    "normalized": "ai claimed a solution to the 167-year-old riemann hypothesis -- and a human did, too",
-    "content_hash": "da037e84ea23fcabf86ac975da417c94"
-  },
-  {
-    "title": "Chips can survive the space environment \u2014 can their financing?",
-    "normalized": "chips can survive the space environment -- can their financing?",
-    "content_hash": "6f8d29510e53fe0bc3b09dc8e6cdd99a"
-  },
-  {
-    "title": "Bending Spoons buys Mailchimp for $3.68B",
-    "normalized": "bending spoons buys mailchimp for $3.68b",
-    "content_hash": "bdee8d6fe25e53952aa3d2723514dca3"
-  },
-  {
-    "title": "Six AI-powered gadgets that could make your home office smarter",
-    "normalized": "six ai-powered gadgets that could make your home office smarter",
-    "content_hash": "62306cca9e41549728154dc44fdc9ca7"
-  },
-  {
-    "title": "Anthropic\u2019s 7 founders cashed out nearly $2B in record-breaking IPO",
-    "normalized": "anthropic's 7 founders cashed out nearly $2b in record-breaking ipo",
-    "content_hash": "4492272bd72b4c482e1f3afdb56317a6"
-  },
-  {
-    "title": "Elon Musk says SpaceX has a plan to eliminate cell phone dead zones",
-    "normalized": "elon musk says spacex has a plan to eliminate cell phone dead zones",
-    "content_hash": "9e110256afed893d6873322006723775"
-  },
-  {
-    "title": "Want to see your live AI usage on your Mac\u2019s icons? This clever new app lets you",
-    "normalized": "want to see your live ai usage on your mac's icons? this clever new app lets you",
-    "content_hash": "dba064fe009f8e9f6dc226941afc8546"
-  },
-  {
-    "title": "Meta\u2019s new Muse Charm device may cost $300",
-    "normalized": "meta's new muse charm device may cost $300",
-    "content_hash": "c3008e0ad0f390186f33c4fe387c5c4f"
-  },
-  {
-    "title": "Don\u2019t Bring Jensen Back",
-    "normalized": "don't bring jensen back",
-    "content_hash": "1f18915b835dad1607ec045bd15641bd"
-  },
-  {
-    "title": "This 16-Year-Old Founded an AI Missile Startup. He\u2019s Targeting \u2018Cost per Kill\u2019",
-    "normalized": "this 16-year-old founded an ai missile startup. he's targeting 'cost per kill'",
-    "content_hash": "b2b2ebdff8550d64a2c6bede5958a9bd"
-  },
-  {
-    "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-    "normalized": "bazuka android malware uses fake screen overlays to hide credential theft and device control",
-    "content_hash": "e797d46d80e4b2858d317dbcd20e4e30"
-  },
-  {
-    "title": "The Path to AI Autonomy in the SOC",
-    "normalized": "the path to ai autonomy in the soc",
-    "content_hash": "bbf7172e9db1c85cfb7a78a76a4e800c"
-  },
-  {
-    "title": "ThreatsDay: GPT-6.2 Jailbreak Flaws, BubbleLoader PNG Malware, $500M Ransom Demands + 17 More Stories",
-    "normalized": "threatsday: gpt-6.2 jailbreak flaws, bubbleloader png malware, $500m ransom demands + 17 more stories",
-    "content_hash": "9169de960c1795a19982201dcec7f990"
-  },
-  {
-    "title": "CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks",
-    "normalized": "cisa warns of 4 exploited flaws linked to ransomware, cryptomining, and llmjacking attacks",
-    "content_hash": "e23b0cdb92893012dd4be60427785939"
-  },
-  {
-    "title": "OpenAI is testing Dots personal agents on its $20 per month Plus tier",
-    "normalized": "openai is testing dots personal agents on its $20 per month plus tier",
-    "content_hash": "a776784f4cdfa8dcf7cbb716215ef05d"
-  },
-  {
-    "title": "Rockstar says GTA VI made $3.79 billion in its first day",
-    "normalized": "rockstar says gta vi made $3.79 billion in its first day",
-    "content_hash": "57821cfb9aa420a7101ee0dc22044aeb"
-  },
-  {
-    "title": "Trump threatens \u2018tremendous tax\u2019 for moving AI data centers outside the US",
-    "normalized": "trump threatens 'tremendous tax' for moving ai data centers outside the us",
-    "content_hash": "7a3decdc365fdef11f8971a6f9031637"
-  },
-  {
-    "title": "Google says it\u2019s going to shut off Google Assistant on smart speakers next year",
-    "normalized": "google says it's going to shut off google assistant on smart speakers next year",
-    "content_hash": "6a32a8aebee47fcae67c0d503ca58e32"
-  },
-  {
-    "title": "Here are the Apple deals actually worth picking up ahead of Black Friday",
-    "normalized": "here are the apple deals actually worth picking up ahead of black friday",
-    "content_hash": "3f3a20c624ef81b19bfd8806a12588be"
-  },
-  {
     "title": "Google commits $5 million to IIT-Kharagpur for AI research, talent development",
     "normalized": "google commits $5 million to iit-kharagpur for ai research, talent development",
     "content_hash": "11fd27a8d2505ec746b8c0e61d20c28a"
@@ -2498,5 +2373,130 @@
     "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users\u2019 devices",
     "normalized": "teamviewer urges immediate software update after new bug allows hackers to take control of users' devices",
     "content_hash": "061ae55cab97fdf7799f9f24572ecf82"
+  },
+  {
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "normalized": "microsoft calls for ai laws, warning that agents are slipping out of human control",
+    "content_hash": "fd53ac7216c9fb61989e86f957fe6abb"
+  },
+  {
+    "title": "Dear OpenAI, Anthropic and Google Employees [video]",
+    "normalized": "dear openai, anthropic and google employees [video]",
+    "content_hash": "3cc8e07cda00530f2c7460ad05003e09"
+  },
+  {
+    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+    "normalized": "robotics startup mecka raises $126m at $1.4b valuation just 2 months after last round",
+    "content_hash": "74e6b3fe2f0d4973b7554112ca60e101"
+  },
+  {
+    "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
+    "normalized": "microsoft says 'humanity has lost control' of ai, and it's time to do something about it",
+    "content_hash": "d914a064d079f89558528e0aa3e8b384"
+  },
+  {
+    "title": "JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents",
+    "normalized": "jaz is a minimalist, open-source python framework for cost-efficient llm agents",
+    "content_hash": "044bc1673cf2b379bfd2ef60e2199076"
+  },
+  {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "normalized": "millennium expands access to openai models and expertise",
+    "content_hash": "2747058f322238bb7435aa2b39ffe091"
+  },
+  {
+    "title": "Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
+    "normalized": "odyssey's path to real-time world model inference on amazon ec2 p6-b200",
+    "content_hash": "9946b73003ebcbc96a46e6098bf3ec7f"
+  },
+  {
+    "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+    "normalized": "trustworthy llms for healthcare: benchmarking clinical safety, empathy, and sycophancy",
+    "content_hash": "232858a1f3e3da00da0ca8c8fa0bba7a"
+  },
+  {
+    "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+    "normalized": "decomposing where ic3 gets stuck with llm agents for hardware model checking",
+    "content_hash": "8c260692b4a528ff938bf0231fb67e20"
+  },
+  {
+    "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+    "normalized": "orthogonal scaling in agentic ai: why a 0.8b small language model in the ypipe full-stack neuro-symbolic ai platform outperforms 70b-671b llms on safety guardrails",
+    "content_hash": "c334327b5bb6db015b4c581633427263"
+  },
+  {
+    "title": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
+    "normalized": "nl2fullstack: evaluating data modeling and full-stack application generation from natural language",
+    "content_hash": "b7d79c46ec5c2d05ea71ac070e62cf7f"
+  },
+  {
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "normalized": "quiver debuts a newsreader that uses ai to organize articles by topic",
+    "content_hash": "04bdf234622a66bd60981e3e3e1ffd0b"
+  },
+  {
+    "title": "Roblox brings its AI game-creation tool Build to the US",
+    "normalized": "roblox brings its ai game-creation tool build to the us",
+    "content_hash": "f5c24aca906fc711a6281d733c96f458"
+  },
+  {
+    "title": "Google Wants AI Art to Grow Up\u2014and Hired an Ex-Apple Designer to Lead the Effort",
+    "normalized": "google wants ai art to grow up--and hired an ex-apple designer to lead the effort",
+    "content_hash": "b5b5d66ac25abab2085c9b43c25ed822"
+  },
+  {
+    "title": "An Ex-Anthropic Researcher Wants to Fix AI\u2019s Broken Safety Testing",
+    "normalized": "an ex-anthropic researcher wants to fix ai's broken safety testing",
+    "content_hash": "421a0f24176e660b2bb71994657315cd"
+  },
+  {
+    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "normalized": "anthropic bans use of claude ai to develop new attacks on widely used cryptography",
+    "content_hash": "864080a97c98e0efe7d38a00a66379ed"
+  },
+  {
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "normalized": "531 websites try to trick ai coding agents into handing over entire git repositories",
+    "content_hash": "61123d6924cc1de9f1a32ae70bf910bf"
+  },
+  {
+    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+    "normalized": "5 ai attacks of 2026: what to test on your website now",
+    "content_hash": "648f9ca1a210377c54c09ff30264d75e"
+  },
+  {
+    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+    "normalized": "google releases android 18 beta 1 with nfc relay attack protections and rust png codec",
+    "content_hash": "e8fb34bf5ee8dcfae6c154fb82835621"
+  },
+  {
+    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "normalized": "cisa warns of critical microsoft exchange flaw hackers are exploiting to target email accounts",
+    "content_hash": "f8fec1a55cb910250cab05ec06b8353a"
+  },
+  {
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "normalized": "patchwork hackers target 123 organizations in espionage campaigns using badnews backdoor",
+    "content_hash": "51a10f1e0b48a77497c35b6b14d3cf14"
+  },
+  {
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "normalized": "new microsoft exchange zero-day cve-2026-145693 under active attack with no patch available",
+    "content_hash": "8d7817f92898b5f338864f0650acc650"
+  },
+  {
+    "title": "DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China",
+    "normalized": "doj charges exec who worked with megaspeed for allegedly redirecting nvidia chips to china",
+    "content_hash": "e511947a0e988a18ccb030a43a04c361"
+  },
+  {
+    "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+    "normalized": "skydance's co-ceo thinks it could be as big as youtube",
+    "content_hash": "4754843a83c326ac7948edc3d14917cf"
+  },
+  {
+    "title": "Apple\u2019s robot HomeView may launch next year",
+    "normalized": "apple's robot homeview may launch next year",
+    "content_hash": "50b1206ca0093be9310f4647ff421a84"
   }
 ]
