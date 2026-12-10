@@ -1,130 +1,5 @@
 [
   {
-    "title": "Google commits $5 million to IIT-Kharagpur for AI research, talent development",
-    "normalized": "google commits $5 million to iit-kharagpur for ai research, talent development",
-    "content_hash": "11fd27a8d2505ec746b8c0e61d20c28a"
-  },
-  {
-    "title": "IIT Kharagpur Secures $5M From Google to Expand Campus AI Work",
-    "normalized": "iit kharagpur secures $5m from google to expand campus ai work",
-    "content_hash": "ef14f1657235092b5373a2035aaf1d01"
-  },
-  {
-    "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-    "normalized": "attackers' ai agents found a zero-day in medical-imaging software and gained root access",
-    "content_hash": "642b6e5e8a3058062cc016b74ea56d83"
-  },
-  {
-    "title": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
-    "normalized": "signal blocks ai agents from reading private chats via screenshots on android and ios",
-    "content_hash": "ff663063b7df95da5c16756cf5f3cd26"
-  },
-  {
-    "title": "Stitch Loop",
-    "normalized": "stitch loop",
-    "content_hash": "a9e21cb67415315915f961856bdacb1d"
-  },
-  {
-    "title": "A tale of two Nvidias",
-    "normalized": "a tale of two nvidias",
-    "content_hash": "bcae79439193965a1a996d6066577d68"
-  },
-  {
-    "title": "Here are the top AI agents that can live in your text messages",
-    "normalized": "here are the top ai agents that can live in your text messages",
-    "content_hash": "ca5fa4c8d431e00885eb52b4ce7963dc"
-  },
-  {
-    "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-    "normalized": "is selling an ai version of your face to this microdrama startup the future of hollywood?",
-    "content_hash": "cbafe19bf6b190e1f95a6a898aedc967"
-  },
-  {
-    "title": "Can Anthropic afford to put safety first?",
-    "normalized": "can anthropic afford to put safety first?",
-    "content_hash": "a9d88102848eaac7f8ca19397ee4b93a"
-  },
-  {
-    "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
-    "normalized": "ask hn: i have been unemployed for 2y. 15 years of experience, us. what to do?",
-    "content_hash": "8ad0c4809093470f40c6021ad485ec8a"
-  },
-  {
-    "title": "OpenAI Ships GPT-Live-1.1 for Voice Agents, Cuts Idle Cost to $0.02/Min",
-    "normalized": "openai ships gpt-live-1.1 for voice agents, cuts idle cost to $0.02/min",
-    "content_hash": "15cb56b7df94eace44846477cf238d7f"
-  },
-  {
-    "title": "Signal restricts mobile screenshots as it confronts \u2018existential threat\u2019 of AI surveillance",
-    "normalized": "signal restricts mobile screenshots as it confronts 'existential threat' of ai surveillance",
-    "content_hash": "48b4b95b40a42af85a896dd0173fafb5"
-  },
-  {
-    "title": "Amazon is complaining about NYC Council on shipping labels, too",
-    "normalized": "amazon is complaining about nyc council on shipping labels, too",
-    "content_hash": "273c56df76b002654f31ced5b1c6a0b2"
-  },
-  {
-    "title": "The UN fails to agree on rules regulating \u2018killer robots\u2019",
-    "normalized": "the un fails to agree on rules regulating 'killer robots'",
-    "content_hash": "83e8f30991767d1705ccff0da07f3921"
-  },
-  {
-    "title": "John Roberts, the voice of Linda Belcher, is just happy to finish a thing",
-    "normalized": "john roberts, the voice of linda belcher, is just happy to finish a thing",
-    "content_hash": "404b8c564b96539eb353811347f517b1"
-  },
-  {
-    "title": "Our go-to earbuds for taking calls have fallen to their lowest price to date",
-    "normalized": "our go-to earbuds for taking calls have fallen to their lowest price to date",
-    "content_hash": "2d5d12345eac0b0b702c3d137df0ef18"
-  },
-  {
-    "title": "Chess.com\u2019s next move is a new hub for classic games, from mahjong to sudoku",
-    "normalized": "chess.com's next move is a new hub for classic games, from mahjong to sudoku",
-    "content_hash": "5ce827b74101655c0eaa23f86cb164d7"
-  },
-  {
-    "title": "Pandex \u2013 Official European Law for AI Agents, over MCP",
-    "normalized": "pandex - official european law for ai agents, over mcp",
-    "content_hash": "4d38845c9bdf77af100addb04a2e5194"
-  },
-  {
-    "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
-    "normalized": "tasklet (yc p26) is hiring product and agent infra engineers",
-    "content_hash": "9d05b5f3d3903d52ca1115ef6aceb67d"
-  },
-  {
-    "title": "How OpenAI\u2019s Performance Factory keeps ChatGPT fast",
-    "normalized": "how openai's performance factory keeps chatgpt fast",
-    "content_hash": "b2a1ddfbffc9ee30a25b82fe7c0a430f"
-  },
-  {
-    "title": "Research acceleration: The jagged frontier",
-    "normalized": "research acceleration: the jagged frontier",
-    "content_hash": "8e6f6febb3abc731ede5ec9434a64456"
-  },
-  {
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "normalized": "le groupe figaro and openai partner to bring le figaro journalism to chatgpt",
-    "content_hash": "371d9c15edc74cbefc641845be08e346"
-  },
-  {
-    "title": "Introducing OpenAI for Chile",
-    "normalized": "introducing openai for chile",
-    "content_hash": "bd5c951bdd30ffddd7b321a2fe65cb62"
-  },
-  {
-    "title": "LVMH\u2019s Media Division announces strategic partnership with OpenAI",
-    "normalized": "lvmh's media division announces strategic partnership with openai",
-    "content_hash": "0e51a75a17bf35a8a3fbeeeefb25063e"
-  },
-  {
-    "title": "From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League",
-    "normalized": "from learning to leaderboard: how cisco upskilled 1,200 engineers in agentic ai with aws ai league",
-    "content_hash": "d9c2c564aac6aba32600f9d47c4a376e"
-  },
-  {
     "title": "The open-source movement wants Jensen Huang back",
     "normalized": "the open-source movement wants jensen huang back",
     "content_hash": "0641ee754826e25481ce93f0af4302c1"
@@ -2498,5 +2373,130 @@
     "title": "Apple\u2019s robot HomeView may launch next year",
     "normalized": "apple's robot homeview may launch next year",
     "content_hash": "50b1206ca0093be9310f4647ff421a84"
+  },
+  {
+    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+    "normalized": "ai search startup exa raises $500m at $7b valuation, a 3x bump in 7 months",
+    "content_hash": "c4b41d86d53a58e91eb0e9130e4ef0cd"
+  },
+  {
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "normalized": "ai drug discovery startup valkai hits $1.5b valuation after checks from sequoia, index, a16z",
+    "content_hash": "59024359e908dd99b9406feeb02405c2"
+  },
+  {
+    "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+    "normalized": "as google launches its ai agent 'minis,' meta's muse comes to messenger",
+    "content_hash": "d6ab6eae4aaffb7d91efe42ff6877839"
+  },
+  {
+    "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
+    "normalized": "chatgpt is once again apple's most downloaded free iphone app in the us",
+    "content_hash": "baadd9b0f87254be51e0c25927d04843"
+  },
+  {
+    "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+    "normalized": "sequoia-backed astrocade bets ai-generated games can hook you, but roblox and google are building rivals",
+    "content_hash": "2e7e117297faa054daea897e19f0bafb"
+  },
+  {
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "normalized": "agentphone raises $4.5m to give ai agents their own phone numbers",
+    "content_hash": "ce2071913509ae499a96919ab10e91cb"
+  },
+  {
+    "title": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
+    "normalized": "openai says chatgpt has new interventions for conversations involving a 'risk of violence' to others",
+    "content_hash": "d075f7c4e22a595724dab3a0dc347c73"
+  },
+  {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "normalized": "nvidia just issued a slew of new warnings about problems with its business",
+    "content_hash": "e344f5867c19c1d19624a1664ce0a2d5"
+  },
+  {
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "normalized": "former product chief at x launches trust infrastructure startup called foil",
+    "content_hash": "592209cc77e757dbd9a134eae6b5c45a"
+  },
+  {
+    "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+    "normalized": "nvidia has reduced ceo jensen huang's salary to $1",
+    "content_hash": "e166e1a21d71354efdf25e313dc3f057"
+  },
+  {
+    "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+    "normalized": "karta raises $50m series b to help rich foreigners use american credit cards",
+    "content_hash": "2c8042d19f9ce7999eff758a8163b14c"
+  },
+  {
+    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+    "normalized": "google launches gemini minis, cute assistants like dots and muse meant to help you with work",
+    "content_hash": "ec1157d463be30adb4b7a043706490fe"
+  },
+  {
+    "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+    "normalized": "nvidia warns investors of potential financial fallout from jensen huang scandal",
+    "content_hash": "c8cf8dfb358114494e287842d4f24fb6"
+  },
+  {
+    "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+    "normalized": "the guy behind siri wants to make online shopping less scammy",
+    "content_hash": "2302958b93dd641b605a112f2b213ad7"
+  },
+  {
+    "title": "Just how shady is Trump\u2019s Nvidia stock?",
+    "normalized": "just how shady is trump's nvidia stock?",
+    "content_hash": "2ff1257227136db58f8e0fbf7cd9b6dd"
+  },
+  {
+    "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+    "normalized": "openai and anthropic are threatened by a mass shift to cheap chinese models",
+    "content_hash": "a09be8b94cdb713d3ca17fa755c47a84"
+  },
+  {
+    "title": "OpenAI Tests Outbound Phone Calls by Dots Agents in Small-Group Trial",
+    "normalized": "openai tests outbound phone calls by dots agents in small-group trial",
+    "content_hash": "f88dab8ec2fcbe24d4606e57cfa04f1c"
+  },
+  {
+    "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+    "normalized": "oura faces u.s. patent setback in smart ring battle with ultrahuman",
+    "content_hash": "a2600d2f78aa7a251d1060195d4c458f"
+  },
+  {
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "normalized": "world mechanics launches with $30 million to peer inside the ai that powers robots",
+    "content_hash": "0c49b04966aabe4015e6d815073f93fa"
+  },
+  {
+    "title": "You might be able to get an iPhone Duo for the holidays after all",
+    "normalized": "you might be able to get an iphone duo for the holidays after all",
+    "content_hash": "a538529feba4347ef27055e059dfca89"
+  },
+  {
+    "title": "AI\u2019s Jevons paradox may be losing steam",
+    "normalized": "ai's jevons paradox may be losing steam",
+    "content_hash": "1ffc2f2b5101fc39a8699feeeff6a4e2"
+  },
+  {
+    "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
+    "normalized": "claude's new explore page will let you find artifacts created by your colleagues",
+    "content_hash": "63332b28bde68712e51acb58b9b1dd5a"
+  },
+  {
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "normalized": "founder who sold fig to amazon raises $41m to bring vibe coding to businesses",
+    "content_hash": "1b65e26caad9e79036575420e4402ef9"
+  },
+  {
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "normalized": "billionaire investor chamath palihapitiya is betting arizona will be the next ai data center hotspot",
+    "content_hash": "86b899fbf9a259434f014399a187cb7b"
+  },
+  {
+    "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else\u2019s too",
+    "normalized": "this tiny pink gadget from amazon listened to my conversations for 4 days, and everyone else's too",
+    "content_hash": "cff5ccecd85a5517645053240c131f6a"
   }
 ]
