@@ -1,130 +1,5 @@
 [
   {
-    "title": "The open-source movement wants Jensen Huang back",
-    "normalized": "the open-source movement wants jensen huang back",
-    "content_hash": "0641ee754826e25481ce93f0af4302c1"
-  },
-  {
-    "title": "Building trustworthy AI by fencing it in, not predicting it",
-    "normalized": "building trustworthy ai by fencing it in, not predicting it",
-    "content_hash": "2665dd826b5564f657b80a52b7686f0e"
-  },
-  {
-    "title": "NVIDIA AI Releases Nemotron-Labs-Sigma, a Continuous Diffusion Language Model with 14 checkpoints at 3B/8B",
-    "normalized": "nvidia ai releases nemotron-labs-sigma, a continuous diffusion language model with 14 checkpoints at 3b/8b",
-    "content_hash": "b6d1cca49a95e69eb74221ca361cd503"
-  },
-  {
-    "title": "Google ADK Agents That Pause, Resume, and Wait Hours for a Human",
-    "normalized": "google adk agents that pause, resume, and wait hours for a human",
-    "content_hash": "157c646e2b64a33fa17770d820a0fb80"
-  },
-  {
-    "title": "Oracle Says Funding for OpenAI Infrastructure Contract Is Secured",
-    "normalized": "oracle says funding for openai infrastructure contract is secured",
-    "content_hash": "fa0605a003e648a9fc9844a376c6410c"
-  },
-  {
-    "title": "Sub-30s LLM Pretraining on 8\u00d7H100? Modded-NanoGPT World Record Attempt (29.90 S)",
-    "normalized": "sub-30s llm pretraining on 8\u00d7h100? modded-nanogpt world record attempt (29.90 s)",
-    "content_hash": "c77070dd592c92b792dee789b611062a"
-  },
-  {
-    "title": "TechCrunch Mobility: A/B testing robots vs. humans",
-    "normalized": "techcrunch mobility: a/b testing robots vs. humans",
-    "content_hash": "c8af1e73e214aaa0379b9e8da833021c"
-  },
-  {
-    "title": "Banks Have Had It Up to Here With Your AI Agent",
-    "normalized": "banks have had it up to here with your ai agent",
-    "content_hash": "2fd1a2da4d25c9a5204827cc45502cc6"
-  },
-  {
-    "title": "Delta flights in and out of Atlanta delayed due to system outage",
-    "normalized": "delta flights in and out of atlanta delayed due to system outage",
-    "content_hash": "3e7f3e3058000fcefb38bdb2a482a12e"
-  },
-  {
-    "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-    "normalized": "binding of isaac developer removes ai music from repentance plus",
-    "content_hash": "a63c3e9f1b4de4557d69d4bf5dc31357"
-  },
-  {
-    "title": "Protesters storm Meta offices in India",
-    "normalized": "protesters storm meta offices in india",
-    "content_hash": "8e547f0cc370d8071a0e6af5d7342a21"
-  },
-  {
-    "title": "\u2018The show is starting soon. Please turn on your headphones.\u2019",
-    "normalized": "'the show is starting soon. please turn on your headphones.'",
-    "content_hash": "9acf06f854ff7ae081fc15a231b931f7"
-  },
-  {
-    "title": "The vibe-coding revolution is coming to all the gadgets",
-    "normalized": "the vibe-coding revolution is coming to all the gadgets",
-    "content_hash": "5f76e5b4867cb463b297b6f4305f286b"
-  },
-  {
-    "title": "Show HN: I built a game where you are an LLM's subagent",
-    "normalized": "show hn: i built a game where you are an llm's subagent",
-    "content_hash": "29ed7df9545716cbe37a5743213c8af8"
-  },
-  {
-    "title": "TSMC acquires 0.03% stake in Anthropic for US$500M",
-    "normalized": "tsmc acquires 0.03% stake in anthropic for us$500m",
-    "content_hash": "839b9a4cd8148a619bdb21b81c782cf7"
-  },
-  {
-    "title": "Ask HN: Why do these LLM models seem to improve like clockwork over time?",
-    "normalized": "ask hn: why do these llm models seem to improve like clockwork over time?",
-    "content_hash": "540044bc8d1c37fb1ee14c8f647927da"
-  },
-  {
-    "title": "Checking agent code against your intent",
-    "normalized": "checking agent code against your intent",
-    "content_hash": "69148644647ecc6a2e60e491abb4063d"
-  },
-  {
-    "title": "How do you check that an AI agent finished a task?",
-    "normalized": "how do you check that an ai agent finished a task?",
-    "content_hash": "cabf5583dd12907a69fe9ae8b6205b3f"
-  },
-  {
-    "title": "Building a Local Agent Run Production Studio",
-    "normalized": "building a local agent run production studio",
-    "content_hash": "fa6cd6d5e539465c07892c5842811b2f"
-  },
-  {
-    "title": "Show HN: HomeBrain \u2013 Your private cloud box, local agent. Data stays on Device",
-    "normalized": "show hn: homebrain - your private cloud box, local agent. data stays on device",
-    "content_hash": "c0d54c0851786cb660b29be80381e784"
-  },
-  {
-    "title": "Show HN: Agent Doctor \u2013 let domain experts tune your agent without code changes",
-    "normalized": "show hn: agent doctor - let domain experts tune your agent without code changes",
-    "content_hash": "0271fd81a5931a08cd9fa2f515a50130"
-  },
-  {
-    "title": "Double Agent finds chess position where all 63 moves check, beating 1968 record",
-    "normalized": "double agent finds chess position where all 63 moves check, beating 1968 record",
-    "content_hash": "8c7422c60f73032a42a54e430c830321"
-  },
-  {
-    "title": "NVIDIA Releases Alpamayo 2 Edge: A 2B Reasoning VLA for DRIVE Thor",
-    "normalized": "nvidia releases alpamayo 2 edge: a 2b reasoning vla for drive thor",
-    "content_hash": "4e5d9f348c23f80541bed655a29cd8bb"
-  },
-  {
-    "title": "Best Personal AI Agents in 2026: OpenClaw, Hermes Agent, Gemini Spark and More, Compared on Memory, Security and Cost",
-    "normalized": "best personal ai agents in 2026: openclaw, hermes agent, gemini spark and more, compared on memory, security and cost",
-    "content_hash": "da5a7608444c49a1f211b6cbbcc4726e"
-  },
-  {
-    "title": "Google AI Previews Tool Retrieval in the Gemini API for Large Tool Libraries",
-    "normalized": "google ai previews tool retrieval in the gemini api for large tool libraries",
-    "content_hash": "0200a83de0d80a1a0ff8238b4e6120fd"
-  },
-  {
     "title": "SEC Enforcement Staff Examine NVIDIA Accounting, Reuters Reports",
     "normalized": "sec enforcement staff examine nvidia accounting, reuters reports",
     "content_hash": "e390c20222c92058a47ea960d44c5c64"
@@ -2498,5 +2373,130 @@
     "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else\u2019s too",
     "normalized": "this tiny pink gadget from amazon listened to my conversations for 4 days, and everyone else's too",
     "content_hash": "cff5ccecd85a5517645053240c131f6a"
+  },
+  {
+    "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
+    "normalized": "jensen huang says nvidia will 'retain ownership' of ai cloud systems to combat chip smuggling",
+    "content_hash": "f984d83b2010bee4e33ad5fcc967bb07"
+  },
+  {
+    "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
+    "normalized": "nvidia's stock gives back its huang bump entirely",
+    "content_hash": "c30a55cdf03a949b4c063dd14d2aeb48"
+  },
+  {
+    "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+    "normalized": "here is jensen huang's plan to stop nvidia chip diversion",
+    "content_hash": "93a386e2c6413d2eefb0a16bf832e6b8"
+  },
+  {
+    "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
+    "normalized": "google engineer resigns over 'reckless pace of ai development'",
+    "content_hash": "d8582ef80a4bc90937885531d27aaa62"
+  },
+  {
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "normalized": "instinct brings its ai agent to google messages with rcs support",
+    "content_hash": "cc69886d2717c0b4f599cbc5504fdea0"
+  },
+  {
+    "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+    "normalized": "nscale's anthropic data center on hold as nvidia's austerity bites",
+    "content_hash": "0b11f0a3e3faddbb4b56e8dfef2917fd"
+  },
+  {
+    "title": "The Real Questions About America\u2019s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+    "normalized": "the real questions about america's chip war with china are getting lost in the nvidia spectacle",
+    "content_hash": "46ab46d18c4330f816ff9320c48c7113"
+  },
+  {
+    "title": "The Nvidia Scandal Is Reshaping the Chipmaker\u2019s Business Model",
+    "normalized": "the nvidia scandal is reshaping the chipmaker's business model",
+    "content_hash": "d3461cb701aa7278f78e9e53707fea0d"
+  },
+  {
+    "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+    "normalized": "runlayer nabs $90m from iconiq, satya nadella, and mustafa suleyman",
+    "content_hash": "94eab7f7090fe9ef863660092e22682c"
+  },
+  {
+    "title": "Allstate\u2019s website is down again, while agents complain of continued outages",
+    "normalized": "allstate's website is down again, while agents complain of continued outages",
+    "content_hash": "3cfb12f518d9872fa6f11bf8e4d5c042"
+  },
+  {
+    "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+    "normalized": "sunflower's ai email app is designed to make your inbox a calmer place",
+    "content_hash": "5ec991be30f80755edf66e823dcde040"
+  },
+  {
+    "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+    "normalized": "tesla supercharging veterans raise $20m to power evs, robotaxis, and ai data centers",
+    "content_hash": "867218300c0126c63b230a8e5934227f"
+  },
+  {
+    "title": "Jensen Huang\u2019s Classified Testimony Enrages Members of House Intel Committee",
+    "normalized": "jensen huang's classified testimony enrages members of house intel committee",
+    "content_hash": "2e4bcd0386920b5511d9083ecd1f35ec"
+  },
+  {
+    "title": "Is Nvidia Too Big to Fail?",
+    "normalized": "is nvidia too big to fail?",
+    "content_hash": "ae3ab5afde29b2fadc92cba43aeaa11b"
+  },
+  {
+    "title": "AI Startups Are Racing to Build a \u2018Harness\u2019 for Your Creative Apps",
+    "normalized": "ai startups are racing to build a 'harness' for your creative apps",
+    "content_hash": "e17cf0c4d189c27ee30864f6734d850b"
+  },
+  {
+    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "normalized": "threatsday: nvidia zero-click rce, linux backdoor returns, antivirus-killing driver + 18 more stories",
+    "content_hash": "4e1b57d39710e187f47ce77bb0a254d6"
+  },
+  {
+    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+    "normalized": "hackers turn opencode ai coding agent into an attack tool using fake captchas",
+    "content_hash": "4b6388915d6f1b95de59ecc3a12419a1"
+  },
+  {
+    "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+    "normalized": "jensen huang tells lawmakers what nvidia plans to do about chips being diverted to china",
+    "content_hash": "739a77a4c672f5245198b7b3f6d48d5d"
+  },
+  {
+    "title": "Dotmail by OpenAI",
+    "normalized": "dotmail by openai",
+    "content_hash": "447f6118cdb364041534509b9065bf19"
+  },
+  {
+    "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "normalized": "the homeview's first big update lets you chat with ai assistants like chatgpt and claude",
+    "content_hash": "8c65b19dfe1bda31d2cb9d511a468d82"
+  },
+  {
+    "title": "Google\u2019s new Gemini transcription models are built right into the app",
+    "normalized": "google's new gemini transcription models are built right into the app",
+    "content_hash": "e910e8846e0fbaa5a7b25bf0aa829361"
+  },
+  {
+    "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+    "normalized": "meta moves velox, its c++ execution engine, to neutral governance",
+    "content_hash": "a7a2867d5b2465a053133f626ab25ef5"
+  },
+  {
+    "title": "OpenAI Benchmarks GPT-6.2 Astra on Molecular Reconstruction",
+    "normalized": "openai benchmarks gpt-6.2 astra on molecular reconstruction",
+    "content_hash": "4be2efc2f399f15e2e9093c518020434"
+  },
+  {
+    "title": "Gojiberry Raises $4 Million to Expand Its AI Sales Agent in the U.S.",
+    "normalized": "gojiberry raises $4 million to expand its ai sales agent in the u.s.",
+    "content_hash": "3e1927c9d3ea9fff6a8b5b8c908d9dea"
+  },
+  {
+    "title": "It shouldn\u2019t be this easy to launch an online smear campaign",
+    "normalized": "it shouldn't be this easy to launch an online smear campaign",
+    "content_hash": "93fc21d19872b3024c73eb9b054cb402"
   }
 ]
