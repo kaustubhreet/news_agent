@@ -1,130 +1,5 @@
 [
   {
-    "title": "SEC Enforcement Staff Examine NVIDIA Accounting, Reuters Reports",
-    "normalized": "sec enforcement staff examine nvidia accounting, reuters reports",
-    "content_hash": "e390c20222c92058a47ea960d44c5c64"
-  },
-  {
-    "title": "Why data centers are at the center of the Big Tech backlash",
-    "normalized": "why data centers are at the center of the big tech backlash",
-    "content_hash": "145a08ff3bf559d4eded6627c352c7c8"
-  },
-  {
-    "title": "Can a TV be too large? An investigation",
-    "normalized": "can a tv be too large? an investigation",
-    "content_hash": "f2190525b7d464cf8abf36b3732e311f"
-  },
-  {
-    "title": "Trump says reported FBI database hack is \u2018not good\u2019",
-    "normalized": "trump says reported fbi database hack is 'not good'",
-    "content_hash": "5c7a463611a1aecb3f33a9380c0226c4"
-  },
-  {
-    "title": "Alaska, your next governor is a Wikipedia nerd",
-    "normalized": "alaska, your next governor is a wikipedia nerd",
-    "content_hash": "768e0f806dda9c1c2a05bf97bcb4c080"
-  },
-  {
-    "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-    "normalized": "how notable capital, gic, and baillie gifford bet big on anthropic before its ipo",
-    "content_hash": "f565bea35ddab48b2f1b22ebd07f147b"
-  },
-  {
-    "title": "OpenAI\u2019s chief scientist has thoughts on how to limit AI development",
-    "normalized": "openai's chief scientist has thoughts on how to limit ai development",
-    "content_hash": "7fb9aa56a241334df700db4ef3132bd1"
-  },
-  {
-    "title": "Bessent Declines to Back Huang\u2019s Return Amid Nvidia Investigations",
-    "normalized": "bessent declines to back huang's return amid nvidia investigations",
-    "content_hash": "fe7019db4c49abf3b0f5a7c5ec8aad05"
-  },
-  {
-    "title": "Kodak\u2019s next collectible is a tiny digital photo frame that doubles as a tracker",
-    "normalized": "kodak's next collectible is a tiny digital photo frame that doubles as a tracker",
-    "content_hash": "d088236fdaf433763be6a86a88fe0446"
-  },
-  {
-    "title": "\u2018You Can See Everything\u2019 has made more than $100M worldwide",
-    "normalized": "'you can see everything' has made more than $100m worldwide",
-    "content_hash": "9dfd69dfa85b80ce551ddbb151e11df7"
-  },
-  {
-    "title": "The best apps to make new friends right now",
-    "normalized": "the best apps to make new friends right now",
-    "content_hash": "fd8fc64f2d2e7640578eb8cbf64b4f09"
-  },
-  {
-    "title": "How This Year\u2019s Super El Ni\u00f1o Will Worsen Global Hunger",
-    "normalized": "how this year's super el ni\u00f1o will worsen global hunger",
-    "content_hash": "cd8e3bfe6c52366b2d005531df96d335"
-  },
-  {
-    "title": "The Outages Are Just Getting Started",
-    "normalized": "the outages are just getting started",
-    "content_hash": "82699bf697bf5365c0a8324dcd584975"
-  },
-  {
-    "title": "Mountain Hardwear Coupon Code 15% Off November",
-    "normalized": "mountain hardwear coupon code 15% off november",
-    "content_hash": "ab0e841ffe6fb61595fde2cd52261be2"
-  },
-  {
-    "title": "Google Workspace Promo Codes: 14% Off for November 2026",
-    "normalized": "google workspace promo codes: 14% off for november 2026",
-    "content_hash": "991765e1ef93d3ccd34f9ffb0636c765"
-  },
-  {
-    "title": "Hostinger Promo Code: 85% Off for November 2026",
-    "normalized": "hostinger promo code: 85% off for november 2026",
-    "content_hash": "ef541b2765c7f36a6064796836e3adde"
-  },
-  {
-    "title": "HostGator Coupon Codes: 76% Off Hosting in November 2026",
-    "normalized": "hostgator coupon codes: 76% off hosting in november 2026",
-    "content_hash": "3f03735bfab310824489effbb8f4d6d7"
-  },
-  {
-    "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-    "normalized": "openrouter drops 3 providers after researchers catch months of prompt theft at ai hosting firms",
-    "content_hash": "78332e892d4323c8b9cdca0c4343b127"
-  },
-  {
-    "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-    "normalized": "researchers demonstrate ghostscript sandbox-escape rce via crafted file uploads in popular apps",
-    "content_hash": "44f23836d901aa7076b922b8819e354f"
-  },
-  {
-    "title": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
-    "normalized": "sonicwall warns gen 6 firewalls won't get security patches, even for critical flaws",
-    "content_hash": "99d1280c356ced12395f41c55aa7bde6"
-  },
-  {
-    "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
-    "normalized": "china-linked hackers exploit critical vmware vcenter zero-day to gain admin access and steal data",
-    "content_hash": "427dd47b02f39c8c5295e562519210f8"
-  },
-  {
-    "title": "ROMULUS ClickFix Attacks Deliver RAT That Can Spy on Users and Control PCs",
-    "normalized": "romulus clickfix attacks deliver rat that can spy on users and control pcs",
-    "content_hash": "1b9216f0dd8b2b5e0d151c2bcd612e32"
-  },
-  {
-    "title": "phpAfterShell Explained: How Hackers Could Turn a PHP Session Flaw Into Code Execution",
-    "normalized": "phpaftershell explained: how hackers could turn a php session flaw into code execution",
-    "content_hash": "b2754044567a4662571ab279baab44b0"
-  },
-  {
-    "title": "PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Remote Code Execution",
-    "normalized": "php fixes 7 critical flaws, including bugs that could allow remote code execution",
-    "content_hash": "c538eb7f9d81310a57ee30c6ff77356f"
-  },
-  {
-    "title": "Critical VMware vCenter Zero-Day Flaw Lets Network Attackers Bypass Authentication",
-    "normalized": "critical vmware vcenter zero-day flaw lets network attackers bypass authentication",
-    "content_hash": "050782170466509342487a412aa84b00"
-  },
-  {
     "title": "Everything Is a Web Application, Including Your Firewall",
     "normalized": "everything is a web application, including your firewall",
     "content_hash": "f6c01e39f95fbe1dfb4ab9c6021d7df3"
@@ -2498,5 +2373,130 @@
     "title": "It shouldn\u2019t be this easy to launch an online smear campaign",
     "normalized": "it shouldn't be this easy to launch an online smear campaign",
     "content_hash": "93fc21d19872b3024c73eb9b054cb402"
+  },
+  {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "normalized": "ai agent instinct rolls out its own app ahead of whatsapp removal",
+    "content_hash": "14a986a8063b56c4dd20b1121e399ce0"
+  },
+  {
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "normalized": "openai says gpt-6.3 astra now natively understands video and audio",
+    "content_hash": "45d87da3bbaf184533978d82e17721a9"
+  },
+  {
+    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "normalized": "anthropic co-founder tom brown is giving kids a piece of the ai boom",
+    "content_hash": "91a6453abcac3aba9a8c9bfd8981fc61"
+  },
+  {
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "normalized": "spacex-inspired heat pump startup raises $320m to cool data centers",
+    "content_hash": "ea2d58043aebbb934bb6b608ff3a212d"
+  },
+  {
+    "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+    "normalized": "ex-special forces founders raise $24.5m to bring military tactics to disasters",
+    "content_hash": "0f306d3e4645ffc86905191908bc35a6"
+  },
+  {
+    "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+    "normalized": "google's synthid detector is checking for c2pa metadata now",
+    "content_hash": "5499ed0f8764e93e5fa3fcc1a9a524ac"
+  },
+  {
+    "title": "This is Microsoft\u2019s new Windows 11 wallpaper",
+    "normalized": "this is microsoft's new windows 11 wallpaper",
+    "content_hash": "858a1b17753447f17980b6a71903df52"
+  },
+  {
+    "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+    "normalized": "ask hn: why doesn't anthropic ship a software factory?",
+    "content_hash": "480ef3b7d175c0ca35aa1bb8b65ea3af"
+  },
+  {
+    "title": "Show HN: Get OpenAI's Patented Scrolling",
+    "normalized": "show hn: get openai's patented scrolling",
+    "content_hash": "10c61445faed9a264b09c12c21d311d5"
+  },
+  {
+    "title": "Can Weight-Space Programming Misalign LLMs?",
+    "normalized": "can weight-space programming misalign llms?",
+    "content_hash": "52c79798ff0052c5eb95520060c91d81"
+  },
+  {
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "normalized": "spacex is building a 64-foot wall around its data center. will it stop complaints?",
+    "content_hash": "308ada5f27bf9b1f3e438ae53dd44534"
+  },
+  {
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "normalized": "sex, drugs, and security clearances: the trouble with nationalizing ai",
+    "content_hash": "ed74c0188b3a5f4cecf21ea9369907a6"
+  },
+  {
+    "title": "StrictlyVC\u2019s going to Google X: Join Astro Teller and Gideon Yu February 4",
+    "normalized": "strictlyvc's going to google x: join astro teller and gideon yu february 4",
+    "content_hash": "c2592a8bed84acd9e9fc4fdb07a26ef1"
+  },
+  {
+    "title": "Rocket Money promised subscription savings \u2014 now it\u2019s paying $27.5M to settle FTC claims",
+    "normalized": "rocket money promised subscription savings -- now it's paying $27.5m to settle ftc claims",
+    "content_hash": "5dea6d8abf838d70d6f6a2381cf7a6ce"
+  },
+  {
+    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+    "normalized": "ai fintech rogo hits $3.75b valuation 8 months after its last mega-raise",
+    "content_hash": "d362886bf96090b148ac14b4808a7f3a"
+  },
+  {
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "normalized": "gemini in chrome can now automatically apply saved ai skills",
+    "content_hash": "3ee5744563f6b471221d0fcb4a128e8b"
+  },
+  {
+    "title": "It\u2019s Time for Nvidia to Grow Up\u2014for Better or Worse",
+    "normalized": "it's time for nvidia to grow up--for better or worse",
+    "content_hash": "5300cb00f4d0f7e911cffed3c166eb92"
+  },
+  {
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "normalized": "hackers begin probing microsoft iis2bleed flaw as nemesiis attacks hit over 3,200 servers",
+    "content_hash": "b8fc3c78357fa1e0593b0891e37b1e7f"
+  },
+  {
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "normalized": "inside pentera apps: how an ai agent reasons through an attack",
+    "content_hash": "96009b7a8d94f8b21c45e4cbb94b28f1"
+  },
+  {
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "normalized": "github confirms enterprise customer data exposure in breach of about 4,300 internal repositories",
+    "content_hash": "e49327b17377d3f6601f12a0b309d5a6"
+  },
+  {
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "normalized": "sharepoint 0-day exploited 2 months pre-patch, netscaler hit with firmware-resistant bootkit",
+    "content_hash": "3bd22c33efbf34042e6a18c2ce7af483"
+  },
+  {
+    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+    "normalized": "gitlab quietly shipped hidden instructions for ai agents, pointing them to a file it controls",
+    "content_hash": "958645f5637c13533b39dcac03be18b8"
+  },
+  {
+    "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+    "normalized": "python library with 238 million monthly downloads has unpatched code execution flaws",
+    "content_hash": "36e2fb8da07594433c9153e0c0561bb1"
+  },
+  {
+    "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+    "normalized": "resident evil requiem is half off for the first time for a few more hours",
+    "content_hash": "586831890873ab9a12eb6639fada61da"
+  },
+  {
+    "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
+    "normalized": "harley-davidson's electric motorcycle spin-off livewire filed for bankruptcy",
+    "content_hash": "551bbc95027614e6f75aa3676dcb0301"
   }
 ]
