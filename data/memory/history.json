@@ -1,130 +1,5 @@
 [
   {
-    "title": "Everything Is a Web Application, Including Your Firewall",
-    "normalized": "everything is a web application, including your firewall",
-    "content_hash": "f6c01e39f95fbe1dfb4ab9c6021d7df3"
-  },
-  {
-    "title": "Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions",
-    "normalized": "hackers breach n-able cloud server, disrupting email security management across 3 regions",
-    "content_hash": "3d379aade4ef10bf1b692f6650337dc5"
-  },
-  {
-    "title": "Ruby Ships Fixes for 7 Flaws, Including Critical Ruby2Shell, Said to Hit Default Rails Apps Pre-Auth",
-    "normalized": "ruby ships fixes for 7 flaws, including critical ruby2shell, said to hit default rails apps pre-auth",
-    "content_hash": "7421d16df33e6460d6b1a186dc76b460"
-  },
-  {
-    "title": "Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle",
-    "normalized": "researcher demonstrates database rce exploits affecting postgresql, mysql and oracle",
-    "content_hash": "304dbf76c5cd2ad3d04d68389c14696b"
-  },
-  {
-    "title": "Google rolls out new search homepage with AI chat history and no search button",
-    "normalized": "google rolls out new search homepage with ai chat history and no search button",
-    "content_hash": "6703543b42f22dbe82d3f824e37e6b06"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang is back. What happens next?",
-    "normalized": "nvidia ceo jensen huang is back. what happens next?",
-    "content_hash": "995df503a7a74f7d6c1e07a545d8bc09"
-  },
-  {
-    "title": "Welcome to elite impunity, Jensen Huang",
-    "normalized": "welcome to elite impunity, jensen huang",
-    "content_hash": "0e654c39ba6f9be91248eec12036376d"
-  },
-  {
-    "title": "Claude AI can review pull requests and ship fixes on its own now",
-    "normalized": "claude ai can review pull requests and ship fixes on its own now",
-    "content_hash": "2c4e5999f42e5c24c2407542c6d22a6e"
-  },
-  {
-    "title": "Jensen Huang says he\u2019ll be a \u2018better CEO\u2019 as staff applauds his return",
-    "normalized": "jensen huang says he'll be a 'better ceo' as staff applauds his return",
-    "content_hash": "52580ac26aba2fcf361502cddf3a33ca"
-  },
-  {
-    "title": "How Jensen Huang ended up as Nvidia CEO again",
-    "normalized": "how jensen huang ended up as nvidia ceo again",
-    "content_hash": "e32817cea768704bdce9bd5000605535"
-  },
-  {
-    "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-    "normalized": "elon musk and others rejoice as jensen huang is reinstated at nvidia amid scandal",
-    "content_hash": "33428e939f4fb6f0e9abe5c688d03f4d"
-  },
-  {
-    "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company\u2019s HQ",
-    "normalized": "nvidia employees greet jensen huang like a hero as he returns to company's hq",
-    "content_hash": "699bc32ae5b30006dcc2bdbfaabfdda5"
-  },
-  {
-    "title": "Google Search\u2019s AI Mode can now tap into Drive and Wallet for more personalized responses",
-    "normalized": "google search's ai mode can now tap into drive and wallet for more personalized responses",
-    "content_hash": "1f920a48d0085d651da32b49101399be"
-  },
-  {
-    "title": "Amazon snaps up Decart\u2019s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-    "normalized": "amazon snaps up decart's ai optimization tech for $7.5b as it prepares to sell trainium chips",
-    "content_hash": "692eecaeb5b0d5bbd9ce9b6aef2d30c8"
-  },
-  {
-    "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang\u2019s return",
-    "normalized": "trump reportedly called into nvidia board meeting to advocate for huang's return",
-    "content_hash": "95065e8b6b473c554a0f312cd3c9869e"
-  },
-  {
-    "title": "CrowdStrike to acquire Zscaler for $44 billion",
-    "normalized": "crowdstrike to acquire zscaler for $44 billion",
-    "content_hash": "d8263fcb1d62f0544042ccbbba466cba"
-  },
-  {
-    "title": "Trump endorses Jensen Huang\u2019s return to Nvidia, says US has no evidence of wrongdoing",
-    "normalized": "trump endorses jensen huang's return to nvidia, says us has no evidence of wrongdoing",
-    "content_hash": "ccab4d445ed476471ef9c2d426b54585"
-  },
-  {
-    "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
-    "normalized": "nvidia reverses course and brings jensen huang back as ceo",
-    "content_hash": "7b422840ff7af129aa1cdd3b37d17e2d"
-  },
-  {
-    "title": "Jensen Huang Is Back as Nvidia CEO",
-    "normalized": "jensen huang is back as nvidia ceo",
-    "content_hash": "1cdd3b4e802450e7a6030aac06ed9997"
-  },
-  {
-    "title": "Nvidia Is Powering Brain-Computer Interfaces Now",
-    "normalized": "nvidia is powering brain-computer interfaces now",
-    "content_hash": "bae72e3be828d8975b1c90c639124528"
-  },
-  {
-    "title": "Amazon\u2019s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
-    "normalized": "amazon's decart acquisition is a bet on using software to narrow the silicon gap with nvidia",
-    "content_hash": "dfa27b54ec311e08fb8443de4ba7f8ce"
-  },
-  {
-    "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-    "normalized": "anthropic shares fall below ipo price, a worrying sign for ai startups",
-    "content_hash": "1e4383f98d5a4f768e9bc218f8910e08"
-  },
-  {
-    "title": "Huang reportedly admitted to more than two affairs to Nvidia\u2019s board",
-    "normalized": "huang reportedly admitted to more than two affairs to nvidia's board",
-    "content_hash": "5e34bef2d72751106cb8a97df8f466b1"
-  },
-  {
-    "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-    "normalized": "anthropic launches claude ship, letting ai agents review, fix, and approve code changes",
-    "content_hash": "e41d2c38e8d3f3e1825e40568e7f6865"
-  },
-  {
-    "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-    "normalized": "supertake raises $20m to let ai agents turn your market predictions into stock portfolios",
-    "content_hash": "46f697ab2fa300c202be5b7c5b34dcba"
-  },
-  {
     "title": "Even the best AI agents struggle with everyday life",
     "normalized": "even the best ai agents struggle with everyday life",
     "content_hash": "ad0f2f1700ce7cc102eb244023e67588"
@@ -2498,5 +2373,130 @@
     "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
     "normalized": "harley-davidson's electric motorcycle spin-off livewire filed for bankruptcy",
     "content_hash": "551bbc95027614e6f75aa3676dcb0301"
+  },
+  {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "normalized": "ex-openai and anthropic safety insiders turn to lawmakers to rein in former employers",
+    "content_hash": "5cb6a9a355d0fd4c991e6c6f8bfe6bcd"
+  },
+  {
+    "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
+    "normalized": "openai's new water and power numbers are missing the big picture",
+    "content_hash": "ff8f0b0c404ca2b7aa56577d0bdb1c58"
+  },
+  {
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "normalized": "google may have paused its work with data labeling startup mercor",
+    "content_hash": "48b9e9cba811923395b0e94a8c773eb3"
+  },
+  {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "normalized": "openai reportedly sees major revenue slowdown",
+    "content_hash": "1f342d6fa099436e931f602061674991"
+  },
+  {
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "normalized": "researchers derailed ai cyberattacks with video games",
+    "content_hash": "d1a89f5aa282d96b6bf27f6784df3ce7"
+  },
+  {
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "normalized": "nemesiis hackers use artex ai to hunt for asp.net keys that could preserve post-patch access",
+    "content_hash": "b0387981d2745978c1da1e817cfb4ec3"
+  },
+  {
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "normalized": "microsoft details shadowwraith windows backdoor that compiles and runs c# in memory",
+    "content_hash": "567e3881018646b82a3463e48b841b24"
+  },
+  {
+    "title": "GPT-6.3 Astra",
+    "normalized": "gpt-6.3 astra",
+    "content_hash": "c2b762fd08f98675ea2f7feebb2d1342"
+  },
+  {
+    "title": "Ledger tells Taproot users to move funds",
+    "normalized": "ledger tells taproot users to move funds",
+    "content_hash": "a4a092ad6db600512c36e20574685f40"
+  },
+  {
+    "title": "Boys Noize on his tech obsessions and investing in yourself",
+    "normalized": "boys noize on his tech obsessions and investing in yourself",
+    "content_hash": "2dd783aed3b438a9989870f19881426b"
+  },
+  {
+    "title": "Teenage Engineering\u2019s KO-Amp is almost a knockout",
+    "normalized": "teenage engineering's ko-amp is almost a knockout",
+    "content_hash": "293769fad30210f6e6e7a0f8cdfe40f5"
+  },
+  {
+    "title": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+    "normalized": "ai fan films have none of their low-budget predecessors' human charm",
+    "content_hash": "3889157be9967d7bbae8febe3aa28168"
+  },
+  {
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "normalized": "openai's proof of the extended riemann hypothesis passes lean checks",
+    "content_hash": "53f62850fcfd1bff9969baa61183c15e"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "normalized": "reconstructing molecular structures with ai",
+    "content_hash": "ccd43ac1bc257630ee5244dd5430690d"
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "normalized": "openai and moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "content_hash": "01d781c82fb938dfa6dc3818bb0a0bd6"
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "normalized": "how mazda and openai are rethinking automotive design with astra",
+    "content_hash": "515127989dc116d7b9753e7d3f7a8c0c"
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "normalized": "perplexity builds and secures ai search with codex and daybreak",
+    "content_hash": "58a61fb01d1c916d70bcfd3281074902"
+  },
+  {
+    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+    "normalized": "introducing claude managed agents for amazon bedrock (preview)",
+    "content_hash": "27cff0899da9bc4773a8105227bb5b66"
+  },
+  {
+    "title": "How CentralSquare builds and tests software with AI-driven development",
+    "normalized": "how centralsquare builds and tests software with ai-driven development",
+    "content_hash": "c9a77f7413f5399143dc94fb34b03624"
+  },
+  {
+    "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+    "normalized": "openai releases gpt-6.3 astra: 67.3% on terminal-bench 4.1 at same price",
+    "content_hash": "38faea13a2177d3f25b298f72fbad746"
+  },
+  {
+    "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+    "normalized": "a practitioner's guide to 6 enterprise ai architecture patterns",
+    "content_hash": "f071fc6c41e21407edf3051bd787923d"
+  },
+  {
+    "title": "Waters Seeks SEC Probe of NVIDIA\u2019s Reinstatement of Jensen Huang",
+    "normalized": "waters seeks sec probe of nvidia's reinstatement of jensen huang",
+    "content_hash": "e08db7f404ac43f3ce18d935c4d9f533"
+  },
+  {
+    "title": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video Perception",
+    "normalized": "openai launches gpt-6.3 astra with native audio and video perception",
+    "content_hash": "0f6d6f7bdeb7240e71a91a9d3b937376"
+  },
+  {
+    "title": "Cerebras Starts Limited Cloud Preview for Inkling 2 Small",
+    "normalized": "cerebras starts limited cloud preview for inkling 2 small",
+    "content_hash": "a3ee46d964626dc249381f8ec0c79189"
+  },
+  {
+    "title": "Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training",
+    "normalized": "delightful ai raises $12.5m seed to turn private records into ai training",
+    "content_hash": "f63756b13ea449c65136297da5fa1c3f"
   }
 ]
