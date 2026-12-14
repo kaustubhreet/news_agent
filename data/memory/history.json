@@ -1,130 +1,5 @@
 [
   {
-    "title": "Even the best AI agents struggle with everyday life",
-    "normalized": "even the best ai agents struggle with everyday life",
-    "content_hash": "ad0f2f1700ce7cc102eb244023e67588"
-  },
-  {
-    "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-    "normalized": "walmart teams up with meta to bring black friday deals to ai agent muse",
-    "content_hash": "978a9a77ca01654caa8bc887557c13a5"
-  },
-  {
-    "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-    "normalized": "maple raises $5.3m to build ai products that protect your data, even from itself",
-    "content_hash": "79041d82708d4ca196878ed72a05f2dd"
-  },
-  {
-    "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-    "normalized": "meta brings its muse ai assistant directly into instagram dms",
-    "content_hash": "0317d642b88c5ec9936fe6c907200ca0"
-  },
-  {
-    "title": "11 Things Jensen Huang Actually Said at His First All-Hands Back at Nvidia",
-    "normalized": "11 things jensen huang actually said at his first all-hands back at nvidia",
-    "content_hash": "3b8a9f230f01fb94bf25491064c53a3a"
-  },
-  {
-    "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-    "normalized": "anthropic created a honeypot to lure ai agents into misbehaving",
-    "content_hash": "6e59e45b2655d52807a575d5b03f4c80"
-  },
-  {
-    "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-    "normalized": "openai and cisco unveil ai-assisted linux security tool to block exploits before patching",
-    "content_hash": "9fa609206c981b388cc8fbadfd6422a1"
-  },
-  {
-    "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s \u2018not true\u2019 Trump got him rehired",
-    "normalized": "jensen huang reportedly tells nvidia staff it's 'not true' trump got him rehired",
-    "content_hash": "a64922bcbb6af103f353d4f4bca1882e"
-  },
-  {
-    "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-    "normalized": "uk warns ai-driven cyberattacks are exposing years of weak security",
-    "content_hash": "333bec3c7e95a1db0c6b78c7679afc99"
-  },
-  {
-    "title": "Electric truck startup Harbinger gets financing boost from Palmer Luckey\u2019s bank",
-    "normalized": "electric truck startup harbinger gets financing boost from palmer luckey's bank",
-    "content_hash": "88f21b78f9d4cea684e15110876e0ef1"
-  },
-  {
-    "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-    "normalized": "tidal to ban and remove millions of ai-generated tracks as ai slop inundates music streaming",
-    "content_hash": "6954b5ca88c1e7188da29e91d8c5b446"
-  },
-  {
-    "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-    "normalized": "why a crusoe investor is betting on solar and batteries to power future ai data centers",
-    "content_hash": "465d64b9ac6bbfd274307b56199fcf3d"
-  },
-  {
-    "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-    "normalized": "pinterest will now let parents limit the ai-generated content their teens see",
-    "content_hash": "5cfe17cf302030a8db8455b2f10ca85b"
-  },
-  {
-    "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-    "normalized": "megaspeed, the company at the center of the jensen huang scandal, appears headed for a us blacklist",
-    "content_hash": "cca75ec1fc6065cb8a0039c8829717ee"
-  },
-  {
-    "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
-    "normalized": "jensen huang apologizes to nvidia employees in first all-hands since his return",
-    "content_hash": "f684c5afc3217edace69fe75d3bd41c7"
-  },
-  {
-    "title": "Yale\u2019s Sonnenfeld: Nvidia is a \u2018detriment\u2019 to US industrial might \u2014 not a champion",
-    "normalized": "yale's sonnenfeld: nvidia is a 'detriment' to us industrial might -- not a champion",
-    "content_hash": "5773834f99c8ad422b9a65e62f109540"
-  },
-  {
-    "title": "Trump reportedly says pardoning Jensen Huang is \u2018an option\u2019",
-    "normalized": "trump reportedly says pardoning jensen huang is 'an option'",
-    "content_hash": "4dbc0e07bf66a66160ab9160e9c84394"
-  },
-  {
-    "title": "In all-hands meeting, Jensen Huang thanks White House and says he\u2019s in therapy",
-    "normalized": "in all-hands meeting, jensen huang thanks white house and says he's in therapy",
-    "content_hash": "89cdf4f3b1d5be8e91d19997ed7212d3"
-  },
-  {
-    "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-    "normalized": "show hn: old nvidia and ati tech demos, running again in the browser",
-    "content_hash": "796b6e401b81a44a78316e83c48e51cf"
-  },
-  {
-    "title": "Jensen Huang Apologizes to NVIDIA Staff and Rejects Succession Plan",
-    "normalized": "jensen huang apologizes to nvidia staff and rejects succession plan",
-    "content_hash": "b553d1792c27842ec37a834625be730f"
-  },
-  {
-    "title": "Maple Raises $5.3M Seed to Build a Privacy-Focused Cloud AI Agent",
-    "normalized": "maple raises $5.3m seed to build a privacy-focused cloud ai agent",
-    "content_hash": "477adb0c9fcdee08abfd74a91b5d830f"
-  },
-  {
-    "title": "Jensen Huang\u2019s Return Shows Nvidia Is Too Big to Police",
-    "normalized": "jensen huang's return shows nvidia is too big to police",
-    "content_hash": "9848ff978ac309cba0b99e9ff05d998c"
-  },
-  {
-    "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-    "normalized": "microsoft fixes azure api management classic flaw as actor targets customer secrets",
-    "content_hash": "2d16cb49aa292d6cd9cf70584f37b3f5"
-  },
-  {
-    "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-    "normalized": "hackers exploit n-able mailassure flaw while ai agents exploit monai label zero-day",
-    "content_hash": "02a3ae85b1503806bf77f706af7f7ae0"
-  },
-  {
-    "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-    "normalized": "ai-assisted cyber attacks trigger unauthorized payments at indian banks and fintech firms",
-    "content_hash": "b92a96620bc3a6662a036ac41c6b7b12"
-  },
-  {
     "title": "Cullman",
     "normalized": "cullman",
     "content_hash": "7f54106a1adc1cb42a10a0b3806bf235"
@@ -2498,5 +2373,130 @@
     "title": "Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training",
     "normalized": "delightful ai raises $12.5m seed to turn private records into ai training",
     "content_hash": "f63756b13ea449c65136297da5fa1c3f"
+  },
+  {
+    "title": "Claude users\u2019 biggest request is AI safety",
+    "normalized": "claude users' biggest request is ai safety",
+    "content_hash": "aab8942d4a7464cb391095fb5712d9e1"
+  },
+  {
+    "title": "The quiet DC outfit that helped crack open Megaspeed says it\u2019s \u2018just the tip of the iceberg\u2019",
+    "normalized": "the quiet dc outfit that helped crack open megaspeed says it's 'just the tip of the iceberg'",
+    "content_hash": "da55996550820e9d4a3689aece05097f"
+  },
+  {
+    "title": "TechCrunch Mobility: Rivian\u2019s big autonomy bet is starting to pay off",
+    "normalized": "techcrunch mobility: rivian's big autonomy bet is starting to pay off",
+    "content_hash": "e0b22466a03e7ba91be979f8f6dad506"
+  },
+  {
+    "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
+    "normalized": "there's more to the ai viking slop that's circulating the internet",
+    "content_hash": "2cfb113f4f3189cba4a6d0527b8faea1"
+  },
+  {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "normalized": "researchers found that video games like tetris can hinder ai cyberattacks",
+    "content_hash": "977dbabe38f506161fbc9c16cfdbe5ea"
+  },
+  {
+    "title": "I Tried Google\u2019s Nano Banana 3\u2014and AI\u2019s Editing Era Is Officially Here",
+    "normalized": "i tried google's nano banana 3--and ai's editing era is officially here",
+    "content_hash": "befe301a46bc49706e7d230880605ebf"
+  },
+  {
+    "title": "Nintendo\u2019s Switch 2 Sports Resort bundle is $30 off for the holidays",
+    "normalized": "nintendo's switch 2 sports resort bundle is $30 off for the holidays",
+    "content_hash": "2ce4ac880c1b643dadd2f862482f2dc6"
+  },
+  {
+    "title": "Why I\u2019m returning the hottest cameras of the year",
+    "normalized": "why i'm returning the hottest cameras of the year",
+    "content_hash": "8667634d7994aee0fd182ff50ef3f75e"
+  },
+  {
+    "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+    "normalized": "dune vs. avengers is a fight for the soul of blockbuster movies",
+    "content_hash": "1ecbe1f282dea45ac261073b41f8cecb"
+  },
+  {
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "normalized": "ai agent cracks hdmi's hdcp 2.x encryption with keys from 303 monitors",
+    "content_hash": "e58b55bc3acf563c47a71a5c26319cb6"
+  },
+  {
+    "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+    "normalized": "bild ai (yc w25) is a founding product engineer",
+    "content_hash": "0145d23a30dbea8bab181b59891b6b92"
+  },
+  {
+    "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+    "normalized": "how llms are trained: a step-by-step guide from raw web text to reasoning models",
+    "content_hash": "cf05828053619b0a3ceb64277e91096d"
+  },
+  {
+    "title": "Over 230 flights cancelled: IndiGo operations hit by global Microsoft outage; refunds, rescheduling offered",
+    "normalized": "over 230 flights cancelled: indigo operations hit by global microsoft outage; refunds, rescheduling offered",
+    "content_hash": "29c56a6a465eb88c4635e9466fafd3d1"
+  },
+  {
+    "title": "'Big conspiracy': CM Himanta Sarma mulls CBI probe into mob attack on officials",
+    "normalized": "'big conspiracy': cm himanta sarma mulls cbi probe into mob attack on officials",
+    "content_hash": "34e4a3afc314af868a82332516aedd6f"
+  },
+  {
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "normalized": "in 2027, apple could launch smart glasses and so many iphones",
+    "content_hash": "a7d5d9f9e0b5368fd46caaff68087bae"
+  },
+  {
+    "title": "The best apps to make new friends right now",
+    "normalized": "the best apps to make new friends right now",
+    "content_hash": "fd8fc64f2d2e7640578eb8cbf64b4f09"
+  },
+  {
+    "title": "Brooklyn\u2019s Pioneer Works says it\u2019s \u2018deeply sorry\u2019 for hosting Palantir party",
+    "normalized": "brooklyn's pioneer works says it's 'deeply sorry' for hosting palantir party",
+    "content_hash": "49797fd0e9c1a61864eb80004e6f5360"
+  },
+  {
+    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "normalized": "done obsessing over spotify wrapped? meet the copycats",
+    "content_hash": "ad6e36f928a17ce92d0c662a9fc37aaf"
+  },
+  {
+    "title": "Can Rivian\u2019s adventurous spirit survive the robotaxi era?",
+    "normalized": "can rivian's adventurous spirit survive the robotaxi era?",
+    "content_hash": "79040811b510feec05c40d0d5c7180cf"
+  },
+  {
+    "title": "The best apps for tracking your reading and discovering new books",
+    "normalized": "the best apps for tracking your reading and discovering new books",
+    "content_hash": "d12dfc04417f8c47e02f4e7927d6a14f"
+  },
+  {
+    "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+    "normalized": "skylight buddy is a kid-friendly gadget that turns chores and routines into a game",
+    "content_hash": "108b08e2c9d2cf715c45ad47242b6137"
+  },
+  {
+    "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
+    "normalized": "zoox co-founder's newest project is a shape-shifting delivery robot",
+    "content_hash": "75b191543748165a3fcf2e66bd2be501"
+  },
+  {
+    "title": "Threads gets its own version of Instagram\u2019s \u2018Close Friends\u2019",
+    "normalized": "threads gets its own version of instagram's 'close friends'",
+    "content_hash": "8c673c23c9b0d1ce9f6e35646399cfe1"
+  },
+  {
+    "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
+    "normalized": "dyson gifting sale (2026): deals on cordless vacuums and hair tools",
+    "content_hash": "68640fb8ebfeb6a40ea4683f618f4bb4"
+  },
+  {
+    "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+    "normalized": "in the hot debate on the origins of life, scientists may have been asking the wrong question",
+    "content_hash": "8eba8cfb43e90716523a55660c267b69"
   }
 ]
