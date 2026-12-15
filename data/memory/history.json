@@ -1,30 +1,5 @@
 [
   {
-    "title": "Cullman",
-    "normalized": "cullman",
-    "content_hash": "7f54106a1adc1cb42a10a0b3806bf235"
-  },
-  {
-    "title": "US financial crimes bureau discloses \u2018cybersecurity incident\u2019",
-    "normalized": "us financial crimes bureau discloses 'cybersecurity incident'",
-    "content_hash": "e1235182fec3ad6b3afa38fa61e231f2"
-  },
-  {
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "normalized": "richpanel helps companies automate 50% of support in 30 days",
-    "content_hash": "1ee3333609d73ed9d4855730f2856daa"
-  },
-  {
-    "title": "Meet Facebook\u2019s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking",
-    "normalized": "meet facebook's your algorithm: how meta turns plain-language preferences into ranking",
-    "content_hash": "d344366c5894e80a17f8b60625e0c874"
-  },
-  {
-    "title": "OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime Allowing Agents to Defend Systems Without Downtime",
-    "normalized": "openai and cisco releases shirudo: an open-source linux runtime allowing agents to defend systems without downtime",
-    "content_hash": "737a865abe3e81494e14e9723857265d"
-  },
-  {
     "title": "1st privately built PSLV set for launch early next year: Isro chief",
     "normalized": "1st privately built pslv set for launch early next year: isro chief",
     "content_hash": "20b4981bfda75d9bff91959a2372cf18"
@@ -2498,5 +2473,30 @@
     "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
     "normalized": "in the hot debate on the origins of life, scientists may have been asking the wrong question",
     "content_hash": "8eba8cfb43e90716523a55660c267b69"
+  },
+  {
+    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "normalized": "kara raises $8.2m to cool ai chips with lab-grown diamonds",
+    "content_hash": "a28ec0884bd5530526f48e12b93f49f4"
+  },
+  {
+    "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+    "normalized": "a fresh wave of ai-led hacks hit dozens of us government websites",
+    "content_hash": "782def52b7bf846284fb67528b18a6d7"
+  },
+  {
+    "title": "The Jensen Huang Scandal Was Years in the Making\u2014and Couldn\u2019t Have Happened Without Trump",
+    "normalized": "the jensen huang scandal was years in the making--and couldn't have happened without trump",
+    "content_hash": "639a6f7aedfe872580344f08964bce07"
+  },
+  {
+    "title": "Tuning evaluation metrics to your agent's domain",
+    "normalized": "tuning evaluation metrics to your agent's domain",
+    "content_hash": "1ee6b4acf35f7112d2bbf190acfb8716"
+  },
+  {
+    "title": "Nvidia Suspends China Shipments of Four Export-Compliant AI Chips",
+    "normalized": "nvidia suspends china shipments of four export-compliant ai chips",
+    "content_hash": "fd1d75c74cc97af9b6cb13662cc5de17"
   }
 ]
