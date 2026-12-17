@@ -1,55 +1,5 @@
 [
   {
-    "title": "1st privately built PSLV set for launch early next year: Isro chief",
-    "normalized": "1st privately built pslv set for launch early next year: isro chief",
-    "content_hash": "20b4981bfda75d9bff91959a2372cf18"
-  },
-  {
-    "title": "Together AI Launches Preemptible GPU Compute at Half On-Demand Rates",
-    "normalized": "together ai launches preemptible gpu compute at half on-demand rates",
-    "content_hash": "76da16368136466576b64c89744b6bc8"
-  },
-  {
-    "title": "Judge Grants Bond to Former OpenAI Engineer in Recording Case",
-    "normalized": "judge grants bond to former openai engineer in recording case",
-    "content_hash": "ae787dcdb468bbea5cb7a04ffc82276e"
-  },
-  {
-    "title": "Five9 Closes Level AI Deal to Offer Standalone CX AI Tools",
-    "normalized": "five9 closes level ai deal to offer standalone cx ai tools",
-    "content_hash": "87da14d40d46381f51715ceaf4cead35"
-  },
-  {
-    "title": "OpenAI Reports GPT-6 Designs Proteins With Reasoning and Code",
-    "normalized": "openai reports gpt-6 designs proteins with reasoning and code",
-    "content_hash": "c30422c995ca34a311b560f05079adb4"
-  },
-  {
-    "title": "Ambarella Brings Liquid AI Models to Edge Chips for Physical AI",
-    "normalized": "ambarella brings liquid ai models to edge chips for physical ai",
-    "content_hash": "9b89c2879dd5810cc731283fc4598992"
-  },
-  {
-    "title": "Google Requires Workspace AI Agents to Use Managed Interfaces",
-    "normalized": "google requires workspace ai agents to use managed interfaces",
-    "content_hash": "84eb5244beed3948f60ba456a7175570"
-  },
-  {
-    "title": "Rahul Pangam, Co-Founder & CEO of RapidCanvas \u2013 Interview Series",
-    "normalized": "rahul pangam, co-founder & ceo of rapidcanvas - interview series",
-    "content_hash": "afbeb1fa238586d5fe2f6a71ed01a0ad"
-  },
-  {
-    "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-    "normalized": "jensen huang still thinks a succession plan creates unnecessary hierarchy",
-    "content_hash": "e56c06f45ad31b957a4680646d9cac64"
-  },
-  {
-    "title": "Dozens of oil and shipping tankers hacked in recent weeks, per report",
-    "normalized": "dozens of oil and shipping tankers hacked in recent weeks, per report",
-    "content_hash": "0d1860bfb9ac824c14aaa3f4fa81c6fa"
-  },
-  {
     "title": "Anthropic\u2019s Dario Amodei calls accusations of surrendering human control to AI \u2018absurd\u2019",
     "normalized": "anthropic's dario amodei calls accusations of surrendering human control to ai 'absurd'",
     "content_hash": "e478ef495a33d555d3837f19df93b5d1"
@@ -2498,5 +2448,55 @@
     "title": "Nvidia Suspends China Shipments of Four Export-Compliant AI Chips",
     "normalized": "nvidia suspends china shipments of four export-compliant ai chips",
     "content_hash": "fd1d75c74cc97af9b6cb13662cc5de17"
+  },
+  {
+    "title": "Moonshots, money, and the minds behind Silicon Valley\u2019s biggest bets: StrictlyVC at Google X",
+    "normalized": "moonshots, money, and the minds behind silicon valley's biggest bets: strictlyvc at google x",
+    "content_hash": "f2048d599198917e4a2a51c1f2446c47"
+  },
+  {
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "normalized": "google will let schools switch off ai in search after $1b ftc settlement",
+    "content_hash": "9a58434e70fc1135082d0624dd9e81b2"
+  },
+  {
+    "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+    "normalized": "fervo energy gets $4.8b doe loan to expand its geothermal power plant for google",
+    "content_hash": "6cc8dd87ba3b2c89597203358a19938f"
+  },
+  {
+    "title": "\u2018I Didn\u2019t Betray Anyone\u2019: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+    "normalized": "'i didn't betray anyone': mira murati on building an openai competitor and her hollywood portrayal",
+    "content_hash": "cc3d904309bcac388bc2e1fce086d149"
+  },
+  {
+    "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+    "normalized": "the latest lawsuit against ai companies claims frontier models can cause 'ultrahazardous activity'",
+    "content_hash": "0e117fc3a1916bbf4033036c6a21a300"
+  },
+  {
+    "title": "Nemotron 3.5 Decision",
+    "normalized": "nemotron 3.5 decision",
+    "content_hash": "1824bccb67fb082b37a7ce8508abef5a"
+  },
+  {
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "normalized": "google scraps plan to force schools to allow ai summaries to use search",
+    "content_hash": "f94e130c166d8b183e554e49b61ef265"
+  },
+  {
+    "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+    "normalized": "an evidence-constrained multi-agent framework driven by llm for auditable mechanical design with closed-loop design-analysis verification",
+    "content_hash": "d8a403395dfd676395183678af9563f1"
+  },
+  {
+    "title": "Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization",
+    "normalized": "bundle within, hand off across: decision ownership for llm kernel optimization",
+    "content_hash": "f688070758b8cb9ea1b276f8bf4d1870"
+  },
+  {
+    "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+    "normalized": "nvidia releases nemotron 3.5 decision, an open 8b model for ai agents",
+    "content_hash": "edca3df200a9cd1408bf742977df3fae"
   }
 ]
