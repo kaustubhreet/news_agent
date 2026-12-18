@@ -1,105 +1,5 @@
 [
   {
-    "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-    "normalized": "openai cuts gpt-6.2 usage: astra hits limits 40% faster, sol 25% faster",
-    "content_hash": "b845b95c82d3b966ffa3f5fe7cb13944"
-  },
-  {
-    "title": "FCC approves SpaceX plan to put AI data centers in space",
-    "normalized": "fcc approves spacex plan to put ai data centers in space",
-    "content_hash": "f236f153bcc7495a33e491b0a074a4f5"
-  },
-  {
-    "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
-    "normalized": "1password said hackers broke into its internal systems, but customer passwords are safe",
-    "content_hash": "6efd5eb5db6ad8f2412afac8c2f1cd69"
-  },
-  {
-    "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-    "normalized": "want to buy your kid an ai toy this christmas? not in new york",
-    "content_hash": "d001103d3e5e981eef3467dab5f1ed1e"
-  },
-  {
-    "title": "Character.AI\u2019s plan to auction off users\u2019 private chats challenged by state AGs",
-    "normalized": "character.ai's plan to auction off users' private chats challenged by state ags",
-    "content_hash": "675fc998a36d7bdc536fa5df0f910f7f"
-  },
-  {
-    "title": "Todoist confirms 6% of customers\u2019 details were stolen in data breach",
-    "normalized": "todoist confirms 6% of customers' details were stolen in data breach",
-    "content_hash": "a5eb34f208028caf37d359b1f2bda0f9"
-  },
-  {
-    "title": "Flipkart CEO Kalyan Krishnamurthy to step down next week amid IPO uncertainty",
-    "normalized": "flipkart ceo kalyan krishnamurthy to step down next week amid ipo uncertainty",
-    "content_hash": "bcec9a321b690fd9f24751ae4ab6bd0b"
-  },
-  {
-    "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-    "normalized": "ex-openai employee accused of bugging company offices granted $1 million bail",
-    "content_hash": "01b339f7c33afef9dc6042ca9c3ac299"
-  },
-  {
-    "title": "Amazon loses its latest attempt to get out of handling more recall notices",
-    "normalized": "amazon loses its latest attempt to get out of handling more recall notices",
-    "content_hash": "2b9055cdaa657794d16beb0316c32df3"
-  },
-  {
-    "title": "The Verge\u2019s 2026 holiday gift guide for travelers",
-    "normalized": "the verge's 2026 holiday gift guide for travelers",
-    "content_hash": "5dfc37fa5504ceb72f90f3dc5f0081f4"
-  },
-  {
-    "title": "GTA VI developers vote against unionization",
-    "normalized": "gta vi developers vote against unionization",
-    "content_hash": "bce1b18cd1b2db9dee9d3ef5ec1f2825"
-  },
-  {
-    "title": "Measuring and mitigating agent sandbox escape with Siren",
-    "normalized": "measuring and mitigating agent sandbox escape with siren",
-    "content_hash": "30b811a2f325f8518b0787e38df93fa4"
-  },
-  {
-    "title": "QDA: Closed-Loop LLM Quantization Design with Agents",
-    "normalized": "qda: closed-loop llm quantization design with agents",
-    "content_hash": "67922d4d9ec1c372ee0f947789ab87d6"
-  },
-  {
-    "title": "Agent Harness",
-    "normalized": "agent harness",
-    "content_hash": "73cd35972fdaa1cb346c2ad50bf06193"
-  },
-  {
-    "title": "Saudi national charged in OpenAI bugging to be released on $1M bond",
-    "normalized": "saudi national charged in openai bugging to be released on $1m bond",
-    "content_hash": "c6d08cd145a966896ee858cb7296ed13"
-  },
-  {
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "normalized": "nvidia hits pause on chip shipments to southeast asia",
-    "content_hash": "6f83aba2135054e2e096c5782e8f14a1"
-  },
-  {
-    "title": "The best Black Friday deals on AirPods, MacBooks, and other Apple gear",
-    "normalized": "the best black friday deals on airpods, macbooks, and other apple gear",
-    "content_hash": "e4d32829d32b6fa8a52b77fa5d8260e1"
-  },
-  {
-    "title": "Apple\u2019s AirPods Pro 3 are a whopping $100 off for Black Friday",
-    "normalized": "apple's airpods pro 3 are a whopping $100 off for black friday",
-    "content_hash": "a1836032e765a8395514d478565b6d01"
-  },
-  {
-    "title": "Is Alice Huang a spy or not?",
-    "normalized": "is alice huang a spy or not?",
-    "content_hash": "75f9d10449da84f3694dce7f897c7e07"
-  },
-  {
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "normalized": "openai says heavy chatgpt users may hit limits sooner as it merges chat and work",
-    "content_hash": "3e2d31a2718712a914c1540ddc694c86"
-  },
-  {
     "title": "Best Black Friday AirPods Deals I\u2019ve Found (2026)",
     "normalized": "best black friday airpods deals i've found (2026)",
     "content_hash": "5a3109973144bd2891186881ac983810"
@@ -2498,5 +2398,105 @@
     "title": "Argentina and the US Sign a \u2018Technology Prosperity Deal\u2019 Focused on AI, Critical Minerals, and Space",
     "normalized": "argentina and the us sign a 'technology prosperity deal' focused on ai, critical minerals, and space",
     "content_hash": "9b4bd9f42e7a961ff97cc65c7e34acc6"
+  },
+  {
+    "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+    "normalized": "nvidia's board told to testify publicly about chip smuggling next year",
+    "content_hash": "9e9ecc3cb0170a90eac9d6492e1ec55c"
+  },
+  {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "normalized": "openai adds live video chat to chatgpt",
+    "content_hash": "c20642ba09fd53dcf235e759aad54813"
+  },
+  {
+    "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
+    "normalized": "india's deep tech ambitions collide with its vcs' risk appetite",
+    "content_hash": "21e5c502e9132e3edfe33ee8a9a93a91"
+  },
+  {
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "normalized": "lutnick stands by embattled nvidia ceo jensen huang",
+    "content_hash": "a613ba4f96aebed48e4c034450781c15"
+  },
+  {
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "normalized": "a kill switch for ai chips is a security nightmare",
+    "content_hash": "1f3c3a3bd974c19fa9a4795d065290ad"
+  },
+  {
+    "title": "AI Insiders Want to Audit Frontier Labs Using\u2014You Guessed It\u2014More AI",
+    "normalized": "ai insiders want to audit frontier labs using--you guessed it--more ai",
+    "content_hash": "b29bc4bbc93dd572b09b54f7cb006dc8"
+  },
+  {
+    "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+    "normalized": "anthropic wants scientists to test claude's thousands of biology 'discoveries'",
+    "content_hash": "aa9d025c1a8ed61f89187632e8bf1fd5"
+  },
+  {
+    "title": "acumen: optimizing package-specific agentic skills",
+    "normalized": "acumen: optimizing package-specific agentic skills",
+    "content_hash": "17d218acc6c060e07cfab0a2018ebfb9"
+  },
+  {
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "normalized": "mercor acknowledges customers paused projects after security incident",
+    "content_hash": "2a68c7838b5ec59a50f8e900a2af31ff"
+  },
+  {
+    "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+    "normalized": "mistral takes aim at china's open ai dominance with two new models",
+    "content_hash": "baf663c5e47afc450934673228619460"
+  },
+  {
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "normalized": "lovable now lets you vibe-code native ios and android apps",
+    "content_hash": "fa052a53a4548a51778cd37d8af2c3f5"
+  },
+  {
+    "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+    "normalized": "chatgpt on the apple watch gives you access to openai's dots personal agents",
+    "content_hash": "5bdcef8c575609a680e20d9677043262"
+  },
+  {
+    "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
+    "normalized": "police found $200 million worth of nvidia chips in stolen tractor-trailers",
+    "content_hash": "6be3eadf50b713210d601a02bde134ef"
+  },
+  {
+    "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+    "normalized": "leaked specs reveal a better processor and battery life for the google pixel 11a",
+    "content_hash": "b23d7827a6391667721045a9e0ab2794"
+  },
+  {
+    "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
+    "normalized": "mdobench: a coding benchmark for multidisciplinary design optimization",
+    "content_hash": "c06f3cc39ec8c005704302311aab24aa"
+  },
+  {
+    "title": "Huawei\u2019s Planned AI Chip Expansion Faces Memory Supply Constraints",
+    "normalized": "huawei's planned ai chip expansion faces memory supply constraints",
+    "content_hash": "8e3ff72b1d1f5acba63b10f6bddcc205"
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "normalized": "thinking machines launches its real-time ai model in limited preview",
+    "content_hash": "3c9921ab6ababb6df34a1b6ea918734f"
+  },
+  {
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "normalized": "grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "content_hash": "aa118c4aa2e0d836fc600fa711635be5"
+  },
+  {
+    "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
+    "normalized": "lutnick says he will require tech to 'brick' chips and gpus smuggled into china",
+    "content_hash": "4419754b0e9f3fe71c9fc47900c0a078"
+  },
+  {
+    "title": "Google Finance lands on iPhone with a dedicated iOS app",
+    "normalized": "google finance lands on iphone with a dedicated ios app",
+    "content_hash": "56dfa5881bad50c4ec314b14c5cba8e8"
   }
 ]
