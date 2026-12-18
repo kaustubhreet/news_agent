@@ -1,30 +1,5 @@
 [
   {
-    "title": "Anthropic\u2019s Dario Amodei calls accusations of surrendering human control to AI \u2018absurd\u2019",
-    "normalized": "anthropic's dario amodei calls accusations of surrendering human control to ai 'absurd'",
-    "content_hash": "e478ef495a33d555d3837f19df93b5d1"
-  },
-  {
-    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-    "normalized": "amazon and meta reportedly in talks to lift blockade on ai agent muse",
-    "content_hash": "18f8c2cc5f03120d083172cf287d60ba"
-  },
-  {
-    "title": "Not Just Nvidia: Inside Team Trump\u2019s Takeover of Intel",
-    "normalized": "not just nvidia: inside team trump's takeover of intel",
-    "content_hash": "5c1666c7488c1e46dd8b5ad326e5b02e"
-  },
-  {
-    "title": "Now Google\u2019s Familiar Faces AI feature works on Walmart\u2019s $35 smart home camera too",
-    "normalized": "now google's familiar faces ai feature works on walmart's $35 smart home camera too",
-    "content_hash": "7b05d68f5ceca239b48054a93d581ef4"
-  },
-  {
-    "title": "Google\u2019s patent for custom AI video feeds paints a bleak picture of entertainment\u2019s future",
-    "normalized": "google's patent for custom ai video feeds paints a bleak picture of entertainment's future",
-    "content_hash": "d37f04502aa82241463b7399d537b5c2"
-  },
-  {
     "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
     "normalized": "openai cuts gpt-6.2 usage: astra hits limits 40% faster, sol 25% faster",
     "content_hash": "b845b95c82d3b966ffa3f5fe7cb13944"
@@ -2498,5 +2473,30 @@
     "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
     "normalized": "nvidia releases nemotron 3.5 decision, an open 8b model for ai agents",
     "content_hash": "edca3df200a9cd1408bf742977df3fae"
+  },
+  {
+    "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+    "normalized": "marathon fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+    "content_hash": "630a22242bf7dcd4414330e069d11453"
+  },
+  {
+    "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone\u2019s Fault but His Own",
+    "normalized": "howard lutnick tells senators the nvidia scandal is everyone's fault but his own",
+    "content_hash": "77e18a500daa4dab74bdc8a1a535bfbf"
+  },
+  {
+    "title": "Anthropic Wants to Solve Biology. It Needs Scientists\u2019 Help",
+    "normalized": "anthropic wants to solve biology. it needs scientists' help",
+    "content_hash": "4f42cd372734b13e5b83341f07f9bf9d"
+  },
+  {
+    "title": "My AI Agents Are Starting to Anticipate My Needs, and I\u2019m Scared",
+    "normalized": "my ai agents are starting to anticipate my needs, and i'm scared",
+    "content_hash": "370ba4b3c6279b4be9390db550cd79d7"
+  },
+  {
+    "title": "Argentina and the US Sign a \u2018Technology Prosperity Deal\u2019 Focused on AI, Critical Minerals, and Space",
+    "normalized": "argentina and the us sign a 'technology prosperity deal' focused on ai, critical minerals, and space",
+    "content_hash": "9b4bd9f42e7a961ff97cc65c7e34acc6"
   }
 ]

@@ -1,1 +1,27 @@
-{}
+{
+  "fusion": 4,
+  "needs": 3,
+  "marathon": 2,
+  "wants": 2,
+  "power": 2,
+  "plant": 2,
+  "cancer": 2,
+  "howard": 2,
+  "lutnick": 2,
+  "senators": 2,
+  "nvidia": 2,
+  "scandal": 2,
+  "anthropic": 2,
+  "scientists": 2,
+  "research": 2,
+  "over": 2,
+  "agents": 2,
+  "argentina": 2,
+  "technology": 2,
+  "prosperity": 2,
+  "deal": 2,
+  "critical": 2,
+  "minerals": 2,
+  "space": 2,
+  "build": 1
+}
