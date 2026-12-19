@@ -1,30 +1,5 @@
 [
   {
-    "title": "Best Black Friday AirPods Deals I\u2019ve Found (2026)",
-    "normalized": "best black friday airpods deals i've found (2026)",
-    "content_hash": "5a3109973144bd2891186881ac983810"
-  },
-  {
-    "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
-    "normalized": "apple black friday deals (2026): airpods, ipads, macbooks, and more",
-    "content_hash": "f3129d694a2ec8ecc6df6feace18ab9d"
-  },
-  {
-    "title": "The 24 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
-    "normalized": "the 24 very best amazon black friday deals (2026): up to 60% off",
-    "content_hash": "ba8ab67963e9eb3a6ed4d53a4ccd3f16"
-  },
-  {
-    "title": "Best Black Friday Google Pixel Deals (2026): Up to $400 Off",
-    "normalized": "best black friday google pixel deals (2026): up to $400 off",
-    "content_hash": "2ba30afd2a646530ae8e992e19f30ef5"
-  },
-  {
-    "title": "The best Black Friday deals on smart home gear",
-    "normalized": "the best black friday deals on smart home gear",
-    "content_hash": "92f8cb594ac1ac76fce86af4ebb91b95"
-  },
-  {
     "title": "The absolute best Black Friday deals we\u2019ve found (so far)",
     "normalized": "the absolute best black friday deals we've found (so far)",
     "content_hash": "275ee03115c2dbe4c10dc07017b59865"
@@ -2498,5 +2473,30 @@
     "title": "Google Finance lands on iPhone with a dedicated iOS app",
     "normalized": "google finance lands on iphone with a dedicated ios app",
     "content_hash": "56dfa5881bad50c4ec314b14c5cba8e8"
+  },
+  {
+    "title": "ChatGPT\u2019s Skydive voice control is now on Windows",
+    "normalized": "chatgpt's skydive voice control is now on windows",
+    "content_hash": "cd9018a3cc9b1e1504468e952a300fc3"
+  },
+  {
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "normalized": "eff calls on google to let everyone turn off ai in search, launches an ai-removing extension",
+    "content_hash": "4cb481cca7f6a6d62f3f08620b6bc41a"
+  },
+  {
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "normalized": "anthropic wants to pace ai development. wall street is betting on acceleration.",
+    "content_hash": "7caa4d987a4649c6723661b092b74725"
+  },
+  {
+    "title": "Mistral takes aim at China\u2019s open AI dominance with 2 new models",
+    "normalized": "mistral takes aim at china's open ai dominance with 2 new models",
+    "content_hash": "cc6a3bc685d03b86ce80e59b3098530f"
+  },
+  {
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "normalized": "ftc and doj say that reverse acquihires need to go through antitrust review",
+    "content_hash": "c303a6aaf18572dd3de0987eba3812ac"
   }
 ]
