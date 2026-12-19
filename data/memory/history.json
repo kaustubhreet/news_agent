@@ -1,30 +1,5 @@
 [
   {
-    "title": "The absolute best Black Friday deals we\u2019ve found (so far)",
-    "normalized": "the absolute best black friday deals we've found (so far)",
-    "content_hash": "275ee03115c2dbe4c10dc07017b59865"
-  },
-  {
-    "title": "Here are the best Black Friday deals you can grab for $30 or less",
-    "normalized": "here are the best black friday deals you can grab for $30 or less",
-    "content_hash": "588f05f8a9d66a57ef37ffb9761100b0"
-  },
-  {
-    "title": "Buying a laptop right now is rough, but these Black Friday deals help",
-    "normalized": "buying a laptop right now is rough, but these black friday deals help",
-    "content_hash": "c0072b21987ecd6d99b06906aa3a0886"
-  },
-  {
-    "title": "Grand Theft Auto VI proves why efficiency isn\u2019t a virtue",
-    "normalized": "grand theft auto vi proves why efficiency isn't a virtue",
-    "content_hash": "e2b03b877ac34707b01584b493acfc00"
-  },
-  {
-    "title": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
-    "normalized": "s&p considers nvidia credit downgrade over governance and 'key man' risks",
-    "content_hash": "c41769558ec7b05ba23d624c961e3743"
-  },
-  {
     "title": "Jensen Huang broke Nvidia\u2019s code of conduct, and his employees may not forget it",
     "normalized": "jensen huang broke nvidia's code of conduct, and his employees may not forget it",
     "content_hash": "1ca30c80c64e2dcd905083f584cdcf80"
@@ -2498,5 +2473,30 @@
     "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
     "normalized": "ftc and doj say that reverse acquihires need to go through antitrust review",
     "content_hash": "c303a6aaf18572dd3de0987eba3812ac"
+  },
+  {
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "normalized": "google agrees to record $1 billion ftc settlement over gemini's child privacy violations",
+    "content_hash": "d7dc4f622e08b4bd67a0d02621960207"
+  },
+  {
+    "title": "Perplexity for Engineering",
+    "normalized": "perplexity for engineering",
+    "content_hash": "d52ae41c903c894857011363aa384f65"
+  },
+  {
+    "title": "Of course AI can\u2019t make GTA VI",
+    "normalized": "of course ai can't make gta vi",
+    "content_hash": "2399f0058661d60c573bf3cbb0f3dca4"
+  },
+  {
+    "title": "Our favorite Installer things of 2026",
+    "normalized": "our favorite installer things of 2026",
+    "content_hash": "3a9b78e59caeadade2fc6441e106678e"
+  },
+  {
+    "title": "Linux app support fixes one of the Googlebooks\u2019 biggest problems",
+    "normalized": "linux app support fixes one of the googlebooks' biggest problems",
+    "content_hash": "62b8a70b4fd549463667edf8a8525f68"
   }
 ]
