@@ -1,1 +1,27 @@
-{}
+{
+  "agents": 4,
+  "mistral": 4,
+  "research": 3,
+  "agent": 3,
+  "openai": 3,
+  "finetuning": 3,
+  "safety": 2,
+  "competitors": 2,
+  "industry": 2,
+  "openais": 2,
+  "could": 2,
+  "complex": 2,
+  "like": 2,
+  "claims": 2,
+  "have": 2,
+  "solved": 2,
+  "prestigious": 2,
+  "millennium": 2,
+  "prize": 2,
+  "problem": 2,
+  "mathematics": 2,
+  "that": 2,
+  "year": 2,
+  "backlash": 2,
+  "autonomous": 2
+}
