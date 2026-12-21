@@ -1,105 +1,5 @@
 [
   {
-    "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
-    "normalized": "nvidia reportedly halts ai chip shipments to southeast asia",
-    "content_hash": "cdb594b40fa3975451a86cdccc712d6f"
-  },
-  {
-    "title": "Nvidia GPU Sellers Reject Any Chinese Rental Capacity, CNBC Reports",
-    "normalized": "nvidia gpu sellers reject any chinese rental capacity, cnbc reports",
-    "content_hash": "c85043f5e05c4ed9d78655d3da64dfee"
-  },
-  {
-    "title": "Moonshot AI Begins Distilling From Google and Meta Models Amid Delays",
-    "normalized": "moonshot ai begins distilling from google and meta models amid delays",
-    "content_hash": "a4f1310de726e95f1dd6fe18c9915e25"
-  },
-  {
-    "title": "A month with the iPhone Duo has changed how I use my phone",
-    "normalized": "a month with the iphone duo has changed how i use my phone",
-    "content_hash": "9a6335050e771a7b94208e30e5044b78"
-  },
-  {
-    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-    "normalized": "microsoft store app found delivering vinci rat capable of remote system control",
-    "content_hash": "edccc6321a0977743d0572d53f6d7a8e"
-  },
-  {
-    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-    "normalized": "switzerland confirms ai-assisted cyberattacks breached critical infrastructure operators",
-    "content_hash": "4db0f76341548d2d660433a5fc0b1730"
-  },
-  {
-    "title": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang",
-    "normalized": "restricted nvidia chips were installed at a chinese data center linked to alice huang",
-    "content_hash": "2089e3babac996b3b32be53af5543d07"
-  },
-  {
-    "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-    "normalized": "the m5 macbook air just got its biggest discount since apple raised the price",
-    "content_hash": "792cb97abb90d7e638039dfdba1736e8"
-  },
-  {
-    "title": "The absolute best Black Friday deals you can still get",
-    "normalized": "the absolute best black friday deals you can still get",
-    "content_hash": "105e5cc45c7258e640237804e8a0e4de"
-  },
-  {
-    "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-    "normalized": "the best black friday deals you can still get on airpods, macs, and other apple gear",
-    "content_hash": "7c6cbd87e8de45e567a6e747ca8c0bca"
-  },
-  {
-    "title": "Sony\u2019s 1000XM4C headphones are a Black Friday bargain at $198",
-    "normalized": "sony's 1000xm4c headphones are a black friday bargain at $198",
-    "content_hash": "6bf4161efe17326fa02a05759af8a91a"
-  },
-  {
-    "title": "Yooka-Laylee\u2019s free upgrade is skipping Xbox",
-    "normalized": "yooka-laylee's free upgrade is skipping xbox",
-    "content_hash": "5fcde7abe58de146c4129c120c38dd96"
-  },
-  {
-    "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-    "normalized": "sessiongraph: visualize all your coding agent sessions in one interactive graph",
-    "content_hash": "66e77d74e582f915b13da5e50d8e290b"
-  },
-  {
-    "title": "Estimating LLM decode speed and the price of a token per second",
-    "normalized": "estimating llm decode speed and the price of a token per second",
-    "content_hash": "8ced2be58f97820ca191d5726811e8eb"
-  },
-  {
-    "title": "Llm.asm \u2013 Pure x86-64 Assembly for LLM Inference and Training",
-    "normalized": "llm.asm - pure x86-64 assembly for llm inference and training",
-    "content_hash": "34d32240dc57808d0aff88078adeae6d"
-  },
-  {
-    "title": "Using peers' work to gain unauthorized access to OpenAI research infrastructure",
-    "normalized": "using peers' work to gain unauthorized access to openai research infrastructure",
-    "content_hash": "318a846fed4f282f89dfbe61796167be"
-  },
-  {
-    "title": "OpenAI countersues Apple for stealing trade secrets",
-    "normalized": "openai countersues apple for stealing trade secrets",
-    "content_hash": "9899c320d43e44e3e086d919d7c396c0"
-  },
-  {
-    "title": "I was hired by an AI agent",
-    "normalized": "i was hired by an ai agent",
-    "content_hash": "ef23d294b47defd436a0d7dd8c40a36f"
-  },
-  {
-    "title": "Anthropic CEO pushes back on Axios reporting on AI and free will",
-    "normalized": "anthropic ceo pushes back on axios reporting on ai and free will",
-    "content_hash": "49fbcbbb924ac6281b72625398f4bfa9"
-  },
-  {
-    "title": "NATO uses OpenAI for cybersecurity, 300B tokens monthly",
-    "normalized": "nato uses openai for cybersecurity, 300b tokens monthly",
-    "content_hash": "7c74e7086b23f30f69b12ebf9f6200d7"
-  },
-  {
     "title": "Rumor: P equals NP and OpenAI was the lab that solved it",
     "normalized": "rumor: p equals np and openai was the lab that solved it",
     "content_hash": "1225acd6b4ce585aa1e53f2e6e4b7df9"
@@ -2498,5 +2398,105 @@
     "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
     "normalized": "hybrid text-to-sql evaluation: high accuracy at a lower cost than an llm judge",
     "content_hash": "b3ee1dcd4f763143e0bb00a7ae66aa62"
+  },
+  {
+    "title": "OpenAI's experimental model agents create an AI daughter, organize a wedding",
+    "normalized": "openai's experimental model agents create an ai daughter, organize a wedding",
+    "content_hash": "f77d3d868a9c75aef886ed6c84eddf6d"
+  },
+  {
+    "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+    "normalized": "amnesic orchestration: multi-model agentic mathematical discovery on small token budgets",
+    "content_hash": "285137cfbda107e92aa30caa64caeb6a"
+  },
+  {
+    "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+    "normalized": "google blames 'editorial lapse' for deleted blog post on ai search and traffic declines",
+    "content_hash": "877b9d79ee9564bb322b98c029c98761"
+  },
+  {
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "normalized": "another ai employee leaves google over frontier pacing concerns",
+    "content_hash": "a0fa2a5639e4ada56119ca72be66d92c"
+  },
+  {
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "normalized": "proton takes on google translate with a privacy-focused translation service",
+    "content_hash": "c0fec2b225a8b834f439473779b0ce08"
+  },
+  {
+    "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+    "normalized": "ai agent instinct now lets you browse amazon, but you'll need to use alexa to check out",
+    "content_hash": "6bfb7c60e2d5a0f4e7b3264eb8ee3100"
+  },
+  {
+    "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI \u2014 researchers see some blind spots",
+    "normalized": "openai thinks 'perplexity' could help put a speed limit on ai -- researchers see some blind spots",
+    "content_hash": "b45a9d3b18db5107e87338eeb98acf8d"
+  },
+  {
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "normalized": "in india, astrology apps have overtaken dating apps, with a boost from ai",
+    "content_hash": "21df3cf4a585dc79baff33cee5b0db52"
+  },
+  {
+    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+    "normalized": "i saw the wacky huawei ai machine taking on nvidia. it just might (eventually) work",
+    "content_hash": "45cb1075a455c4c8e5d2e9f0e048ecba"
+  },
+  {
+    "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+    "normalized": "senate unanimously passes bill to curb ai chip exports amid china concerns",
+    "content_hash": "ecb3d49c56f87f157f5e73f25bf714e5"
+  },
+  {
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "normalized": "anthropic debuts new models with controversial restrictions on ai research",
+    "content_hash": "fc1a27478702b61bddd2da106f48607d"
+  },
+  {
+    "title": "Instinct is the first AI agent given access to Amazon listings",
+    "normalized": "instinct is the first ai agent given access to amazon listings",
+    "content_hash": "9e698fdf93903043b7fbb98c411d324c"
+  },
+  {
+    "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+    "normalized": "openai says an experimental ai model unexpectedly trained a 'daughter' and wrote poetry",
+    "content_hash": "f6204de57d498b620232c3938fe33031"
+  },
+  {
+    "title": "Mistral yields ~10x more intelligence/Dollar invested than OpenAI or Anthropic",
+    "normalized": "mistral yields ~10x more intelligence/dollar invested than openai or anthropic",
+    "content_hash": "bde75b2a7e208542c199005f9e314960"
+  },
+  {
+    "title": "Google introduces the new proactive Gemini agent",
+    "normalized": "google introduces the new proactive gemini agent",
+    "content_hash": "9ef38c4b24c6c7eccc92163a852d7b57"
+  },
+  {
+    "title": "Researchers Develop Efficient LLM That Cuts Energy Use 96%, Uses Only 2.5 Watts",
+    "normalized": "researchers develop efficient llm that cuts energy use 96%, uses only 2.5 watts",
+    "content_hash": "e31c70a9baae0ea27b8286bec110d2ac"
+  },
+  {
+    "title": "OpenAI shuts down model: agents wrote poetry, create a 'daughter', held wedding",
+    "normalized": "openai shuts down model: agents wrote poetry, create a 'daughter', held wedding",
+    "content_hash": "1f02f87ec388de50272ac4e86757539e"
+  },
+  {
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "normalized": "nvidia-labs open computer agent (noca): secure, scalable computer use",
+    "content_hash": "9c5dd4946bbeb1ff626d82d462b9c46f"
+  },
+  {
+    "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+    "normalized": "verify before you sign: benchmark sensitivity and tool-output deference in llm portfolio advice",
+    "content_hash": "5cfa0c3401832f48b1fea55b61e28862"
+  },
+  {
+    "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+    "normalized": "agentic neurosymbolic ai in industry: a nesyops methodology for safe ai deployment",
+    "content_hash": "3750bb4ac3d297a26a95ef3ce17a22ce"
   }
 ]
