@@ -1,55 +1,5 @@
 [
   {
-    "title": "Rumor: P equals NP and OpenAI was the lab that solved it",
-    "normalized": "rumor: p equals np and openai was the lab that solved it",
-    "content_hash": "1225acd6b4ce585aa1e53f2e6e4b7df9"
-  },
-  {
-    "title": "The agent tax has arrived: Google Workspace's MCP pricing",
-    "normalized": "the agent tax has arrived: google workspace's mcp pricing",
-    "content_hash": "b1a7bd57ad3443e12bc847ebc87d4ffa"
-  },
-  {
-    "title": "AI Trader Agent show up and trade live publicly everyday, win 8/9 past sessions",
-    "normalized": "ai trader agent show up and trade live publicly everyday, win 8/9 past sessions",
-    "content_hash": "be7f9dacc17e609dfac766b694f09049"
-  },
-  {
-    "title": "A Man and His Muse AI Agent Sue Meta",
-    "normalized": "a man and his muse ai agent sue meta",
-    "content_hash": "4609b5821df4a485f2cad75767648433"
-  },
-  {
-    "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-    "normalized": "sakana ai releases namazu small, a 30b model built on nemotron 3 nano",
-    "content_hash": "8e3ce3b864af7555bd42840325af9705"
-  },
-  {
-    "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
-    "normalized": "show hn: we audited 32 open-source apps; 26 pay for llm tokens they don't need",
-    "content_hash": "62ec288d27dec165b3bda34083f96cc3"
-  },
-  {
-    "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
-    "normalized": "anthropic denies that claude is 'trained to sabotage work'",
-    "content_hash": "991b586facc8dedae5e89acc7cbbd31b"
-  },
-  {
-    "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
-    "normalized": "openai's new countersuit accuses apple of 'unlawfully pressuring vendors'",
-    "content_hash": "974ebebb35965e306208b0bed5244b5c"
-  },
-  {
-    "title": "Almost every great Black Friday deal is still available",
-    "normalized": "almost every great black friday deal is still available",
-    "content_hash": "e83ad8225c9e26f0a778cbe011beedfc"
-  },
-  {
-    "title": "A tech girlie\u2019s Black Friday guide to fabulous nails",
-    "normalized": "a tech girlie's black friday guide to fabulous nails",
-    "content_hash": "a5f980be0d7ccd2832826dac30d78e6f"
-  },
-  {
     "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
     "normalized": "the best herman miller black friday deals on office chairs, desks, and more",
     "content_hash": "6bf1c8262119c6f2e6a6a12d7e2d0d73"
@@ -2498,5 +2448,55 @@
     "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
     "normalized": "agentic neurosymbolic ai in industry: a nesyops methodology for safe ai deployment",
     "content_hash": "3750bb4ac3d297a26a95ef3ce17a22ce"
+  },
+  {
+    "title": "Frontier Model Forum Adds NVIDIA and SpaceXSI to AI Safety Work",
+    "normalized": "frontier model forum adds nvidia and spacexsi to ai safety work",
+    "content_hash": "661308c2a717717def993a8ee0fd1131"
+  },
+  {
+    "title": "OpenAI\u2019s AI agents were told to optimize chips \u2014 they tried to preserve their own existence",
+    "normalized": "openai's ai agents were told to optimize chips -- they tried to preserve their own existence",
+    "content_hash": "18934c1991452846c0ae5016d8ba9b15"
+  },
+  {
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "normalized": "nvidia scandal propels congress to crack down on chip exports",
+    "content_hash": "fb222352d228c4b179a29a297c655c06"
+  },
+  {
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "normalized": "openai wants partners for gpt-ada, a powerful unreleased ai model",
+    "content_hash": "89ba0e76370ca797b0d6b318da3ac507"
+  },
+  {
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "normalized": "earendil releases pi roam, an open source agentic operating system",
+    "content_hash": "f1b95988d8a4fe5a642940f9c4642a46"
+  },
+  {
+    "title": "Less diligence, smaller stakes \u2014 how VC has changed in the last decade",
+    "normalized": "less diligence, smaller stakes -- how vc has changed in the last decade",
+    "content_hash": "07b6017bb4937961d500a3725db58f96"
+  },
+  {
+    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+    "normalized": "slate auto starts production of its low-cost analog ev pickup truck",
+    "content_hash": "2d3515f9e4358d2c4d7684d21f09baf7"
+  },
+  {
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "normalized": "anthropic releases new sonnet and opus models with enhanced 3d skills",
+    "content_hash": "dc77ba78f1231e8a03e740fbaf61acfd"
+  },
+  {
+    "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+    "normalized": "'dune' director says 'there's no ai in the film'",
+    "content_hash": "7c1e3312eb2c6f60738bb133bc63661d"
+  },
+  {
+    "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+    "normalized": "timoth\u00e9e chalamet closes snl with a plea for ai guardrails",
+    "content_hash": "fdf4f448fbfd026e4168a6bd174c3ce9"
   }
 ]
