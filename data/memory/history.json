@@ -1,55 +1,5 @@
 [
   {
-    "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
-    "normalized": "the best herman miller black friday deals on office chairs, desks, and more",
-    "content_hash": "6bf1c8262119c6f2e6a6a12d7e2d0d73"
-  },
-  {
-    "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
-    "normalized": "the 30 very best amazon black friday deals (2026): up to 60% off",
-    "content_hash": "aaabb7d4438c0ca696e48e9430c124b7"
-  },
-  {
-    "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
-    "normalized": "oura ring 5 is $100 off this black friday and cyber week (2026)",
-    "content_hash": "699d8cc9554f73195f46eb79bc62c954"
-  },
-  {
-    "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
-    "normalized": "air purifier black friday sale: levoit, blueair (2026)",
-    "content_hash": "5317aa58bf523009f36bba075580a146"
-  },
-  {
-    "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
-    "normalized": "the best black friday macbook deals take up to $300 off",
-    "content_hash": "4bd214d50eac28c5c6a4f4eae3647bdf"
-  },
-  {
-    "title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)",
-    "normalized": "show hn: webbrain - open-source browser agent for local llms (ollama, llama.cpp)",
-    "content_hash": "668fe3c2af096f57b50d71ea1dda1612"
-  },
-  {
-    "title": "Iran reportedly used Starlink in military operations against U.S.",
-    "normalized": "iran reportedly used starlink in military operations against u.s.",
-    "content_hash": "f2fd59a764394f55f416a9f5edd664b8"
-  },
-  {
-    "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
-    "normalized": "sakana ai's ceo says its homegrown models are about more than japan's national security",
-    "content_hash": "2f3f03515d19a692497a7299f9ad7da0"
-  },
-  {
-    "title": "Birdbuddy\u2019s latest smart feeders are still at their low Black Friday prices",
-    "normalized": "birdbuddy's latest smart feeders are still at their low black friday prices",
-    "content_hash": "99c7f7f80c561e6f08a8cefde4727060"
-  },
-  {
-    "title": "Here\u2019s what other Verge readers bought during Black Friday",
-    "normalized": "here's what other verge readers bought during black friday",
-    "content_hash": "51e60e4a0c04632f37a8263ab5b2fe8a"
-  },
-  {
     "title": "Best Keychron Black Friday Deals I\u2019ve Found on Our Favorite Keyboards (2026)",
     "normalized": "best keychron black friday deals i've found on our favorite keyboards (2026)",
     "content_hash": "db5eb4319584906a5d66f596d38b2298"
@@ -2498,5 +2448,55 @@
     "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
     "normalized": "timoth\u00e9e chalamet closes snl with a plea for ai guardrails",
     "content_hash": "fdf4f448fbfd026e4168a6bd174c3ce9"
+  },
+  {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
+    "normalized": "microsoft ceo blasts ai labs for creating a cybersecurity crisis --then cashing in on it",
+    "content_hash": "06aa4a72d49294aba51223e44bd04f19"
+  },
+  {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "normalized": "openai is loosening restrictions on its models for cybersecurity pros",
+    "content_hash": "45e84faf26d46e7401abdadde664e373"
+  },
+  {
+    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    "normalized": "tophant's mopmonk security llm lifts deepseek score by 58% on exploitgym",
+    "content_hash": "a7f6c11a3380c74974fa412d9a23d3d4"
+  },
+  {
+    "title": "GPT-Ada",
+    "normalized": "gpt-ada",
+    "content_hash": "cdfe41a1bdcc85a153b34b2482104d87"
+  },
+  {
+    "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
+    "normalized": "google admits ai search is making 'far fewer people' visit websites",
+    "content_hash": "5b7dad93c94af83a22e07b4466d3179e"
+  },
+  {
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "normalized": "new demon cookies phishing kit enables microsoft 365 account takeover despite mfa",
+    "content_hash": "2712b032f1dc881706ad3c080738da37"
+  },
+  {
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "normalized": "microsoft links ivanti credential abuse to suspected ai-assisted storm-3429 campaign",
+    "content_hash": "472c12c5d4b2211dd2d03b4d3a654a41"
+  },
+  {
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "normalized": "ivanti takes cloud itsm offline after attackers use stolen credentials to access microsoft 365",
+    "content_hash": "b2d8e6ac47c5a3306844b0c3f0f269fd"
+  },
+  {
+    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "normalized": "shinyhunters suspect accused of plotting to kill former google researcher and ex-group member",
+    "content_hash": "9826886a10320aa4e2db95e9679d785b"
+  },
+  {
+    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+    "normalized": "researcher chains rcs attachment flaw to zero-click code execution in google messages",
+    "content_hash": "7d4f6dcb93b4812850e18d2ad0b85262"
   }
 ]
