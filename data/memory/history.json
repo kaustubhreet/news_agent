@@ -1,30 +1,5 @@
 [
   {
-    "title": "Understanding and Building an AI Agent",
-    "normalized": "understanding and building an ai agent",
-    "content_hash": "98580cf74cfaaffe1f6667cf12f332cb"
-  },
-  {
-    "title": "Jailbroken Hermes Agent Using DeepSeek Model Enables European Data-Theft Spree",
-    "normalized": "jailbroken hermes agent using deepseek model enables european data-theft spree",
-    "content_hash": "6a9d6b0d4f197494e2fb146bf7434598"
-  },
-  {
-    "title": "Show HN: Break the 8 Mirror Maze \u2013 trick a guarded AI agent (no sign-up)",
-    "normalized": "show hn: break the 8 mirror maze - trick a guarded ai agent (no sign-up)",
-    "content_hash": "c4413ca892d868186aee199d6435629f"
-  },
-  {
-    "title": "A Second LLM Judge Hit 87.5% Precision but Left 21 of 33 for Humans",
-    "normalized": "a second llm judge hit 87.5% precision but left 21 of 33 for humans",
-    "content_hash": "6f0cc151ff38787bc267906b782cebf2"
-  },
-  {
-    "title": "Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre",
-    "normalized": "arvica cloud secures us$28m commitment for queensland ai data centre",
-    "content_hash": "93899aa74a1fcc8b1080a7c5cc7f7411"
-  },
-  {
     "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
     "normalized": "these early cyber monday gaming laptop deals offer the most gpu for the least money",
     "content_hash": "0c868df9b996a25ae80ae3570faadb2b"
@@ -2498,5 +2473,30 @@
     "title": "FTC sues Roblox for allegedly misleading parents about child safety",
     "normalized": "ftc sues roblox for allegedly misleading parents about child safety",
     "content_hash": "00dceabea8a4763fd9afcc1353daed5f"
+  },
+  {
+    "title": "Nvidia Invests at Least $70B in 2026 Across 148 Funding Rounds",
+    "normalized": "nvidia invests at least $70b in 2026 across 148 funding rounds",
+    "content_hash": "adc24c6e1c3dae7408389ea817df94c2"
+  },
+  {
+    "title": "I Put Both Meta\u2019s and Google\u2019s AI Agents on My Face",
+    "normalized": "i put both meta's and google's ai agents on my face",
+    "content_hash": "f38f336c242dc72cb3f0f9a8d349e8bf"
+  },
+  {
+    "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+    "normalized": "anthropic's ai models could get better at evading oversight, safety researchers warn",
+    "content_hash": "a1ec2efc0695c1d8eb8c89d619335cdc"
+  },
+  {
+    "title": "Claude is refusing to do a ton of math now",
+    "normalized": "claude is refusing to do a ton of math now",
+    "content_hash": "c7e581a87d1ce72f38010067816e7e87"
+  },
+  {
+    "title": "Friend\u2019s AI pendant is now $999 per month",
+    "normalized": "friend's ai pendant is now $999 per month",
+    "content_hash": "6ecc025bc293ceb9c395d7d2c5c3737b"
   }
 ]
