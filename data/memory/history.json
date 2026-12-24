@@ -1,130 +1,5 @@
 [
   {
-    "title": "Rocket to Shut Down After Investors Cancel Planned Funding Round",
-    "normalized": "rocket to shut down after investors cancel planned funding round",
-    "content_hash": "b136b4a94d6265c47cb1eb04a6de0de8"
-  },
-  {
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "normalized": "from smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "content_hash": "33dcf13fab6a0b738d7d5fb846b6935a"
-  },
-  {
-    "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
-    "normalized": "whatever you do with ai, don't use it to secretly record your dates",
-    "content_hash": "af25e8a2ec91d9eae3bb44a229301341"
-  },
-  {
-    "title": "Is the newsletter business slowing down?",
-    "normalized": "is the newsletter business slowing down?",
-    "content_hash": "ebb4b4cd6f778f03d55c4bdf5f34ae12"
-  },
-  {
-    "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-    "normalized": "spacex denies that starlink was used by iranian military against u.s.",
-    "content_hash": "18407fd9fbb5d5d9dc39e989e0b3359a"
-  },
-  {
-    "title": "TechCrunch Mobility: Uber and Nuro enter Waymo\u2019s turf",
-    "normalized": "techcrunch mobility: uber and nuro enter waymo's turf",
-    "content_hash": "54b9ec806f4e6d0e02f161825997ff53"
-  },
-  {
-    "title": "RuneScape breached, dev says change your password ASAP",
-    "normalized": "runescape breached, dev says change your password asap",
-    "content_hash": "2babc753d835fe237230d0a0280b62bb"
-  },
-  {
-    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-    "normalized": "nvidia reportedly cuts gaming gpu supply by another 20-30% for q4",
-    "content_hash": "236fbc29307af3ae5e639f783508a0ec"
-  },
-  {
-    "title": "Anthropic Denies Training Claude to Sabotage Users\u2019 Work",
-    "normalized": "anthropic denies training claude to sabotage users' work",
-    "content_hash": "797abd31d59037db1a48c9edde8a708d"
-  },
-  {
-    "title": "Vikram Srivats, CCO & Head of Product Experience at WaveMaker \u2013 Interview Series",
-    "normalized": "vikram srivats, cco & head of product experience at wavemaker - interview series",
-    "content_hash": "d16f6e0df38b2943a18eeb5d5feea330"
-  },
-  {
-    "title": "Trump-backed crypto token takes another dive",
-    "normalized": "trump-backed crypto token takes another dive",
-    "content_hash": "335e2d513df43dbe51569135d63c18f9"
-  },
-  {
-    "title": "QuietOn 4 noise cancellation buds work well in India\u2019s loud surroundings, but I have one big gripe",
-    "normalized": "quieton 4 noise cancellation buds work well in india's loud surroundings, but i have one big gripe",
-    "content_hash": "e12aeac156525276772ad060aa822e81"
-  },
-  {
-    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-    "normalized": "the cadillac vistiq is a luxuriously good deal, but maybe not for long",
-    "content_hash": "b410a11a4aea84b82d6066e7a56a4d70"
-  },
-  {
-    "title": "The best gadgets to gift the readers in your life this holiday season",
-    "normalized": "the best gadgets to gift the readers in your life this holiday season",
-    "content_hash": "4300bc2038a1f98efb2f4205feb0c4f4"
-  },
-  {
-    "title": "This new sports app is designed specifically for women\u2019s sports",
-    "normalized": "this new sports app is designed specifically for women's sports",
-    "content_hash": "6f00f818b217539627e818eb49177420"
-  },
-  {
-    "title": "X finally gets parental controls after 20 years",
-    "normalized": "x finally gets parental controls after 20 years",
-    "content_hash": "c3677261aea1976059e57bd5b6dfcef1"
-  },
-  {
-    "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
-    "normalized": "the best cyber monday macbook deals take up to $300 off",
-    "content_hash": "c3fd836aa5b98961dc6e5e4e243bf68e"
-  },
-  {
-    "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
-    "normalized": "apple cyber monday deals (2026): airpods, ipads, macbooks, and more",
-    "content_hash": "30abd562befab03270fa7d9fd914cb43"
-  },
-  {
-    "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
-    "normalized": "the 31+ very best amazon black friday deals (2026): up to 50% off",
-    "content_hash": "6094aaf8353282ff056b6772c76c5004"
-  },
-  {
-    "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
-    "normalized": "how to run your favorite vintage 1990s screensavers on your mac",
-    "content_hash": "a1d7391f1ea79b465b72832960adb587"
-  },
-  {
-    "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
-    "normalized": "these gaming laptop cyber monday deals offer much better prices for the latest nvidia gpus",
-    "content_hash": "a8d91cc00045155bd0dd6ea9ac9bb445"
-  },
-  {
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "normalized": "nvidia tightens chip controls with new hires and tracking requirements",
-    "content_hash": "83f7a2560c2aed175f212fb70b203c6e"
-  },
-  {
-    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-    "normalized": "amazon launches ai-native docs, sheets, and slides to challenge microsoft and google",
-    "content_hash": "8c2bc5a78ea33ece8273c5d2cd4948c8"
-  },
-  {
-    "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
-    "normalized": "openai echoes anthropic's call to pace ai, minus the details",
-    "content_hash": "2f5276210345b2db61ca3840f90b69ab"
-  },
-  {
-    "title": "Nvidia is reportedly considering \u2018sweeping changes\u2019 to its board following the Jensen Huang crisis",
-    "normalized": "nvidia is reportedly considering 'sweeping changes' to its board following the jensen huang crisis",
-    "content_hash": "d4d5542d5f7770efd1f641831c9d1b72"
-  },
-  {
     "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
     "normalized": "taiwan's gigabyte says nvidia servers reportedly in china were shipped to malaysia",
     "content_hash": "ccc37e8a91766e2e131579952385786c"
@@ -2498,5 +2373,130 @@
     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
     "normalized": "anthropic says open-source maintainers patched 21,337 flaws found by its ai scanner",
     "content_hash": "120da6f13ab3d81111b920dedc6185a6"
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "normalized": "inside anthropic, ai agents run the show and humans try to catch up",
+    "content_hash": "aaa7517787309cc76d5461e22b2a94fd"
+  },
+  {
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "normalized": "openai resumes testing model that wrote poetry and held a wedding",
+    "content_hash": "d597810fd661dd51978a3b5ffdcc212b"
+  },
+  {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "normalized": "popular to-do app things now works with chatgpt and claude",
+    "content_hash": "f75f8b1e235aacf12a7a4b031a2db1c5"
+  },
+  {
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "normalized": "jensen huang says nvidia will now be a frontier ai model company",
+    "content_hash": "426b99bbb4eb45df4026dd825653e5ad"
+  },
+  {
+    "title": "Fortytwo Launches Laser Blue, Reporting Gains in GPU Optimization and Token Efficiency",
+    "normalized": "fortytwo launches laser blue, reporting gains in gpu optimization and token efficiency",
+    "content_hash": "d44ce11691cd250c6bc6794bdf1f8188"
+  },
+  {
+    "title": "Maven Pet tracks your dog\u2019s vitals so you can chew them over with AI",
+    "normalized": "maven pet tracks your dog's vitals so you can chew them over with ai",
+    "content_hash": "4e421d1ce375a3867e7e4e744d5d9cac"
+  },
+  {
+    "title": "Why tech made us feel insane this year",
+    "normalized": "why tech made us feel insane this year",
+    "content_hash": "31a2ad28573aeb373c7893edf3732d52"
+  },
+  {
+    "title": "Dutch court bans sale of Meta \u2018pervert glasses\u2019 citing public privacy risks",
+    "normalized": "dutch court bans sale of meta 'pervert glasses' citing public privacy risks",
+    "content_hash": "4fcd928908fca2d63efcf3fe20761092"
+  },
+  {
+    "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+    "normalized": "6 best prepaid phone plans (2026): tello, boost, google fi, more",
+    "content_hash": "f0775485d3a03671b075ce83f212b112"
+  },
+  {
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "normalized": "new wa sync malware steals whatsapp web sessions, browser cookies, and saved passwords",
+    "content_hash": "9477efbd7ae1656e31444fa60efb0c40"
+  },
+  {
+    "title": "Why Helpdesk Verification Has to Work Both Ways",
+    "normalized": "why helpdesk verification has to work both ways",
+    "content_hash": "ec2927c9d4463e263d7e7ba6443f8a4f"
+  },
+  {
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "normalized": "hackers behind ivanti breach signed in to microsoft tenants using app secrets they created",
+    "content_hash": "e3915e1c9a02ed74dffc3490d1141d54"
+  },
+  {
+    "title": "Singapore plans charges against Megaspeed",
+    "normalized": "singapore plans charges against megaspeed",
+    "content_hash": "69b254df3c30b342c211139687289940"
+  },
+  {
+    "title": "21st",
+    "normalized": "21st",
+    "content_hash": "a00ceefb0eca108b717037c020751157"
+  },
+  {
+    "title": "ChatGPT Dot for Meetings",
+    "normalized": "chatgpt dot for meetings",
+    "content_hash": "e6b2bbf777c9cc6f830d85eedab0c5ba"
+  },
+  {
+    "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
+    "normalized": "meta employees knew ai answers might 'drive traffic away from publishers'",
+    "content_hash": "1880b77a5df501d626da6f5f19641888"
+  },
+  {
+    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "normalized": "meta ordered to stop selling smart glasses in the netherlands",
+    "content_hash": "dd7e9447beeaeea5a28e566370968b39"
+  },
+  {
+    "title": "The FCC is retroactively banning \u2018DJI white-label\u2019 products",
+    "normalized": "the fcc is retroactively banning 'dji white-label' products",
+    "content_hash": "ff8b5af300445a8c4bfc4498142b6ab4"
+  },
+  {
+    "title": "SpaceX says it deliberately slowed Starlink in Ukraine \u2018to prevent misuse\u2019",
+    "normalized": "spacex says it deliberately slowed starlink in ukraine 'to prevent misuse'",
+    "content_hash": "ebd4384a931fd34b8f5e95d4796cf81d"
+  },
+  {
+    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "normalized": "tesla delivers first steering-wheel-less cybercab to private buyer",
+    "content_hash": "cd9eff2a7cc2193f2722ae5230fb060d"
+  },
+  {
+    "title": "The Kobo Libra Colour is a great Kindle alternative that\u2019s $30 off today",
+    "normalized": "the kobo libra colour is a great kindle alternative that's $30 off today",
+    "content_hash": "ce31b7cff5cb6dd1e2d5ab2a40351e49"
+  },
+  {
+    "title": "OpenAI has banned composing music in Codex",
+    "normalized": "openai has banned composing music in codex",
+    "content_hash": "64fe910f1e5dab73781a80c7c4455e7c"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "normalized": "a sonnet for another machine",
+    "content_hash": "427bfa44533a9b592d96ad1b1f625e8b"
+  },
+  {
+    "title": "The next generation of game development",
+    "normalized": "the next generation of game development",
+    "content_hash": "eec7f169c5232bada285da06e61f4d51"
+  },
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "normalized": "staying in the loop: measuring human oversight of agent-mediated ai research",
+    "content_hash": "ee227e8d4dd9ee3d82a57c8acb568500"
   }
 ]
