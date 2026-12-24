@@ -1,30 +1,5 @@
 [
   {
-    "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-    "normalized": "these early cyber monday gaming laptop deals offer the most gpu for the least money",
-    "content_hash": "0c868df9b996a25ae80ae3570faadb2b"
-  },
-  {
-    "title": "India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets",
-    "normalized": "india's astrobase raises $75m to build spacex-style reusable rockets",
-    "content_hash": "54c1a4603667f707f11b49383db39df1"
-  },
-  {
-    "title": "Jensen Huang scheduled to testify before Congress this week",
-    "normalized": "jensen huang scheduled to testify before congress this week",
-    "content_hash": "4e43b32f50d170865557f1553967b72a"
-  },
-  {
-    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-    "normalized": "four federal cases trace $974m in nvidia chips and servers to china",
-    "content_hash": "7d78a1dc0e436751f78492ed69c29666"
-  },
-  {
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "normalized": "rocket, an indian rival to lovable and replit, is shutting down",
-    "content_hash": "e32906c9fa14c94fc8443556f1e848b2"
-  },
-  {
     "title": "Rocket to Shut Down After Investors Cancel Planned Funding Round",
     "normalized": "rocket to shut down after investors cancel planned funding round",
     "content_hash": "b136b4a94d6265c47cb1eb04a6de0de8"
@@ -2498,5 +2473,30 @@
     "title": "Friend\u2019s AI pendant is now $999 per month",
     "normalized": "friend's ai pendant is now $999 per month",
     "content_hash": "6ecc025bc293ceb9c395d7d2c5c3737b"
+  },
+  {
+    "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+    "normalized": "sam altman proposes a new federal agency, says ai safety 'requires the attention of the federal government'",
+    "content_hash": "dc320483d8943c52de8c0b01486269c2"
+  },
+  {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "normalized": "palo alto networks to acquire terra security to tackle ai security threats",
+    "content_hash": "8168b3ba546c9bec0d4b1f64aaa86032"
+  },
+  {
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "normalized": "cloudflare reports 3,000% jump in cyberattack response calls in december as ai hacking takes off",
+    "content_hash": "1adc8db71ddc33aac2507c028dffa146"
+  },
+  {
+    "title": "Craighill\u2019s Swingtop Lighter Is Pure Mechanical Joy",
+    "normalized": "craighill's swingtop lighter is pure mechanical joy",
+    "content_hash": "4539913f0e52db05693e22419c24b6ef"
+  },
+  {
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "normalized": "anthropic says open-source maintainers patched 21,337 flaws found by its ai scanner",
+    "content_hash": "120da6f13ab3d81111b920dedc6185a6"
   }
 ]
