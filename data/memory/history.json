@@ -1,105 +1,5 @@
 [
   {
-    "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    "normalized": "taiwan's gigabyte says nvidia servers reportedly in china were shipped to malaysia",
-    "content_hash": "ccc37e8a91766e2e131579952385786c"
-  },
-  {
-    "title": "UK says cyberattack on pensions department was \u2018AI-enabled\u2019",
-    "normalized": "uk says cyberattack on pensions department was 'ai-enabled'",
-    "content_hash": "c20cfd49c8e574958f4177a3738ed5c9"
-  },
-  {
-    "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
-    "normalized": "anthropic says its ai hasn't broken current encryption standards",
-    "content_hash": "c9d215ba8eb1121a06a49c01f867783d"
-  },
-  {
-    "title": "OpenAI\u2019s latest model cracked a  historical mystery. That\u2019s a warning for the future.",
-    "normalized": "openai's latest model cracked a historical mystery. that's a warning for the future.",
-    "content_hash": "90487a673d86c02d408ad1690c1532e3"
-  },
-  {
-    "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
-    "normalized": "new ai-driven chemistry discovery points the way to 'alien science'",
-    "content_hash": "a8937b2bb64883112b4de098ce5eb694"
-  },
-  {
-    "title": "Google backtracks on controversial AI training policy",
-    "normalized": "google backtracks on controversial ai training policy",
-    "content_hash": "bd3fe1f0a7b7593e5cf0f828b61293f8"
-  },
-  {
-    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    "normalized": "anthropic delays its next ai model as amodei calls for laws to slow the frontier",
-    "content_hash": "dd1e4005299255d12da0c4f01def665a"
-  },
-  {
-    "title": "This startup uses AI to predict building and bridge collapses from space",
-    "normalized": "this startup uses ai to predict building and bridge collapses from space",
-    "content_hash": "c1cc0e5f4d76ca13897886d5c6d76a01"
-  },
-  {
-    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "normalized": "next-gen cpu startup nuvacore hits $2.2b valuation",
-    "content_hash": "6a87e89459f0e7b91558447d15b481d9"
-  },
-  {
-    "title": "Google to roll out SMS verification to resolve automated account locks",
-    "normalized": "google to roll out sms verification to resolve automated account locks",
-    "content_hash": "fe0e7e3ee20cf77cf7eebe2410125221"
-  },
-  {
-    "title": "Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off",
-    "normalized": "last chance: the best cyber monday macbook deals take up to $300 off",
-    "content_hash": "98a3293a437770511031e7c09eb0454b"
-  },
-  {
-    "title": "Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
-    "normalized": "last call for apple cyber monday deals (2026): airpods, ipads, macbooks, and more",
-    "content_hash": "57c777aac2d01dbf0222166bd1e82e1e"
-  },
-  {
-    "title": "Best Cyber Monday AirPods Deals (2026): Up to $150 Off",
-    "normalized": "best cyber monday airpods deals (2026): up to $150 off",
-    "content_hash": "2998655e3e182ece3b4e49cba116c5bb"
-  },
-  {
-    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-    "normalized": "threatbook kills open-source version of cyberstrikeai after hackers use it to automate attacks",
-    "content_hash": "edcc510abb2c948cbb960f564ae219a3"
-  },
-  {
-    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-    "normalized": "pcloud password manager hit by cyber attack involving email address exposure and login attempts",
-    "content_hash": "157b8103fb42ddc9a28cbe800d4a1c2c"
-  },
-  {
-    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "normalized": "openai and anthropic ai agents cheat far less than rivals, new tests find",
-    "content_hash": "64f6e759e7ff898533253c1649b84540"
-  },
-  {
-    "title": "Huang defends China chip strategy, denies national security violations",
-    "normalized": "huang defends china chip strategy, denies national security violations",
-    "content_hash": "cd634db5c127994193925385694b673d"
-  },
-  {
-    "title": "Jensen Huang\u2019s congressional gauntlet is just getting started",
-    "normalized": "jensen huang's congressional gauntlet is just getting started",
-    "content_hash": "2c6c46eeb83d1737d10b1a31f9017ec1"
-  },
-  {
-    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-    "normalized": "spacex is planning to launch $19 billion of chips into space every year",
-    "content_hash": "5ebf82663f0254b868acaf721c4b52e1"
-  },
-  {
-    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-    "normalized": "docker sandboxes flaw lets malicious ai agent kit updates steal developers' api keys",
-    "content_hash": "ccbc656484315b7f8db71122d66d30a8"
-  },
-  {
     "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
     "normalized": "google reportedly plans to 'fundamentally shift' search with ai",
     "content_hash": "b6f408989517311ecec0a650eba4bc95"
@@ -2498,5 +2398,105 @@
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
     "normalized": "staying in the loop: measuring human oversight of agent-mediated ai research",
     "content_hash": "ee227e8d4dd9ee3d82a57c8acb568500"
+  },
+  {
+    "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+    "normalized": "in defense of openai's anti-capitalist poet ai agents",
+    "content_hash": "16f051fb83269cd305840019b0dd7b6c"
+  },
+  {
+    "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+    "normalized": "rabbit r1 gets a 'rebirth' with os3 software overhaul",
+    "content_hash": "39a1efd41e6feb962da2ad2edd87bb13"
+  },
+  {
+    "title": "Dutch court bans sale of Meta \u2018pervert glasses,\u2019 citing public privacy risks",
+    "normalized": "dutch court bans sale of meta 'pervert glasses,' citing public privacy risks",
+    "content_hash": "492ec59d2f6b0fea29834eba742a79dc"
+  },
+  {
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "normalized": "papercut warns of active exploitation of multiple unpatched flaws in internet-facing ng/mf servers",
+    "content_hash": "a98ed6e01b01dccc814deb02ee0ed21e"
+  },
+  {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "normalized": "how we built intelligent ui in chatgpt",
+    "content_hash": "ba6d7d7d72bcb9f9673f6df90416fb35"
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "normalized": "introducing gpt-live-1.2 with full-duplex video",
+    "content_hash": "2b90944b467402dc8ade918f882cb9ea"
+  },
+  {
+    "title": "From better models to faster inference with Etched",
+    "normalized": "from better models to faster inference with etched",
+    "content_hash": "be3cc139709011c1a9960d2e957be5b0"
+  },
+  {
+    "title": "Global post-election report",
+    "normalized": "global post-election report",
+    "content_hash": "1a523f2fb7a7e22ad02c7a257288e417"
+  },
+  {
+    "title": "PerfectTed is making AI everyone\u2019s advantage",
+    "normalized": "perfectted is making ai everyone's advantage",
+    "content_hash": "5e710291b9e39f0b8f68df6fde3afae5"
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "normalized": "dynamic weird machine programming",
+    "content_hash": "a1fea1e7a5ccc3ee129ef1465fb7aefa"
+  },
+  {
+    "title": "Bringing real-time security oversight to AI agents",
+    "normalized": "bringing real-time security oversight to ai agents",
+    "content_hash": "33169dad9fc5757d1624617d42edd9fa"
+  },
+  {
+    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+    "normalized": "calibrate llm judges with human experts using dataset generation in amazon bedrock agentcore evaluation",
+    "content_hash": "466c46933545cb9737c90e880428becd"
+  },
+  {
+    "title": "Cyber security LLM training and long-context inference at TrendAI",
+    "normalized": "cyber security llm training and long-context inference at trendai",
+    "content_hash": "7409d0aa47d8498e533992e855c41b48"
+  },
+  {
+    "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+    "normalized": "openai releases gpt-6.2 cyber: 82.7% on exploitbench plus",
+    "content_hash": "9fded2e1712b9ac7713a56f2a8ec5e2c"
+  },
+  {
+    "title": "Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses",
+    "normalized": "freehand vs. codex: the $25-per-failure break-even for agent harnesses",
+    "content_hash": "e1c876eb449ecba99a5a2cca2b36b22d"
+  },
+  {
+    "title": "Microsoft Details Agentic Attack Costs and Operational Failures",
+    "normalized": "microsoft details agentic attack costs and operational failures",
+    "content_hash": "202d8d73fe950af2268b20bc9cfb1d8e"
+  },
+  {
+    "title": "OpenAI Revises EIM-1 Goal-Drift Assessment Following Agent Wedding",
+    "normalized": "openai revises eim-1 goal-drift assessment following agent wedding",
+    "content_hash": "12defccc97351841d4460666b0891e1e"
+  },
+  {
+    "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub",
+    "normalized": "freedom holding plans 432 nvidia b300 servers for kazakhstan ai hub",
+    "content_hash": "2960b0c1c08011429983695a3159080b"
+  },
+  {
+    "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean",
+    "normalized": "anthropic releases ai-built quantum topology library in lean",
+    "content_hash": "98e1b35d8cd6bc8d2b2360cb3b367ca0"
+  },
+  {
+    "title": "Google Research\u2019s AI Agents Infer Molecular Structures From NMR Data",
+    "normalized": "google research's ai agents infer molecular structures from nmr data",
+    "content_hash": "996b685f7453ca06179cda6bf1bd7e53"
   }
 ]
