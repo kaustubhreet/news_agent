@@ -1,80 +1,5 @@
 [
   {
-    "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
-    "normalized": "google reportedly plans to 'fundamentally shift' search with ai",
-    "content_hash": "b6f408989517311ecec0a650eba4bc95"
-  },
-  {
-    "title": "Gray Swan Launches AI Hazard Tracker With Agent Cheating Results",
-    "normalized": "gray swan launches ai hazard tracker with agent cheating results",
-    "content_hash": "06c0c7895b7837aab6ba653456d04cd5"
-  },
-  {
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "normalized": "the unfolding jensen huang scandal: a timeline",
-    "content_hash": "e928072744b13fb7e23959f31cfc6762"
-  },
-  {
-    "title": "AI data startup Eon raises $250M at $7B valuation",
-    "normalized": "ai data startup eon raises $250m at $7b valuation",
-    "content_hash": "a80f761240619cdef382fd9a0f6b097d"
-  },
-  {
-    "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
-    "normalized": "google fixes authenticator bug that locked iphone users out of their accounts",
-    "content_hash": "8faebb2a5bb6d7efef238fa82607a6fe"
-  },
-  {
-    "title": "Google expands its tools for publishers as search traffic dries up",
-    "normalized": "google expands its tools for publishers as search traffic dries up",
-    "content_hash": "31c3acf10d9f255a7cdfbde339bbbd2a"
-  },
-  {
-    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-    "normalized": "google and anthropic ai found an 18-year-old uefi flaw that can bypass secure boot",
-    "content_hash": "d05a8df50549e32e3b81b14c6a422fd2"
-  },
-  {
-    "title": "Google will allow you to opt out of AI training without losing your search history",
-    "normalized": "google will allow you to opt out of ai training without losing your search history",
-    "content_hash": "bd2dab6f95cffa12a4f54a295f03a124"
-  },
-  {
-    "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
-    "normalized": "anthropic seemed poised to end privacy -- then its research dropped",
-    "content_hash": "06e5d5e21d24acca0b9a99c99be922c6"
-  },
-  {
-    "title": "AWS Plans to Deploy 2 Million More NVIDIA GPUs for AI Compute",
-    "normalized": "aws plans to deploy 2 million more nvidia gpus for ai compute",
-    "content_hash": "a7fa28d34c7fc2980752bf663dcfb6f8"
-  },
-  {
-    "title": "Europe\u2019s Planet A looks beyond climate tech with new $215M fund",
-    "normalized": "europe's planet a looks beyond climate tech with new $215m fund",
-    "content_hash": "2f75c76476d78cce2b0b53d3eee1b610"
-  },
-  {
-    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-    "normalized": "once worth over $1b, bankrupt character.ai is poised to sell user data for $10m to an anonymous bidder",
-    "content_hash": "a1b0567af2fac0a036ee48a233305d97"
-  },
-  {
-    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-    "normalized": "spacex wants to power starmind data center by skirting major source air pollution regulations",
-    "content_hash": "0e724c8dfc726b34937351d2c52525ec"
-  },
-  {
-    "title": "Meta\u2019s Muse Charm is officially on sale",
-    "normalized": "meta's muse charm is officially on sale",
-    "content_hash": "3e1be5349181d949324593e83e0f20a5"
-  },
-  {
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
-    "normalized": "amazon releases its first open-weight model, ergo, to protect enterprise 'exhaust'",
-    "content_hash": "cd55857fc3b53d18d0b5cbce52a98cef"
-  },
-  {
     "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
     "normalized": "nvidia ceo jensen huang's credibility takes a beating in the senate",
     "content_hash": "a7b02b4c13a3bc6e958277ed63deb1bf"
@@ -2498,5 +2423,80 @@
     "title": "Google Research\u2019s AI Agents Infer Molecular Structures From NMR Data",
     "normalized": "google research's ai agents infer molecular structures from nmr data",
     "content_hash": "996b685f7453ca06179cda6bf1bd7e53"
+  },
+  {
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "normalized": "jensen huang and the dark side of the founder myth",
+    "content_hash": "a8fe4b5d7009671d58d8b67c472d8bfb"
+  },
+  {
+    "title": "Askx \u2013 All your LLM subscription in a single Customizable AI Harness",
+    "normalized": "askx - all your llm subscription in a single customizable ai harness",
+    "content_hash": "1639fec2d332a1c51fe7046f67228369"
+  },
+  {
+    "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+    "normalized": "us senator warns meta, google, openai, spacex against whistleblower retaliation",
+    "content_hash": "d27fdce71e3cd8d30836ca5d70c01e7a"
+  },
+  {
+    "title": "70 of 100 B2B SaaS vendors list OpenAI as a subprocessor, 55 list Anthropic",
+    "normalized": "70 of 100 b2b saas vendors list openai as a subprocessor, 55 list anthropic",
+    "content_hash": "dfd4153226bcd781d440b2e622645060"
+  },
+  {
+    "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+    "normalized": "production engineering benchmark (peb): grading ai agents on live production systems",
+    "content_hash": "6de51fdb5b9d5cef09b4e035ef1e32c9"
+  },
+  {
+    "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+    "normalized": "where does the error live? a three-level framework for evaluating multi-agent workflows in production",
+    "content_hash": "65d471452e874b4ccea9517f2ee9cc0f"
+  },
+  {
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "normalized": "google uncovers linux backdoor hidden in anacron package shipped with ubuntu and debian",
+    "content_hash": "0ef4a4a6a94a3ca0c000c8e99626c88e"
+  },
+  {
+    "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
+    "normalized": "i tried adam mosseri's $300 negroni and unfortunately it's very good",
+    "content_hash": "398fce16986427b24a288c9d18696e84"
+  },
+  {
+    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+    "normalized": "the grug brained ai-developer: an llm appendix (2025)",
+    "content_hash": "eedc2c1534afdc7b991fc8ca87d7f284"
+  },
+  {
+    "title": "The LLM Stack: A Practical Guide to Understanding AI",
+    "normalized": "the llm stack: a practical guide to understanding ai",
+    "content_hash": "57f00075a0cd56eb9580790b04ab5ebd"
+  },
+  {
+    "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+    "normalized": "smash: structured memory from agent session hypergraphs",
+    "content_hash": "9012f2a0a4f7d0685d05b00bd7eb0bae"
+  },
+  {
+    "title": "Capabilities of Gemini 4 in Medicine",
+    "normalized": "capabilities of gemini 4 in medicine",
+    "content_hash": "79585d37236328fbfbec5b4d77ace131"
+  },
+  {
+    "title": "Sakana AI Selected for NEDO\u2019s Physical AI Model Development Project",
+    "normalized": "sakana ai selected for nedo's physical ai model development project",
+    "content_hash": "b91b79c728dc786076a50841d67941c8"
+  },
+  {
+    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "normalized": "roblox to pay $75m to settle texas child safety lawsuit",
+    "content_hash": "a14c40d01a44590be3bb3e086f731444"
+  },
+  {
+    "title": "Tesla delivers its first Cybercab to a private customer",
+    "normalized": "tesla delivers its first cybercab to a private customer",
+    "content_hash": "1a97e069b25b8ac958a48d25e66acc2e"
   }
 ]
