@@ -1,105 +1,5 @@
 [
   {
-    "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
-    "normalized": "nvidia ceo jensen huang's credibility takes a beating in the senate",
-    "content_hash": "a7b02b4c13a3bc6e958277ed63deb1bf"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
-    "normalized": "nvidia ceo jensen huang blamed supply chain 'leakages' for chip smuggling",
-    "content_hash": "066afdda25f2ce7fa0f4439e8e17a811"
-  },
-  {
-    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-    "normalized": "huang explains why nvidia banned megaspeed in june 2025",
-    "content_hash": "51c1ac058a14fd1763bed30a264c928c"
-  },
-  {
-    "title": "9 big moments from Jensen Huang\u2019s hearing",
-    "normalized": "9 big moments from jensen huang's hearing",
-    "content_hash": "cd7f7ea7af8ac6c676aa21845bcbbac2"
-  },
-  {
-    "title": "T. Rowe Price raises $880M for late-stage startups",
-    "normalized": "t. rowe price raises $880m for late-stage startups",
-    "content_hash": "9b771cbd148cc817cf754e4fca610952"
-  },
-  {
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "normalized": "vibe-coding startups look to advertising for growth, but spam risks loom",
-    "content_hash": "8ddf6766868457c837c8aa8e81a394a0"
-  },
-  {
-    "title": "The most important indicator in AI hasn\u2019t turned red yet",
-    "normalized": "the most important indicator in ai hasn't turned red yet",
-    "content_hash": "6307341806b39671501319b261e7377d"
-  },
-  {
-    "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
-    "normalized": "'the board did not ask me to leave,' jensen huang says",
-    "content_hash": "b49cd5978e938a8cd0d054591e05ffde"
-  },
-  {
-    "title": "Silicon Valley, is this your king?",
-    "normalized": "silicon valley, is this your king?",
-    "content_hash": "6a9216f31ff2d5b1f94a6a86feb6102c"
-  },
-  {
-    "title": "Congress to Jensen: Seriously?",
-    "normalized": "congress to jensen: seriously?",
-    "content_hash": "bfeb629ea11e8f8e7b2b78011bdceec6"
-  },
-  {
-    "title": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
-    "normalized": "openai trails internal targets in year-end push to increase revenue",
-    "content_hash": "1dce593eb3b7ee58aca0b667f292caeb"
-  },
-  {
-    "title": "Google just exposed OpenAI and Anthropic [video]",
-    "normalized": "google just exposed openai and anthropic [video]",
-    "content_hash": "3f00d44617c317a59a0e0684bcab2836"
-  },
-  {
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "normalized": "joint statement on transition to post-quantum cryptography",
-    "content_hash": "3e1469453b3fee4c149b5065b5243bf7"
-  },
-  {
-    "title": "Inference startup Baseten raises $3B at $30B valuation",
-    "normalized": "inference startup baseten raises $3b at $30b valuation",
-    "content_hash": "677cec8f995eab8060dcc7105548dbe3"
-  },
-  {
-    "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-    "normalized": "trump backs congressional investigation into nvidia ceo jensen huang",
-    "content_hash": "a9c3778027bfa1a66954d54cc7892a12"
-  },
-  {
-    "title": "YouTube TV\u2019s base plan price is increasing by $7",
-    "normalized": "youtube tv's base plan price is increasing by $7",
-    "content_hash": "676ed322ef39c84dbc246e128a2aa5ea"
-  },
-  {
-    "title": "Google\u2019s newest app is a collaborative game builder, Pillowfort",
-    "normalized": "google's newest app is a collaborative game builder, pillowfort",
-    "content_hash": "aad8a6490f35e002c593625788838a41"
-  },
-  {
-    "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
-    "normalized": "aikido quadruples its valuation to $4b, becoming europe's most valuable cybersecurity startup",
-    "content_hash": "67b8ed43eec5c2a44111a4d38b541a04"
-  },
-  {
-    "title": "Jensen Huang\u2019s Story Keeps Changing",
-    "normalized": "jensen huang's story keeps changing",
-    "content_hash": "97378716b21360afd286172bdbfc765c"
-  },
-  {
-    "title": "Jensen Huang\u2019s \u2018I Don\u2019t Recall\u2019 Testimony",
-    "normalized": "jensen huang's 'i don't recall' testimony",
-    "content_hash": "4cf10bfb1bfc7b2d47249664570e7226"
-  },
-  {
     "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
     "normalized": "autonomous ai hacker targets perplexity, reportedly breaches two other companies",
     "content_hash": "08e04796fcce3bae80e9876b1ddbdeaf"
@@ -2498,5 +2398,105 @@
     "title": "Tesla delivers its first Cybercab to a private customer",
     "normalized": "tesla delivers its first cybercab to a private customer",
     "content_hash": "1a97e069b25b8ac958a48d25e66acc2e"
+  },
+  {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "normalized": "2026 was the year ai pace-quitting became a thing",
+    "content_hash": "7156e7305aa81fdee677a1354e9c405a"
+  },
+  {
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "normalized": "anthropic employee confirms opus 5.6's paranoia about rules and guardrails",
+    "content_hash": "13c16516c19e2dfed582f8bd86c3adef"
+  },
+  {
+    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+    "normalized": "how google builds a data center supply chain ai platform with adk and mcp",
+    "content_hash": "40b9096bd6e1a18e8ed7331609de2671"
+  },
+  {
+    "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+    "normalized": "sharp: structured hierarchical agentic reasoning for corporate bond pricing",
+    "content_hash": "892717aa6b6a1e6af9080601439de9d6"
+  },
+  {
+    "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+    "normalized": "beyond markup: interactivity-aware dom filtering for llm-based web agents",
+    "content_hash": "9633b8a2897b09abb21f5c41966daf9a"
+  },
+  {
+    "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+    "normalized": "are multiple ai agents smarter than one? benchmarking multi-agent systems in theoretical physics and mathematics",
+    "content_hash": "d93aac3158c8f52e53e475fe5c90200b"
+  },
+  {
+    "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+    "normalized": "bg-agt: natural language driven agentic orchestration for end to end bacterial comparative genomics",
+    "content_hash": "9e5be323536c89f136d7ace7dc6a8d69"
+  },
+  {
+    "title": "A look back at the European unicorns of 2026",
+    "normalized": "a look back at the european unicorns of 2026",
+    "content_hash": "7be70bf052266187012ae202f5760c48"
+  },
+  {
+    "title": "Inside Lucid\u2019s factory, where luxury EVs and robotaxis are born side by side",
+    "normalized": "inside lucid's factory, where luxury evs and robotaxis are born side by side",
+    "content_hash": "85959e695a91f5c9ae6196099ceaf9db"
+  },
+  {
+    "title": "SpaceX recovered Starship and its booster together for the first time",
+    "normalized": "spacex recovered starship and its booster together for the first time",
+    "content_hash": "bf873b05a5f0c792f1773dc6547e8290"
+  },
+  {
+    "title": "The Waymo Wars Are Just Beginning",
+    "normalized": "the waymo wars are just beginning",
+    "content_hash": "c6eba7c1e6eb2cdb31dfda7e87f80504"
+  },
+  {
+    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+    "normalized": "a former student tricked me for a new york times story about ai. he missed the point",
+    "content_hash": "24ce9a061824da14cc6dcfe035832752"
+  },
+  {
+    "title": "There\u2019s Good News and Bad News in Anthropic\u2019s New Open-Source Patch Report",
+    "normalized": "there's good news and bad news in anthropic's new open-source patch report",
+    "content_hash": "bfa0a3badb9d4c100ee1c2168ea95ad0"
+  },
+  {
+    "title": "Silicon Valley\u2019s Most Well-Connected Chip CEO Is Expanding His Empire",
+    "normalized": "silicon valley's most well-connected chip ceo is expanding his empire",
+    "content_hash": "feb3c863c1ddc7a59b77aaed6358c043"
+  },
+  {
+    "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "normalized": "attacker abuses university's firewall in wordpress campaign that scanned over 351,000 sites",
+    "content_hash": "60fac49756ea4272835ca1a0fdeac0b4"
+  },
+  {
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "normalized": "hackers exploit coinbase deposit processing bug to steal corporate funds",
+    "content_hash": "46e95714e2666fa5f20d62f14c547fdf"
+  },
+  {
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "normalized": "adminer fixes critical pre-auth rce flaw, but official docker image still ships vulnerable version",
+    "content_hash": "4d9b1210e9945a99a5d2f97069849cb3"
+  },
+  {
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "normalized": "researcher finds 3 wolfssl client certificate bypasses, all patched with no cves to track",
+    "content_hash": "d33d4f545cb15aa1dd5c5c31ac918b86"
+  },
+  {
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "normalized": "ios certificate flaw could let nearby attackers force iphones to open airdrop pdfs without a tap",
+    "content_hash": "9351faf64f4e9cdd5dfa2f02ca0370bc"
+  },
+  {
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "normalized": "leaked adoptium key used to sign temurin 17 marketplace listing with altered download url",
+    "content_hash": "9285f0b1a02c2c5b910e7444e3bf026d"
   }
 ]
