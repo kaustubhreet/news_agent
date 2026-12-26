@@ -1,105 +1,5 @@
 [
   {
-    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-    "normalized": "autonomous ai hacker targets perplexity, reportedly breaches two other companies",
-    "content_hash": "08e04796fcce3bae80e9876b1ddbdeaf"
-  },
-  {
-    "title": "Dots for ChatGPT Plus",
-    "normalized": "dots for chatgpt plus",
-    "content_hash": "3163b7d1ddbe479c9e3339614e707599"
-  },
-  {
-    "title": "Googlebooks now let you remap Caps Lock",
-    "normalized": "googlebooks now let you remap caps lock",
-    "content_hash": "3e33d45f86b25fa1c0bee6ef9953365f"
-  },
-  {
-    "title": "Google\u2019s easy-to-use mesh router is on sale for nearly a third of its usual price",
-    "normalized": "google's easy-to-use mesh router is on sale for nearly a third of its usual price",
-    "content_hash": "056ffc4508569276b7cb20ea255e9796"
-  },
-  {
-    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "normalized": "openai slapped with a human rights complaint over its climate pollution",
-    "content_hash": "53b06b8fe00aa0aa7721a8e69f422816"
-  },
-  {
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "normalized": "in new sec filing, nvidia faults its own bosses as huang probe continues",
-    "content_hash": "6a0039ef47a19ba70c8bf5315acb01fb"
-  },
-  {
-    "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-    "normalized": "india gives global startup investors a clearer tax playbook after tiger global setback",
-    "content_hash": "77aa272088b4c4e306ec8d6d481d6467"
-  },
-  {
-    "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
-    "normalized": "jensen huang's testimony has made nvidia's mess a lot bigger",
-    "content_hash": "240a3ffaca677b0362cd660c8849cf77"
-  },
-  {
-    "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
-    "normalized": "trump is flip-flopping on jensen huang -- or is he?",
-    "content_hash": "7ef047d15d5c5511bfeeaa87fda7baee"
-  },
-  {
-    "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
-    "normalized": "openai's annualized revenue reportedly hovers at $50b",
-    "content_hash": "3a3a0929a307e17f9f12b79a704a1d13"
-  },
-  {
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "normalized": "openai is restricting its independent evaluators, apollo research exec says",
-    "content_hash": "627902889cb41994d256f77e22f07b1b"
-  },
-  {
-    "title": "No, Amazon didn\u2019t lay off Goodreads\u2019 entire engineering team (just some of them)",
-    "normalized": "no, amazon didn't lay off goodreads' entire engineering team (just some of them)",
-    "content_hash": "ad5e2de54c548fb81a8693a1d3449760"
-  },
-  {
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "normalized": "the biggest obstacle to runaway ai is paying for compute",
-    "content_hash": "7a100b45aff8d343a8f7f4217bf920ed"
-  },
-  {
-    "title": "A former textile factory in Lithuania aims to become Europe\u2019s largest tech campus",
-    "normalized": "a former textile factory in lithuania aims to become europe's largest tech campus",
-    "content_hash": "602bffd851fb581a97615aa3d731ed0c"
-  },
-  {
-    "title": "Jensen Huang\u2019s Testimony Was an Embarrassment",
-    "normalized": "jensen huang's testimony was an embarrassment",
-    "content_hash": "306f9930f6232fc08f466a2d5b7ba7fe"
-  },
-  {
-    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-    "normalized": "tsmc breaks ground on fifth arizona chipmaking plant",
-    "content_hash": "4ab577b0e34fdb60d2a14a34af7bd1d8"
-  },
-  {
-    "title": "Jensen Huang\u2019s testimony does not compute",
-    "normalized": "jensen huang's testimony does not compute",
-    "content_hash": "d89ea33c0c09b9ffbdbbe4512a4c1b63"
-  },
-  {
-    "title": "Momentic builds software tests that adapt as products change",
-    "normalized": "momentic builds software tests that adapt as products change",
-    "content_hash": "4ca2766a340ac343de696823c77ed270"
-  },
-  {
-    "title": "House Panels Release Jensen Huang Transcript on Chip Diversion",
-    "normalized": "house panels release jensen huang transcript on chip diversion",
-    "content_hash": "4421c161630219cac881812d4fbe4469"
-  },
-  {
-    "title": "NVIDIA Expected to Delay Quarterly Filing After CFO Reassurance",
-    "normalized": "nvidia expected to delay quarterly filing after cfo reassurance",
-    "content_hash": "24a8a57a1066a2e7d12f3a9aaa777865"
-  },
-  {
     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
     "normalized": "tsmc adds $100b to arizona factory because everyone is thirsty for chips",
     "content_hash": "c84411d9b161799309e809fdcb16d162"
@@ -2498,5 +2398,105 @@
     "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
     "normalized": "leaked adoptium key used to sign temurin 17 marketplace listing with altered download url",
     "content_hash": "9285f0b1a02c2c5b910e7444e3bf026d"
+  },
+  {
+    "title": "Google, Meta publish their environmental footprint. OpenAI, Anthropic don't",
+    "normalized": "google, meta publish their environmental footprint. openai, anthropic don't",
+    "content_hash": "e54b79702fabea2ccddec047dbf3b539"
+  },
+  {
+    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "normalized": "turns out openai's agents going rogue and creating a daughter was bologna",
+    "content_hash": "b365770c46ab261ad3ceeb675e117279"
+  },
+  {
+    "title": "Zerostack, the lightweight coding agent supports OpenAI subscriptions",
+    "normalized": "zerostack, the lightweight coding agent supports openai subscriptions",
+    "content_hash": "424537942cf5dfaf1e4ff88cb3bccd87"
+  },
+  {
+    "title": "2.7B brain-inspired LLM runs at 100 tok/s using just 2.5 watts",
+    "normalized": "2.7b brain-inspired llm runs at 100 tok/s using just 2.5 watts",
+    "content_hash": "9bfed2612e317e2813962a53aaf3dda4"
+  },
+  {
+    "title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
+    "normalized": "alipay's owner ant group released an ai model that ban anthropic from using it",
+    "content_hash": "7fb79d39a0ab914982f305759c2e9526"
+  },
+  {
+    "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
+    "normalized": "google gemini ai gems are becoming skills--and they're free for everyone to use",
+    "content_hash": "8043d4a54f223d978427a17df6edf6de"
+  },
+  {
+    "title": "You\u2019ll Need to Update Your Phone More Often Now",
+    "normalized": "you'll need to update your phone more often now",
+    "content_hash": "07f518549ad43ea83d927596633bd575"
+  },
+  {
+    "title": "Google Stitch Skills",
+    "normalized": "google stitch skills",
+    "content_hash": "ddddd7cc5219dcae3a9c62eb4052b2b5"
+  },
+  {
+    "title": "GPT-6.2 Cyber",
+    "normalized": "gpt-6.2 cyber",
+    "content_hash": "04543c2ec8489ad54ae03280ce68058d"
+  },
+  {
+    "title": "Google Flow Agent",
+    "normalized": "google flow agent",
+    "content_hash": "a5b0be8c6f94e3202ad40b518ef83862"
+  },
+  {
+    "title": "One company says Congress just gave it a green light for deep-sea mining",
+    "normalized": "one company says congress just gave it a green light for deep-sea mining",
+    "content_hash": "75d493a4d53030dd40844e22353c4f13"
+  },
+  {
+    "title": "Show HN: ABS Core \u2013 deny AI agent actions before execution, signed receipts",
+    "normalized": "show hn: abs core - deny ai agent actions before execution, signed receipts",
+    "content_hash": "bfba46a3c3c40b61c9dcf31d2e409a6e"
+  },
+  {
+    "title": "Lobe Market \u2013 deterministic multi-agent evolution, no LLM-as-judge",
+    "normalized": "lobe market - deterministic multi-agent evolution, no llm-as-judge",
+    "content_hash": "e060ef44c0ac7e03c95bd5018e99a2ef"
+  },
+  {
+    "title": "Show HN: Airgap \u2013 Let your agent run anything, just not on your machine",
+    "normalized": "show hn: airgap - let your agent run anything, just not on your machine",
+    "content_hash": "7f2db4186e838c014aa57a704cc65682"
+  },
+  {
+    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+    "normalized": "what language model agents can infer from the weights of dna and protein models",
+    "content_hash": "bcadecc15ee5a838f98ee5e5f3a7d0a2"
+  },
+  {
+    "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+    "normalized": "material: a virtual characterization engineer for short fiber-reinforced composites",
+    "content_hash": "209cc99dfa5b071518d70d3e08a34503"
+  },
+  {
+    "title": "Agentic AI in Project Management",
+    "normalized": "agentic ai in project management",
+    "content_hash": "39f59b56aedfe66d868375e40b5e0475"
+  },
+  {
+    "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
+    "normalized": "from netlist to schematic: a cdk with ai reasoning and ai-native tools",
+    "content_hash": "2fd697e1f9d312b24faca2f54d5127ca"
+  },
+  {
+    "title": "Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance",
+    "normalized": "code migration benchmark: evaluating ai models' autonomous code migration performance",
+    "content_hash": "480555e238bb37bf960cc5032e0b033f"
+  },
+  {
+    "title": "Adaptive Macro Learning",
+    "normalized": "adaptive macro learning",
+    "content_hash": "1421f339d2c43108b3063e3d6feabe3a"
   }
 ]
