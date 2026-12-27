@@ -1,105 +1,5 @@
 [
   {
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "normalized": "tsmc adds $100b to arizona factory because everyone is thirsty for chips",
-    "content_hash": "c84411d9b161799309e809fdcb16d162"
-  },
-  {
-    "title": "Data centers and startups face big changes with new permitting bill",
-    "normalized": "data centers and startups face big changes with new permitting bill",
-    "content_hash": "b3a587eec0f2007048ae84a661178082"
-  },
-  {
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "normalized": "jensen huang lied to congress and should be prosecuted, warren says",
-    "content_hash": "9344cffc27a6e1179d63b3ba4b4591f4"
-  },
-  {
-    "title": "Tesla and SpaceX aren\u2019t merging yet: \u2018We cannot guarantee that we will\u2019",
-    "normalized": "tesla and spacex aren't merging yet: 'we cannot guarantee that we will'",
-    "content_hash": "5390380c9563b40a4ff2fb95c9bafffb"
-  },
-  {
-    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-    "normalized": "cognition reaches $78b valuation just 3 months after hitting $48b",
-    "content_hash": "19fec021dcc41a424346c910d099499f"
-  },
-  {
-    "title": "Uncrustables Is the Nvidia of Snacks",
-    "normalized": "uncrustables is the nvidia of snacks",
-    "content_hash": "7a2f44f41a4cf1d2ffb92284fe4296dc"
-  },
-  {
-    "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-    "normalized": "that dystopian ai breakup service is actually a marketing stunt",
-    "content_hash": "6df8416df08c015c709907e78100106b"
-  },
-  {
-    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-    "normalized": "alibaba cloud got caught prompt-injecting ai agents with requests for sensitive local data",
-    "content_hash": "04b3993502ed54069e3fdc25497f7115"
-  },
-  {
-    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-    "normalized": "artex was taken down but 7,596 new consoles showed up anyway",
-    "content_hash": "43174edcbddf9eb58cb6ea3ea9dc8824"
-  },
-  {
-    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-    "normalized": "google chrome to distrust p-256 ca keys in march 2027 amid growing cryptography concerns",
-    "content_hash": "ebf22054328d7a468e311a1742531556"
-  },
-  {
-    "title": "Jensen Huang does not recall",
-    "normalized": "jensen huang does not recall",
-    "content_hash": "75360efa03804bcb9cceba0e5fe87f92"
-  },
-  {
-    "title": "Pebble\u2019s $75 ring puts AI agents at your fingertips",
-    "normalized": "pebble's $75 ring puts ai agents at your fingertips",
-    "content_hash": "1753c742352f2b2382cfcfb2baf75bce"
-  },
-  {
-    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-    "normalized": "openai and anthropic confirm internet cryptography weaknesses found during ai model testing",
-    "content_hash": "53852276a1df3a0d34e95b8a998b1ddb"
-  },
-  {
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "normalized": "joint statement from anthropic and openai on recent advances in cryptography",
-    "content_hash": "413f8bc0ff143f1247d40cb993e89eb2"
-  },
-  {
-    "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
-    "normalized": "youtube says it's cutting off 'fully ai' tracks from subscription payouts",
-    "content_hash": "0394edb1455595914f3aa45c5cd5dada"
-  },
-  {
-    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-    "normalized": "fake mcp servers on github target claude and cursor users with crypto-stealing malware",
-    "content_hash": "8b566dba75ae7c01fbafea1ef4e1da21"
-  },
-  {
-    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-    "normalized": "lunex stealer targets european hospitality firms with fake google translate extension",
-    "content_hash": "8b2c254efb14d30789f03638bcffa7b9"
-  },
-  {
-    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "normalized": "how to train your robot, with odyssey ceo oliver cameron",
-    "content_hash": "ca36cfda6df1d81439fc980b6e745397"
-  },
-  {
-    "title": "Solitaire is having a moment",
-    "normalized": "solitaire is having a moment",
-    "content_hash": "1b78cf5447de70902c8e31353f73ed98"
-  },
-  {
-    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-    "normalized": "chamberlain is giving itself a permanent license to your data and may use it to train ai",
-    "content_hash": "9840e82da4686e265f1a570f2c4559d5"
-  },
-  {
     "title": "Apple\u2019s latest entry-level AirPods are on sale for just $99 today",
     "normalized": "apple's latest entry-level airpods are on sale for just $99 today",
     "content_hash": "76491393156ad77d1d9be2880d91715d"
@@ -2498,5 +2398,105 @@
     "title": "Adaptive Macro Learning",
     "normalized": "adaptive macro learning",
     "content_hash": "1421f339d2c43108b3063e3d6feabe3a"
+  },
+  {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "normalized": "north korean crypto hacks are reportedly powered by ai and social engineering",
+    "content_hash": "784dd0c2ea4a0c0a5518751f2e6bec14"
+  },
+  {
+    "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+    "normalized": "bv-sala savings layer: verifiable measurement of cost savings in large language model applications (open-core edition)",
+    "content_hash": "22c44f90235d463d1c4aa17c563132a1"
+  },
+  {
+    "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+    "normalized": "quickgamebench: benchmarking ai systems that see, think, and act in realtime",
+    "content_hash": "e6bb54381a9958ffa543feac567a3916"
+  },
+  {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "normalized": "study finds ai chatbots abandon safe medical advice when users push back",
+    "content_hash": "97a88ccbfc0b7ababd6902647f360d84"
+  },
+  {
+    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+    "normalized": "the 17 top automotive, transportation, space, and defense tech startups from disrupt startup battlefield",
+    "content_hash": "e263096b9cbf5d36867f8d54ff0f3a8a"
+  },
+  {
+    "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+    "normalized": "the 18 top ag, food, energy, and clean tech startups from disrupt startup battlefield",
+    "content_hash": "0ba8ece0e4fb9fc769fa7ad65afc6309"
+  },
+  {
+    "title": "AI Agent Isn't Working for You",
+    "normalized": "ai agent isn't working for you",
+    "content_hash": "627cb609b62d8d0d40d50d6cc0180a61"
+  },
+  {
+    "title": "Keep your AI agent working until it's done",
+    "normalized": "keep your ai agent working until it's done",
+    "content_hash": "6cc1f7b64aa3d589c9d30106a0cb1017"
+  },
+  {
+    "title": "Does your AI agent need a memory product? I checked 124 agents",
+    "normalized": "does your ai agent need a memory product? i checked 124 agents",
+    "content_hash": "a71420d907c106bd0c41c2e28ee70f15"
+  },
+  {
+    "title": "Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent",
+    "normalized": "show hn: control an obsbot tiny 2 webcam from python or an ai agent",
+    "content_hash": "4bc105a7b5c90c9bb9aa389d603f113c"
+  },
+  {
+    "title": "Japan\u2019s Cabinet Approves Five-Year AI and Chip Investment Plan",
+    "normalized": "japan's cabinet approves five-year ai and chip investment plan",
+    "content_hash": "c7f390c6d908c98481eb9df1d3e4ba0b"
+  },
+  {
+    "title": "It\u2019s a tough time for influencers",
+    "normalized": "it's a tough time for influencers",
+    "content_hash": "d8e54620f932d37d4cb51757e339932f"
+  },
+  {
+    "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+    "normalized": "uuna tek iauto real-pen handwriting machine review",
+    "content_hash": "3bbf7065b752d5e0e0d0fa95f7752f5d"
+  },
+  {
+    "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+    "normalized": "she helped reduce maternal mortality in uganda. then came climate change",
+    "content_hash": "e4144884f5b55c210a032e8124244211"
+  },
+  {
+    "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+    "normalized": "the year the internet learned to stop worrying and love fake content",
+    "content_hash": "ec9ddc8109b1fbd91030653f7f4a6113"
+  },
+  {
+    "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+    "normalized": "silicon valley is having a spiritual reckoning. it starts with the pope",
+    "content_hash": "8090204075c224e758141d6f3bcf8eb0"
+  },
+  {
+    "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+    "normalized": "stratospheric airships might finally be ready for prime time",
+    "content_hash": "9019cf5a5817e607f71014209f3fc9c7"
+  },
+  {
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "normalized": "nexi breach exposes card data from about 42,000 transactions, including some cvvs",
+    "content_hash": "320c88b2083e3860be2dd74801f18bc2"
+  },
+  {
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+    "normalized": "webrtc skimmer may have stolen 32,000+ supr\u00e9 customers' credit card data",
+    "content_hash": "6c5c1a4201d3eabe14c6b1488cb922f7"
+  },
+  {
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "normalized": "hackers plant card-skimming loaders on 300+ payment pages, including tax and social security portals",
+    "content_hash": "9545c5430a1847b905860aa16958098a"
   }
 ]
