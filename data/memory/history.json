@@ -1,80 +1,5 @@
 [
   {
-    "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-    "normalized": "google ai releases medgemma 2: open medical ai model with tool calling",
-    "content_hash": "877c2dc142f511303207d94960f18b08"
-  },
-  {
-    "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
-    "normalized": "nvidia open-sources kumo engine to train gnns on relational databases",
-    "content_hash": "f0c32f8379b37c0a4508d9face288d8e"
-  },
-  {
-    "title": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
-    "normalized": "ai agent memory explained: trimming vs. summarization with the openai api",
-    "content_hash": "15287ef888ade7de4bd1eeb92da2b18f"
-  },
-  {
-    "title": "Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline",
-    "normalized": "enterprise rag advent calendar: 24 days to shape a perfect pipeline",
-    "content_hash": "e00879996a8557554ccd3d1aa11bd00b"
-  },
-  {
-    "title": "Anthropic and OpenAI Move Up Post-Quantum Migration After AI Discoveries",
-    "normalized": "anthropic and openai move up post-quantum migration after ai discoveries",
-    "content_hash": "856644d881d3ce026136acef58ba252c"
-  },
-  {
-    "title": "NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses",
-    "normalized": "nvidia delays 10-q over financial reporting control weaknesses",
-    "content_hash": "bc4776147c6a2c1fc3d8bd1dfb0268fa"
-  },
-  {
-    "title": "Second Circuit Clears Amended DMCA Claim Against OpenAI to Proceed",
-    "normalized": "second circuit clears amended dmca claim against openai to proceed",
-    "content_hash": "ccda42ece600e5f5f543382d372201e8"
-  },
-  {
-    "title": "Anthropic Shares Loss Curve and Proposes Multi-Metric AI Pacing",
-    "normalized": "anthropic shares loss curve and proposes multi-metric ai pacing",
-    "content_hash": "d2c6ae1c12ab55a1f58a571066bd77ef"
-  },
-  {
-    "title": "OpenAI Announces ChatGPT Enterprise Discounts for California Agencies",
-    "normalized": "openai announces chatgpt enterprise discounts for california agencies",
-    "content_hash": "21b2f2dcc48dddfdc5ff0fe04dae9de2"
-  },
-  {
-    "title": "Google Research Uses Gradient Amplification to Skip Rationale Warmups",
-    "normalized": "google research uses gradient amplification to skip rationale warmups",
-    "content_hash": "828c94c432f75f41315c4aa94f336f06"
-  },
-  {
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
-    "normalized": "openai and anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
-    "content_hash": "a3e6997d180f586344f1d986ae5492c0"
-  },
-  {
-    "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
-    "normalized": "openai and anthropic found 'weaknesses' in internet cryptography",
-    "content_hash": "ebb7cd5df9725f3cd843bf3df168d0af"
-  },
-  {
-    "title": "Checking if \"GPTBot\" and \"ClaudeBot\" requests come from OpenAI and Anthropic",
-    "normalized": "checking if \"gptbot\" and \"claudebot\" requests come from openai and anthropic",
-    "content_hash": "e884481bfd4053d78a22c4cd13051e69"
-  },
-  {
-    "title": "Tell HN: OpenAI, please consider open-sourcing old models",
-    "normalized": "tell hn: openai, please consider open-sourcing old models",
-    "content_hash": "2c318696d0deb78a499a925da2f2975a"
-  },
-  {
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "normalized": "brooklyn art space faces backlash after hosting palantir holiday party",
-    "content_hash": "a6b4115b668b794c7fb46c65f0b04f91"
-  },
-  {
     "title": "Fortnite launches its \u2018next era\u2019 with a new way to play",
     "normalized": "fortnite launches its 'next era' with a new way to play",
     "content_hash": "cab7cc466dabd1a2ff65e1f7b6c3a8a0"
@@ -2498,5 +2423,80 @@
     "title": "Vodafone says cyberattack affected \u2018limited information about some customers\u2019",
     "normalized": "vodafone says cyberattack affected 'limited information about some customers'",
     "content_hash": "173539155a8d73136085d3d059a22e69"
+  },
+  {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+    "normalized": "trump warns republicans that chip export bill would make attack on taiwan 'inevitable'",
+    "content_hash": "c64e0e16b1bcea51637876a9931a3f34"
+  },
+  {
+    "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+    "normalized": "google says it's adding guardrails to prevent gemini from weakening cryptography",
+    "content_hash": "9f26747ea6303415fd8b89bee67632d3"
+  },
+  {
+    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+    "normalized": "anthropic engineer argues claude should have conditional lethal authority",
+    "content_hash": "cee075f24df79748763fe20d9085a50c"
+  },
+  {
+    "title": "Show HN: A 3D fashion show where your coding agent builds your character",
+    "normalized": "show hn: a 3d fashion show where your coding agent builds your character",
+    "content_hash": "487fb07f9cdb87e95c2e9a54960e9469"
+  },
+  {
+    "title": "Show HN: Free your agent out of its sandbox CTF",
+    "normalized": "show hn: free your agent out of its sandbox ctf",
+    "content_hash": "30ff38778504a5e7c67616f7d88578e3"
+  },
+  {
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "normalized": "anthropic engineer confirms putting a trojan in claude desktop",
+    "content_hash": "844b681cc283b98599c416bba5b2b6d8"
+  },
+  {
+    "title": "VeXov \u2013 Zero-login chip-to-130kW-rack, photonics, and local LLM sizer",
+    "normalized": "vexov - zero-login chip-to-130kw-rack, photonics, and local llm sizer",
+    "content_hash": "90b9cf046e875296cb5c575744ec9b65"
+  },
+  {
+    "title": "BurnGuard \u2013 a local circuit breaker for runaway AI coding agent spend",
+    "normalized": "burnguard - a local circuit breaker for runaway ai coding agent spend",
+    "content_hash": "b0a08391b36f53d64f18ae346d6c3ac0"
+  },
+  {
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "normalized": "anthropic engineer: \"claude should be allowed to kill in some circumstances\"",
+    "content_hash": "303483e4102d199a45b941a0fa3727a8"
+  },
+  {
+    "title": "AI agent automated low commission delivery app",
+    "normalized": "ai agent automated low commission delivery app",
+    "content_hash": "c0486fa75239527125cabb1c655af047"
+  },
+  {
+    "title": "Covenant-72B: Pre-Training a 72B LLM with Trustless Peers Over-the-Internet",
+    "normalized": "covenant-72b: pre-training a 72b llm with trustless peers over-the-internet",
+    "content_hash": "d00103bf4e95f859cd587f2315359ef8"
+  },
+  {
+    "title": "Show HN: Pass decisions between AI agent sessions (Claude Code and Copilot)",
+    "normalized": "show hn: pass decisions between ai agent sessions (claude code and copilot)",
+    "content_hash": "e169af975b6cfade25b8924ef8b3963a"
+  },
+  {
+    "title": "LLM-Written Transformers for Long Algorithmic Reasoning",
+    "normalized": "llm-written transformers for long algorithmic reasoning",
+    "content_hash": "8ab98092c3986df8e0f411b813685dea"
+  },
+  {
+    "title": "Tired of doomscrolling? Try these apps instead",
+    "normalized": "tired of doomscrolling? try these apps instead",
+    "content_hash": "7d5063e71d937361f9aa5b168b334963"
+  },
+  {
+    "title": "Elizabeth Holmes has a new legal team",
+    "normalized": "elizabeth holmes has a new legal team",
+    "content_hash": "e6ad0dd5f0f1a06688c04fc98a97f541"
   }
 ]
