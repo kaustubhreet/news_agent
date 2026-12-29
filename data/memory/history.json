@@ -1,30 +1,5 @@
 [
   {
-    "title": "LLM Serv on CPU-Only K8s:How Prefix-Affinity Routing Cut Time to First Token 15x",
-    "normalized": "llm serv on cpu-only k8s:how prefix-affinity routing cut time to first token 15x",
-    "content_hash": "51ccde506535889eabe562a672a65f78"
-  },
-  {
-    "title": "With 23 new launches, undergrad quantum labs now number 46",
-    "normalized": "with 23 new launches, undergrad quantum labs now number 46",
-    "content_hash": "d35039e7214439c88ee941fcb0ec0d77"
-  },
-  {
-    "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
-    "normalized": "xgimi elfin flip 4k projector review: impressive picture quality in a compact package",
-    "content_hash": "38d0c91314e4e23221055195d57a6080"
-  },
-  {
-    "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-    "normalized": "8 more iphone duo apps that put its foldable screen to good use",
-    "content_hash": "69c3eaa48e5a7463a9ab60780a16221c"
-  },
-  {
-    "title": "Yo is back to remind us of a time when the internet was fun",
-    "normalized": "yo is back to remind us of a time when the internet was fun",
-    "content_hash": "725b9ad2a6f989d370e2f81b3dc2c0dd"
-  },
-  {
     "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
     "normalized": "vagueposting is fueling ai-related encryption panic",
     "content_hash": "2dd8c57f279d7b4815c3a020bd4c124e"
@@ -2498,5 +2473,30 @@
     "title": "Linux man-pages are no longer maintained due to lack of funding",
     "normalized": "linux man-pages are no longer maintained due to lack of funding",
     "content_hash": "1517865469921f65579536e77a85bf50"
+  },
+  {
+    "title": "The Most Dangerous People on the Internet in 2026",
+    "normalized": "the most dangerous people on the internet in 2026",
+    "content_hash": "1a068b1ab5210e585ba8d5cc50f1fa47"
+  },
+  {
+    "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+    "normalized": "the best air quality monitor for outdoors and indoors in 2026",
+    "content_hash": "becb952842b7fb698e0d420548ca54cb"
+  },
+  {
+    "title": "Vibe Printing Is the Future of Manufacturing",
+    "normalized": "vibe printing is the future of manufacturing",
+    "content_hash": "e7cfc870c20a12328970983a82db48a9"
+  },
+  {
+    "title": "It\u2019s Official. I\u2019m a Widget Guy Now",
+    "normalized": "it's official. i'm a widget guy now",
+    "content_hash": "f58430aee3956e681306e96c486123da"
+  },
+  {
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "normalized": "halo confirms hackers are exploiting halo2shell on unpatched self-hosted halopsa servers",
+    "content_hash": "9e8740e1c8f7504bfe4e23631f7a721d"
   }
 ]
