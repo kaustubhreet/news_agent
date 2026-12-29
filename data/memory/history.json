@@ -1,80 +1,5 @@
 [
   {
-    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-    "normalized": "vagueposting is fueling ai-related encryption panic",
-    "content_hash": "2dd8c57f279d7b4815c3a020bd4c124e"
-  },
-  {
-    "title": "Dyson\u2019s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-    "normalized": "dyson's leaking camerajet toothbrush is back, and we now know why it failed",
-    "content_hash": "2dbb628f9b3d653b2f3f28b1ab122297"
-  },
-  {
-    "title": "AI Kids Toys Are Close to Extinction This Christmas",
-    "normalized": "ai kids toys are close to extinction this christmas",
-    "content_hash": "02ad4801aa15696638290b8a398bd1ce"
-  },
-  {
-    "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-    "normalized": "ai-generated math is littered with problems. humans are trying to fix it with ai",
-    "content_hash": "50af2bc0bd34f598932f155937a1953c"
-  },
-  {
-    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-    "normalized": "fbi warns hackers are using autonomous ai to attack government and critical infrastructure",
-    "content_hash": "286d318bdfe173081da5655b120b5899"
-  },
-  {
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "normalized": "vibe-coding startup anything shuts down its ai app builder a year after reaching $100m valuation",
-    "content_hash": "9b58519073506e8726994eb0a321b46f"
-  },
-  {
-    "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
-    "normalized": "attorney general todd blanche doesn't think nvidia committed any crimes",
-    "content_hash": "42b42370aa7fc6822a33e5acb51a549e"
-  },
-  {
-    "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
-    "normalized": "pangram ceo says we should 'not pretend' its ai detector is 'infallible'",
-    "content_hash": "43ef0c0c4d1ef7c87bd75b739f5db43f"
-  },
-  {
-    "title": "Apple could build an App Store for AI agents",
-    "normalized": "apple could build an app store for ai agents",
-    "content_hash": "d85b7518525d89bebf9231f99975121f"
-  },
-  {
-    "title": "Framework\u2019s Laptop 12 is still flawed but it\u2019s more fun with Linux",
-    "normalized": "framework's laptop 12 is still flawed but it's more fun with linux",
-    "content_hash": "c51a94feda604c06f661f00a65767da3"
-  },
-  {
-    "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
-    "normalized": "co-locate llm inference and training on shared gpus with nvidia mps",
-    "content_hash": "b6259d33874a9eedf443c5a74f9281cf"
-  },
-  {
-    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai\u2019s role in scaling robotaxis",
-    "normalized": "techcrunch mobility: motional ceo on zoox, ai, and hyundai's role in scaling robotaxis",
-    "content_hash": "7e5bc3240cc15c69e1017872c837af2b"
-  },
-  {
-    "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
-    "normalized": "this open-source alternative could give nvidia's dlss a run for its money",
-    "content_hash": "a40dd406b6a8bca3a4f2bf31d2c81149"
-  },
-  {
-    "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-    "normalized": "trump reportedly used tiktok settlement to fund dc arch and ballroom projects",
-    "content_hash": "97740379500f3f7d21105a95ad2ed20e"
-  },
-  {
-    "title": "YouTube is demonetizing AI music",
-    "normalized": "youtube is demonetizing ai music",
-    "content_hash": "59c218d717af04309bff4ce956959d82"
-  },
-  {
     "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
     "normalized": "github commit history exposes 80,409 espionage commands from chinese-speaking hackers",
     "content_hash": "c24916e7e07e77567f8274887a14882f"
@@ -2498,5 +2423,80 @@
     "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
     "normalized": "halo confirms hackers are exploiting halo2shell on unpatched self-hosted halopsa servers",
     "content_hash": "9e8740e1c8f7504bfe4e23631f7a721d"
+  },
+  {
+    "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+    "normalized": "nvidia's biggest startup bets since 2023, from ai labs to robots",
+    "content_hash": "d8b4303951b9f6dcaa71c4bcb8dff504"
+  },
+  {
+    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "normalized": "the 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from disrupt startup battlefield",
+    "content_hash": "21c25bf1ac05092f2050a0f1a3899c43"
+  },
+  {
+    "title": "NVIDIA Open Computer Agent (NOCA)",
+    "normalized": "nvidia open computer agent (noca)",
+    "content_hash": "fbb3a552a7a08ff6e439ac35ed6ce148"
+  },
+  {
+    "title": "Pallone Schedules House Hearing with Five Frontier AI CEOs",
+    "normalized": "pallone schedules house hearing with five frontier ai ceos",
+    "content_hash": "4119a6426e38ae50122b45733e7eec6e"
+  },
+  {
+    "title": "Why nuclear startups are supersizing their small modular reactors",
+    "normalized": "why nuclear startups are supersizing their small modular reactors",
+    "content_hash": "b7b7dd96fedd219f45d0f6e5d3736daa"
+  },
+  {
+    "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+    "normalized": "the 20 top cybersecurity, government, legal, and regulatory startups from disrupt startup battlefield",
+    "content_hash": "290c8772332677fcb7a5ac3894afb2be"
+  },
+  {
+    "title": "The Worst Hacks of 2026",
+    "normalized": "the worst hacks of 2026",
+    "content_hash": "0cdb069b1fb9d92bd735bb07e6fb5e18"
+  },
+  {
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "normalized": "google confirms hackers stole gemini 4 ai model code in christmas cyberattack",
+    "content_hash": "55190bf34780699853f112b82f6813a0"
+  },
+  {
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "normalized": "anthropic removes hidden claude desktop fingerprinting module, disables similar android and ios code",
+    "content_hash": "ca778e2b5390b03df8148dce8616b31e"
+  },
+  {
+    "title": "A Defensive Framework to Mitigate Agentic Attacks",
+    "normalized": "a defensive framework to mitigate agentic attacks",
+    "content_hash": "e2520aae8fe78a1b1ef51a3437719390"
+  },
+  {
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "normalized": "hackers exploit cvss 10.0 bytedance ui-tars flaw still unpatched in 3 npm packages",
+    "content_hash": "ca1a33365a2cbc8a83264f7eb3adb6b9"
+  },
+  {
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "normalized": "what happens when security teams give ai a goal instead of a task",
+    "content_hash": "6165709d2470fd372cf1d260b020ab47"
+  },
+  {
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "normalized": "react2shell attacker steals litellm master key, creates virtual key with $1 million budget",
+    "content_hash": "d7f6d4fa06ec9f02ac2f9ddb7e22a047"
+  },
+  {
+    "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+    "normalized": "elon musk, mark zuckerberg and sam altman will testify in congress about ai safety",
+    "content_hash": "bed555f338a4ea603c870fb97811ba89"
+  },
+  {
+    "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+    "normalized": "the aeon pro is an elite controller for the gamer who has everything else",
+    "content_hash": "599d4f1f7971cbaa927741fa45a89ff1"
   }
 ]
