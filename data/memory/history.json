@@ -1,55 +1,5 @@
 [
   {
-    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-    "normalized": "github commit history exposes 80,409 espionage commands from chinese-speaking hackers",
-    "content_hash": "c24916e7e07e77567f8274887a14882f"
-  },
-  {
-    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-    "normalized": "new unpatched zimbra flaw lets hackers keep mailbox access even after password resets",
-    "content_hash": "8efff61d506df9636158071f46c2e348"
-  },
-  {
-    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-    "normalized": "hackers target acronis backup plugin for cpanel and whm in active exploitation campaign",
-    "content_hash": "bd360e0339c0415f3c045907e8e5b352"
-  },
-  {
-    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-    "normalized": "threatsday: ai attacks hit 100+ firms, gpu root exploit, hackers hack hackers + 17 more stories",
-    "content_hash": "cbafc0232a8061d34f9fa72ceb0f7134"
-  },
-  {
-    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-    "normalized": "8 malicious pypi packages use python dependencies as keys to unlock hidden malware",
-    "content_hash": "af8ede46c6fc1d36216b4c8e9691b116"
-  },
-  {
-    "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
-    "normalized": "nvidia's secret deal with beijing regulators helped chinese ai labs catch up",
-    "content_hash": "9a3bbf585d180cef88bcd84435f04838"
-  },
-  {
-    "title": "Bezos\u2019 Blue Origin raises $10B from a who\u2019s who of Silicon Valley and Wall Street",
-    "normalized": "bezos' blue origin raises $10b from a who's who of silicon valley and wall street",
-    "content_hash": "184b29d63e26eb97a91b8ca431803a50"
-  },
-  {
-    "title": "Nvidia, OpenAI, Microsoft, Notion open letter about open-context",
-    "normalized": "nvidia, openai, microsoft, notion open letter about open-context",
-    "content_hash": "5cea1f7cbea6091447cc5684037c1879"
-  },
-  {
-    "title": "OpenAI Commits to Interoperable Context Standards for AI Agents",
-    "normalized": "openai commits to interoperable context standards for ai agents",
-    "content_hash": "8fccf40b5bfafb7c485c253024a36799"
-  },
-  {
-    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "normalized": "openai seeks to dismiss school shooting lawsuits as judge rejects bid to seal chatgpt conversations",
-    "content_hash": "d5bd102756fc88b6b96330ad788e2a10"
-  },
-  {
     "title": "Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker",
     "normalized": "show hn: tellgan openai and anthropic token/cost tracker",
     "content_hash": "77b71031cef31d0471f1fe488fe7a138"
@@ -2498,5 +2448,55 @@
     "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
     "normalized": "the aeon pro is an elite controller for the gamer who has everything else",
     "content_hash": "599d4f1f7971cbaa927741fa45a89ff1"
+  },
+  {
+    "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+    "normalized": "the 18 top logistics and industrial startups from disrupt startup battlefield",
+    "content_hash": "cd74af386323b4177bd9f74246a7f05b"
+  },
+  {
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "normalized": "ai will get cheaper to use, and pricier to build, in 2027",
+    "content_hash": "27984ac4976f53e4a4c8b002427da5cb"
+  },
+  {
+    "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+    "normalized": "the 31 top enterprise, human resources, and recruiting startups from disrupt startup battlefield",
+    "content_hash": "716c10945949a1aa745b8484559cacbe"
+  },
+  {
+    "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+    "normalized": "ai's gift to workers in 2027 could be more security holes to patch",
+    "content_hash": "b082ef9e895e2e69234af8bdd383d709"
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "normalized": "can a word-guessing game keep ai under control?",
+    "content_hash": "4c08fa432b24bf145f4c6465c85010e8"
+  },
+  {
+    "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+    "normalized": "ai agents are destroying online privacy in entirely new ways",
+    "content_hash": "65eb278c8074d531e1f6519c5e96381a"
+  },
+  {
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "normalized": "new macos rpg stealer poses as chrome update to steal passwords and hijack browser sessions",
+    "content_hash": "5b1ef8ae87adc35a83af23a1cee24cf3"
+  },
+  {
+    "title": "Trump signs ban on prediction market gambling involving war and death",
+    "normalized": "trump signs ban on prediction market gambling involving war and death",
+    "content_hash": "61fffbcdd3a6631e2377d077a4a4210b"
+  },
+  {
+    "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "normalized": "snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "content_hash": "275468559a87d61697f64275064e5bee"
+  },
+  {
+    "title": "SwitchBot\u2019s new AI Art Frame made me rethink color E Ink",
+    "normalized": "switchbot's new ai art frame made me rethink color e ink",
+    "content_hash": "68dd1eecbbf45d4fc155d490d55ce571"
   }
 ]
