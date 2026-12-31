@@ -1,80 +1,5 @@
 [
   {
-    "title": "Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker",
-    "normalized": "show hn: tellgan openai and anthropic token/cost tracker",
-    "content_hash": "77b71031cef31d0471f1fe488fe7a138"
-  },
-  {
-    "title": "Google engineers build production AI agent loops",
-    "normalized": "google engineers build production ai agent loops",
-    "content_hash": "2e13a5e39ad2f1f0c96fbcc12a052e3a"
-  },
-  {
-    "title": "Nvidia\u2019s Confidential Mellanox Terms Draw Export-Control Scrutiny",
-    "normalized": "nvidia's confidential mellanox terms draw export-control scrutiny",
-    "content_hash": "a92300b2c06adfe40c6edb5f03961a5f"
-  },
-  {
-    "title": "Instinct and DoorDash team up for agent-led deliveries",
-    "normalized": "instinct and doordash team up for agent-led deliveries",
-    "content_hash": "25342cc1d33f47d48e9a78a79330d4a5"
-  },
-  {
-    "title": "Jensen Huang and Nvidia\u2019s Top Lawyer Can\u2019t Get Their Stories Straight",
-    "normalized": "jensen huang and nvidia's top lawyer can't get their stories straight",
-    "content_hash": "010ec8ab884a57aec16c865acdcd6ba5"
-  },
-  {
-    "title": "The Potential Case\u2014Sorry, Cases\u2014Against Jensen Huang",
-    "normalized": "the potential case--sorry, cases--against jensen huang",
-    "content_hash": "ded6c9a839b18f3b9f76edab804fb727"
-  },
-  {
-    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-    "normalized": "ai-assisted hacker breaches apereo cas servers, steals about 9,000 mfa secrets",
-    "content_hash": "4a2e5ed843ebcb719dfc223e51d762d4"
-  },
-  {
-    "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
-    "normalized": "nvidia's agreement with a chinese regulator reportedly ran deeper than huang's testimony let on",
-    "content_hash": "96e0c728ae105e32bb62b27629a20398"
-  },
-  {
-    "title": "Ask HN: Where OpenAI's planned Git repository went?",
-    "normalized": "ask hn: where openai's planned git repository went?",
-    "content_hash": "79f3e34515a991e0caf73cca101e32cc"
-  },
-  {
-    "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
-    "normalized": "nomi-mem: hippocampus-neocortex-inspired sparse-dense memory self-organization for llm agents",
-    "content_hash": "0f78e7fc12c54b4d2f3d175a3227c362"
-  },
-  {
-    "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
-    "normalized": "unlabeled prompt optimization through multi-agent clustering of execution trajectories",
-    "content_hash": "5d795a6cd60210d0f5e53a2ae4240a4e"
-  },
-  {
-    "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
-    "normalized": "awe-bench: evaluating how reliably llm agents edit language model weights",
-    "content_hash": "98daa1592ca371c5709e475c2ad050b5"
-  },
-  {
-    "title": "NVIDIA Demonstrates Block-Generating Sigma Models at NeurIPS",
-    "normalized": "nvidia demonstrates block-generating sigma models at neurips",
-    "content_hash": "26db59c3f741421fbe77140b79d557a6"
-  },
-  {
-    "title": "Vance Urges Congress to Strengthen AI Chip Export Controls",
-    "normalized": "vance urges congress to strengthen ai chip export controls",
-    "content_hash": "3adf5ebdea0bfb90f1f364a973effffb"
-  },
-  {
-    "title": "Allstate CEO says widespread tech outage was \u2018necessary\u2019 and done \u2018intentionally\u2019",
-    "normalized": "allstate ceo says widespread tech outage was 'necessary' and done 'intentionally'",
-    "content_hash": "f3ba214e24358e31cbb6f29a531f00cb"
-  },
-  {
     "title": "Suno wants to redefine what counts as AI-generated music with new label",
     "normalized": "suno wants to redefine what counts as ai-generated music with new label",
     "content_hash": "c5c69ae24e5c3903bbaa135005b7c437"
@@ -2498,5 +2423,80 @@
     "title": "SwitchBot\u2019s new AI Art Frame made me rethink color E Ink",
     "normalized": "switchbot's new ai art frame made me rethink color e ink",
     "content_hash": "68dd1eecbbf45d4fc155d490d55ce571"
+  },
+  {
+    "title": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging",
+    "normalized": "nvidia funded an explosion of ai companies -- now it might leave them hanging",
+    "content_hash": "4f191ed0858c927ec94868199fd65214"
+  },
+  {
+    "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+    "normalized": "the ai graveyard: a running list of projects and startups that didn't make it",
+    "content_hash": "d14790faa76bdeff3bfb22d5aa426274"
+  },
+  {
+    "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
+    "normalized": "ai in 2027: what to expect, and how we got here from 2020",
+    "content_hash": "556e0de54d7de20a0c2cc0cd47d7f720"
+  },
+  {
+    "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+    "normalized": "the next wave of fusion power startups promise to do it cheaper and faster",
+    "content_hash": "1f614ca3c64586616195a75aa8f930cf"
+  },
+  {
+    "title": "Nearly 190 new unicorns were minted in 2026 \u2014 here they are",
+    "normalized": "nearly 190 new unicorns were minted in 2026 -- here they are",
+    "content_hash": "36ae3366e8ea7cd728e86a92c84e8c69"
+  },
+  {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "normalized": "how to get the ai pop-ups in your google docs to go away",
+    "content_hash": "823fa159289d7215495f840e36700b30"
+  },
+  {
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
+    "normalized": "anthropic also faced cyberattack similar to one that led to google's gemini 4 code theft",
+    "content_hash": "8ef8dba4707cb9e1b7f35fa8fb9e3aab"
+  },
+  {
+    "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+    "normalized": "google's gemini ai code breach is being investigated by the fbi",
+    "content_hash": "692380e65cbba0a5e283896817b8e812"
+  },
+  {
+    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "normalized": "openai lost more money in 3 months than anthropic has in its history",
+    "content_hash": "f3d9f92fede8819021d9636170fa6d30"
+  },
+  {
+    "title": "M\u00e9tro Paris \u2013 OpenAI Showcase",
+    "normalized": "m\u00e9tro paris - openai showcase",
+    "content_hash": "8bc05983e3489f5fd695a7d608dc4140"
+  },
+  {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "normalized": "meta has been selling a sunny story about ai, but in private, its chief ai officer painted a different picture",
+    "content_hash": "e0db10cceace6b1806f91fd02f501c8a"
+  },
+  {
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "normalized": "we dug, we pestered, we published: our favorite scoops of 2026",
+    "content_hash": "1f194b43f3493fcc1aa15848632f286b"
+  },
+  {
+    "title": "SpaceX made Future Ventures\u2019 investors a lot of money. Now they want more.",
+    "normalized": "spacex made future ventures' investors a lot of money. now they want more.",
+    "content_hash": "13499e36c9ae05d6f127b923f3149b0e"
+  },
+  {
+    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "normalized": "google rolls out post-quantum tls protection for supported android 12 and newer devices",
+    "content_hash": "265a16ef1cfd13837ccef77286d35f72"
+  },
+  {
+    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "normalized": "zoho confirms hackers stole customer data after compromising two employee accounts",
+    "content_hash": "c6774258e00f1854814e04eee690d7e9"
   }
 ]
