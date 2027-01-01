@@ -1,80 +1,5 @@
 [
   {
-    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "normalized": "inco ai wants to speed up ai inference using, you guessed it, ai agents",
-    "content_hash": "c57741ce640a49e1e92be36ccf62a78e"
-  },
-  {
-    "title": "A data center trade group set new standards for companies",
-    "normalized": "a data center trade group set new standards for companies",
-    "content_hash": "80115e19dd061a67a3d43748f05ec49c"
-  },
-  {
-    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-    "normalized": "doj links megaspeed to alleged nvidia chip smuggling",
-    "content_hash": "0cd01919e987981bc1942e6960a82a76"
-  },
-  {
-    "title": "Nvidia keeps finding out about chip diversion from journalists",
-    "normalized": "nvidia keeps finding out about chip diversion from journalists",
-    "content_hash": "82a0208201703f22eca2e0692fbbf9e0"
-  },
-  {
-    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-    "normalized": "the new york times sues spacexai for allegedly training grok on its copyrighted work",
-    "content_hash": "588fd0a9a0e8a76ce1fc1f3544a95a6e"
-  },
-  {
-    "title": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million",
-    "normalized": "grubhub co-founder's ai-native food ordering startup bites raises $6 million",
-    "content_hash": "1fca2be934ad81ced3b5bb80690cdf0d"
-  },
-  {
-    "title": "Ceres Announces $65M Series A to Commercialize Photonic AI Chips",
-    "normalized": "ceres announces $65m series a to commercialize photonic ai chips",
-    "content_hash": "55eb865cfee93856180985bbf149362a"
-  },
-  {
-    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "normalized": "concept raises $18m to teach ai agents how to be good coworkers",
-    "content_hash": "f0a8a9651ef0f575fcb9a4d215dabcef"
-  },
-  {
-    "title": "Interesting fact: Nvidia took Enron\u2019s place on the S&P 500",
-    "normalized": "interesting fact: nvidia took enron's place on the s&p 500",
-    "content_hash": "3fc89cb1b54f8587eff0422b98e2e531"
-  },
-  {
-    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "normalized": "anthropic bans use of claude to research vulnerabilities in widely used encryption",
-    "content_hash": "f5b7348a3f878b6b53097f8e36d65c8a"
-  },
-  {
-    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-    "normalized": "canva launches cora, a new ai assistant, after layoffs and slowing growth",
-    "content_hash": "7274b0c59ae0d8664639497044406915"
-  },
-  {
-    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-    "normalized": "us charges 3 men with diverting nvidia gpus to sell to megaspeed",
-    "content_hash": "661fee80c6025f42437821330aec3fb6"
-  },
-  {
-    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI\u2019s fundamental cybersecurity problem",
-    "normalized": "a crypto wunderkind raised $35m from a16z, thrive to solve ai's fundamental cybersecurity problem",
-    "content_hash": "115977031443527af66b9985de0a51fe"
-  },
-  {
-    "title": "Nori launches an AI agent to help families manage their everyday lives",
-    "normalized": "nori launches an ai agent to help families manage their everyday lives",
-    "content_hash": "7100c281db14eb76ba3854019241c732"
-  },
-  {
-    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-    "normalized": "anthropic blocks claude from cybersecurity research that could crack encryption",
-    "content_hash": "bafb3e230fbc502ec4a66926675ff403"
-  },
-  {
     "title": "Uber backs Brazil\u2019s newest unicorn Mottu in $125M deal",
     "normalized": "uber backs brazil's newest unicorn mottu in $125m deal",
     "content_hash": "b68aaff74680f40e5dbd667cbbf8d30c"
@@ -2498,5 +2423,80 @@
     "title": "Is Kalshi stacked against the little guy?",
     "normalized": "is kalshi stacked against the little guy?",
     "content_hash": "d08c54d9d0ea79187ba5427197380536"
+  },
+  {
+    "title": "Show HN: Cogore \u2013 Free, open source platform to learn LLM pretraining",
+    "normalized": "show hn: cogore - free, open source platform to learn llm pretraining",
+    "content_hash": "d16b4ded2dbdeeb2cd0135aedc648cc9"
+  },
+  {
+    "title": "Google raises Pixel 11 prices by up to $350",
+    "normalized": "google raises pixel 11 prices by up to $350",
+    "content_hash": "9a8a7c75b4cf2daf7ceaf55fb04dbf6e"
+  },
+  {
+    "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+    "normalized": "anthropic says it 'unintentionally' sent chat and location data to a third party",
+    "content_hash": "b59f33a49a7b0a3f7b5aa185bed42348"
+  },
+  {
+    "title": "How to regain control of your feed if you\u2019re sticking with social media",
+    "normalized": "how to regain control of your feed if you're sticking with social media",
+    "content_hash": "888e02399d202a45cbb527a3dbaa4848"
+  },
+  {
+    "title": "SPACs are back, and robot makers are lining up to use them",
+    "normalized": "spacs are back, and robot makers are lining up to use them",
+    "content_hash": "f6018dafce92957bbd79031fa07efa61"
+  },
+  {
+    "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+    "normalized": "the 21 top fintech, proptech, smart cities startups from disrupt startup battlefield",
+    "content_hash": "f73a7e4f2d83a27c6e189a8eb6e5752c"
+  },
+  {
+    "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "normalized": "projectdiscovery's own ai agents push credential-stealing code into nuclei templates",
+    "content_hash": "5e826d0fd1bfa160e177dd6e8e29a5f3"
+  },
+  {
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "normalized": "foxit confirms admin console breach, urges microsoft entra users to revoke app secrets",
+    "content_hash": "26b172fb8daa7a42b01e7e628207d4d5"
+  },
+  {
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "normalized": "ai-assisted hackers abused halopsa ticket api weeks before halo2shell disclosure",
+    "content_hash": "559babc17917d5308f45b3dfca63ec7f"
+  },
+  {
+    "title": "Bela Lugosi\u2019s Dracula and Boris Karloff\u2019s Frankenstein are now in the public domain",
+    "normalized": "bela lugosi's dracula and boris karloff's frankenstein are now in the public domain",
+    "content_hash": "1c9717152b3f765e162c865f224a33ad"
+  },
+  {
+    "title": "A spreadsheet of 1000 companies working on inference/training services for LLM's",
+    "normalized": "a spreadsheet of 1000 companies working on inference/training services for llm's",
+    "content_hash": "1fca25c1f2a4ba850e378065d935d74b"
+  },
+  {
+    "title": "Ask HN: What would you do with $1M in OpenAI API credits?",
+    "normalized": "ask hn: what would you do with $1m in openai api credits?",
+    "content_hash": "167aac1985362bbf4ed7afa4351d5ae7"
+  },
+  {
+    "title": "GLD-LLM 350M at 15.6B tokens: beating GPT-NL 26B on SQuAD-NL",
+    "normalized": "gld-llm 350m at 15.6b tokens: beating gpt-nl 26b on squad-nl",
+    "content_hash": "f2780502096ed9760980070c5be945e9"
+  },
+  {
+    "title": "Show HN: Agent flows that make AI work more predictable",
+    "normalized": "show hn: agent flows that make ai work more predictable",
+    "content_hash": "ab2cda31e0b12f1bbc8c0e5c9d8cb94e"
+  },
+  {
+    "title": "Catching AI agent failures before the first line of code",
+    "normalized": "catching ai agent failures before the first line of code",
+    "content_hash": "4320284ec0984b4f63410a105460e875"
   }
 ]
