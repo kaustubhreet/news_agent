@@ -1,30 +1,5 @@
 [
   {
-    "title": "Suno wants to redefine what counts as AI-generated music with new label",
-    "normalized": "suno wants to redefine what counts as ai-generated music with new label",
-    "content_hash": "c5c69ae24e5c3903bbaa135005b7c437"
-  },
-  {
-    "title": "Meet the quantum diamond microscope \u2014 it could soon peer inside your brain",
-    "normalized": "meet the quantum diamond microscope -- it could soon peer inside your brain",
-    "content_hash": "a6650fe6ff6861287cdabf1e5b9a3641"
-  },
-  {
-    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-    "normalized": "wing and doordash ramp up as drone delivery goes mainstream",
-    "content_hash": "e4c497f1d9d29f47e7ad85b66fe45505"
-  },
-  {
-    "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-    "normalized": "the plummeting price of bitcoin has put trump media in a difficult spot",
-    "content_hash": "1508d168bed3c11e37fc9dd976696cb7"
-  },
-  {
-    "title": "The New York Times is acquiring Letterboxd for $330M",
-    "normalized": "the new york times is acquiring letterboxd for $330m",
-    "content_hash": "820f65cc9505805a516b02ed0dfa9030"
-  },
-  {
     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
     "normalized": "inco ai wants to speed up ai inference using, you guessed it, ai agents",
     "content_hash": "c57741ce640a49e1e92be36ccf62a78e"
@@ -2498,5 +2473,30 @@
     "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
     "normalized": "zoho confirms hackers stole customer data after compromising two employee accounts",
     "content_hash": "c6774258e00f1854814e04eee690d7e9"
+  },
+  {
+    "title": "The government squeezes in one more startup stake before 2027",
+    "normalized": "the government squeezes in one more startup stake before 2027",
+    "content_hash": "f8bed9622abc9158219cb1fb90c4bc16"
+  },
+  {
+    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+    "normalized": "the next wave of fusion power startups promises to do it cheaper and faster",
+    "content_hash": "3bfb31d2dde61db69251dfa202e78389"
+  },
+  {
+    "title": "AI is coming up with math that even experts find strange",
+    "normalized": "ai is coming up with math that even experts find strange",
+    "content_hash": "757a29f062eeb98eeb27434b9e6f865f"
+  },
+  {
+    "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+    "normalized": "elizabeth holmes heads into 2027 still fighting her conviction",
+    "content_hash": "55785601dbdac7e62e1a1f0097727470"
+  },
+  {
+    "title": "Is Kalshi stacked against the little guy?",
+    "normalized": "is kalshi stacked against the little guy?",
+    "content_hash": "d08c54d9d0ea79187ba5427197380536"
   }
 ]
