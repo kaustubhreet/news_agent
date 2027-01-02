@@ -1,130 +1,5 @@
 [
   {
-    "title": "Uber backs Brazil\u2019s newest unicorn Mottu in $125M deal",
-    "normalized": "uber backs brazil's newest unicorn mottu in $125m deal",
-    "content_hash": "b68aaff74680f40e5dbd667cbbf8d30c"
-  },
-  {
-    "title": "Google\u2019s Nano Banana 3 adds layers to take on pro image editing",
-    "normalized": "google's nano banana 3 adds layers to take on pro image editing",
-    "content_hash": "f975fca548737969ce46b1b73f7d21b5"
-  },
-  {
-    "title": "Nothing\u2019s $199 notetaking earbuds are the company\u2019s first bet at AI productivity",
-    "normalized": "nothing's $199 notetaking earbuds are the company's first bet at ai productivity",
-    "content_hash": "3b4ca4ff3e5f876df53d41a3ef7b2b8f"
-  },
-  {
-    "title": "Roblox brings its AI game creation tool Build to the US",
-    "normalized": "roblox brings its ai game creation tool build to the us",
-    "content_hash": "c208d82d0a8bfcc602aa9193a9f090b5"
-  },
-  {
-    "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users\u2019 devices",
-    "normalized": "teamviewer urges immediate software update after new bug allows hackers to take control of users' devices",
-    "content_hash": "061ae55cab97fdf7799f9f24572ecf82"
-  },
-  {
-    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-    "normalized": "microsoft calls for ai laws, warning that agents are slipping out of human control",
-    "content_hash": "fd53ac7216c9fb61989e86f957fe6abb"
-  },
-  {
-    "title": "Dear OpenAI, Anthropic and Google Employees [video]",
-    "normalized": "dear openai, anthropic and google employees [video]",
-    "content_hash": "3cc8e07cda00530f2c7460ad05003e09"
-  },
-  {
-    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-    "normalized": "robotics startup mecka raises $126m at $1.4b valuation just 2 months after last round",
-    "content_hash": "74e6b3fe2f0d4973b7554112ca60e101"
-  },
-  {
-    "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
-    "normalized": "microsoft says 'humanity has lost control' of ai, and it's time to do something about it",
-    "content_hash": "d914a064d079f89558528e0aa3e8b384"
-  },
-  {
-    "title": "JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents",
-    "normalized": "jaz is a minimalist, open-source python framework for cost-efficient llm agents",
-    "content_hash": "044bc1673cf2b379bfd2ef60e2199076"
-  },
-  {
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "normalized": "millennium expands access to openai models and expertise",
-    "content_hash": "2747058f322238bb7435aa2b39ffe091"
-  },
-  {
-    "title": "Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
-    "normalized": "odyssey's path to real-time world model inference on amazon ec2 p6-b200",
-    "content_hash": "9946b73003ebcbc96a46e6098bf3ec7f"
-  },
-  {
-    "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-    "normalized": "trustworthy llms for healthcare: benchmarking clinical safety, empathy, and sycophancy",
-    "content_hash": "232858a1f3e3da00da0ca8c8fa0bba7a"
-  },
-  {
-    "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-    "normalized": "decomposing where ic3 gets stuck with llm agents for hardware model checking",
-    "content_hash": "8c260692b4a528ff938bf0231fb67e20"
-  },
-  {
-    "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-    "normalized": "orthogonal scaling in agentic ai: why a 0.8b small language model in the ypipe full-stack neuro-symbolic ai platform outperforms 70b-671b llms on safety guardrails",
-    "content_hash": "c334327b5bb6db015b4c581633427263"
-  },
-  {
-    "title": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
-    "normalized": "nl2fullstack: evaluating data modeling and full-stack application generation from natural language",
-    "content_hash": "b7d79c46ec5c2d05ea71ac070e62cf7f"
-  },
-  {
-    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-    "normalized": "quiver debuts a newsreader that uses ai to organize articles by topic",
-    "content_hash": "04bdf234622a66bd60981e3e3e1ffd0b"
-  },
-  {
-    "title": "Roblox brings its AI game-creation tool Build to the US",
-    "normalized": "roblox brings its ai game-creation tool build to the us",
-    "content_hash": "f5c24aca906fc711a6281d733c96f458"
-  },
-  {
-    "title": "Google Wants AI Art to Grow Up\u2014and Hired an Ex-Apple Designer to Lead the Effort",
-    "normalized": "google wants ai art to grow up--and hired an ex-apple designer to lead the effort",
-    "content_hash": "b5b5d66ac25abab2085c9b43c25ed822"
-  },
-  {
-    "title": "An Ex-Anthropic Researcher Wants to Fix AI\u2019s Broken Safety Testing",
-    "normalized": "an ex-anthropic researcher wants to fix ai's broken safety testing",
-    "content_hash": "421a0f24176e660b2bb71994657315cd"
-  },
-  {
-    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-    "normalized": "anthropic bans use of claude ai to develop new attacks on widely used cryptography",
-    "content_hash": "864080a97c98e0efe7d38a00a66379ed"
-  },
-  {
-    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-    "normalized": "531 websites try to trick ai coding agents into handing over entire git repositories",
-    "content_hash": "61123d6924cc1de9f1a32ae70bf910bf"
-  },
-  {
-    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-    "normalized": "5 ai attacks of 2026: what to test on your website now",
-    "content_hash": "648f9ca1a210377c54c09ff30264d75e"
-  },
-  {
-    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-    "normalized": "google releases android 18 beta 1 with nfc relay attack protections and rust png codec",
-    "content_hash": "e8fb34bf5ee8dcfae6c154fb82835621"
-  },
-  {
-    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-    "normalized": "cisa warns of critical microsoft exchange flaw hackers are exploiting to target email accounts",
-    "content_hash": "f8fec1a55cb910250cab05ec06b8353a"
-  },
-  {
     "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
     "normalized": "patchwork hackers target 123 organizations in espionage campaigns using badnews backdoor",
     "content_hash": "51a10f1e0b48a77497c35b6b14d3cf14"
@@ -2498,5 +2373,130 @@
     "title": "Catching AI agent failures before the first line of code",
     "normalized": "catching ai agent failures before the first line of code",
     "content_hash": "4320284ec0984b4f63410a105460e875"
+  },
+  {
+    "title": "greenServeFE programming language for OpenAI and Google",
+    "normalized": "greenservefe programming language for openai and google",
+    "content_hash": "23414f3d9cbf7befa7b1bbaeac980185"
+  },
+  {
+    "title": "\"Google pulled an Anthropic\"; can't recommend Gemini anymore",
+    "normalized": "\"google pulled an anthropic\"; can't recommend gemini anymore",
+    "content_hash": "4b956106be74e8abaf3ee2780f11f115"
+  },
+  {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "normalized": "plaud says a hacker may have accessed your private recordings and conversations",
+    "content_hash": "a5a9120564b68caa6962cbe6958756fc"
+  },
+  {
+    "title": "Meet the new tech laws of 2027",
+    "normalized": "meet the new tech laws of 2027",
+    "content_hash": "89f47b02abee783226226145bdffdcc9"
+  },
+  {
+    "title": "What to expect at CES 2027",
+    "normalized": "what to expect at ces 2027",
+    "content_hash": "1577e9f5961e681d7f4e84b1f1df2cb2"
+  },
+  {
+    "title": "What made California storms bad enough to postpone the Rose Parade",
+    "normalized": "what made california storms bad enough to postpone the rose parade",
+    "content_hash": "45f97bd3fde4630b0c09acb38df02ace"
+  },
+  {
+    "title": "2026: a year in art on The Verge",
+    "normalized": "2026: a year in art on the verge",
+    "content_hash": "4c0853c1a85f91a9280603cae26aaf04"
+  },
+  {
+    "title": "2026\u2019s biggest power play",
+    "normalized": "2026's biggest power play",
+    "content_hash": "e855bbe819874c7c8896dbf598d9a0b5"
+  },
+  {
+    "title": "Anthropic pledged to \"be transparent\" about their data collection in the future",
+    "normalized": "anthropic pledged to \"be transparent\" about their data collection in the future",
+    "content_hash": "9ba3ddbc78f8acce7d0f94574005e842"
+  },
+  {
+    "title": "Testing a sign-up flow with a real screen reader and an AI agent [video]",
+    "normalized": "testing a sign-up flow with a real screen reader and an ai agent [video]",
+    "content_hash": "bfb26e50786613d7790283ac6caab2c3"
+  },
+  {
+    "title": "Show HN: Yaca\u2013lightweight, portable GUI agent for legacy Windows",
+    "normalized": "show hn: yaca-lightweight, portable gui agent for legacy windows",
+    "content_hash": "effdbbd7d0acf08e1e2397a77922194a"
+  },
+  {
+    "title": "Rig: Harness: Rust library for writing AI agents, and a coding agent on top",
+    "normalized": "rig: harness: rust library for writing ai agents, and a coding agent on top",
+    "content_hash": "613ad0121732802d11ea27b54eec40c7"
+  },
+  {
+    "title": "Fairness, Fairness and More Fairness in LLM Async RL",
+    "normalized": "fairness, fairness and more fairness in llm async rl",
+    "content_hash": "838f74ff7d7662d7cefe512aa930c959"
+  },
+  {
+    "title": "OrcaReplay \u2013 Time travel for AI agents. Record, replay, fork, debug any agent",
+    "normalized": "orcareplay - time travel for ai agents. record, replay, fork, debug any agent",
+    "content_hash": "49ce641518201922cdcc7cd131a9274f"
+  },
+  {
+    "title": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
+    "normalized": "how hungry is ai? benchmarking energy, water, carbon footprint of llm inference",
+    "content_hash": "dc6f604ae40cfab025a592b2bd48f89b"
+  },
+  {
+    "title": "Aisync: Multi-Agent Context Management, Coordination and Observability",
+    "normalized": "aisync: multi-agent context management, coordination and observability",
+    "content_hash": "c2c69625c91766d00a5fbb73ebe69bd3"
+  },
+  {
+    "title": "Show HN: Pivot Bench \u2013 Give your AI agent a puzzle with a known optimal solution",
+    "normalized": "show hn: pivot bench - give your ai agent a puzzle with a known optimal solution",
+    "content_hash": "2edf715f7053a19aa3841867b5bb98bc"
+  },
+  {
+    "title": "Which support emails should your coding agent handle?",
+    "normalized": "which support emails should your coding agent handle?",
+    "content_hash": "ce343df2459c8fad45b2f195a6ca924a"
+  },
+  {
+    "title": "With 43k agents and 5.3k employees, Anthropic is a company of agents",
+    "normalized": "with 43k agents and 5.3k employees, anthropic is a company of agents",
+    "content_hash": "e0005907746f10208cbcb7ffd101f9d5"
+  },
+  {
+    "title": "The arithmetic tensor curve December 30 \u2013 OpenAI/math",
+    "normalized": "the arithmetic tensor curve december 30 - openai/math",
+    "content_hash": "94ea1b23a4013a161e97de47643095b0"
+  },
+  {
+    "title": "You can now enlist your AI agent to fight scientific misinformation",
+    "normalized": "you can now enlist your ai agent to fight scientific misinformation",
+    "content_hash": "b0c07d4bf20cc7be60234c86817e8e05"
+  },
+  {
+    "title": "From first sign-in to working app: AWS Quick User Group \u2013 Bengaluru",
+    "normalized": "from first sign-in to working app: aws quick user group - bengaluru",
+    "content_hash": "86b57cc3cf23622031f3d6e6db7f5699"
+  },
+  {
+    "title": "Reuse Layer: What compounds when AI engineers leave the room",
+    "normalized": "reuse layer: what compounds when ai engineers leave the room",
+    "content_hash": "e266400f6bd426e4427f0a562b421339"
+  },
+  {
+    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "normalized": "introducing amazon bedrock managed agents for openai (preview)",
+    "content_hash": "72c2029acaae7fe773a6562527bb6a11"
+  },
+  {
+    "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+    "normalized": "google cloud open-sources spannercg, a code graph for coding agents",
+    "content_hash": "4a1149cc7debaf30860730e2e650dbc2"
   }
 ]
